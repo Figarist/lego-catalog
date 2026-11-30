@@ -190,7 +190,18 @@ const I18N_DATA = {
         "seo_faq_a5": "Усі торговельні марки LEGO® та WeDo® належать The LEGO Group, а схеми зібрані виключно з некомерційною освітньою метою без продажу чи монетизації.",
         "seo_faq_q6": "Що вивчати дитині після LEGO® Education WeDo 2.0 у 8–14 років?",
         "seo_faq_a6": "Після візуального конструювання та базових датчиків WeDo 2.0 діти зазвичай переходять до створення ігор у Scratch (8–10 років), програмування на Python у Minecraft (9–13 років) або розробки 2D/3D-ігор на Unity та C# (11–17 років).",
-        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® є торговою маркою LEGO Group, яка не спонсорує, не авторизує та не підтримує цей сайт."
+        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® є торговою маркою LEGO Group, яка не спонсорує, не авторизує та не підтримує цей сайт.",
+        "hero_ask_wedy": "💬 Запитати Вейді",
+        "wedy_fab_label": "Помічник Вейді",
+        "wedy_chat_title": "Вейді — твій помічник",
+        "wedy_chat_subtitle": "Офлайн-бот LEGO WeDo 2.0",
+        "wedy_input_placeholder": "Напиши модель або питання...",
+        "wedy_send_aria": "Надіслати",
+        "wedy_chip_recommend": "🎯 Порадь модель",
+        "wedy_chip_roulette": "🎡 Рулетка",
+        "wedy_chip_tip": "⚙️ Секрет",
+        "wedy_chip_progress": "🏆 Мій ранг",
+        "wedy_chip_quiz": "🧠 Вікторина"
     },
     "en": {
         "app_title": "BrickBot Study Archive — for LEGO® WeDo 2.0 🧱",
@@ -380,7 +391,18 @@ const I18N_DATA = {
         "seo_faq_a5": "All LEGO® and WeDo® trademarks belong to the LEGO Group. The guides are collected for non-commercial educational use only, with no sales or monetization.",
         "seo_faq_q6": "What should a child learn after LEGO® Education WeDo 2.0 at ages 8–14?",
         "seo_faq_a6": "After visual building and basic sensors, kids usually move on to making games in Scratch (ages 8–10), Python programming in Minecraft (ages 9–13) or 2D/3D game development with Unity and C# (ages 11–17).",
-        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site."
+        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.",
+        "hero_ask_wedy": "💬 Ask WeDy",
+        "wedy_fab_label": "WeDy Assistant",
+        "wedy_chat_title": "WeDy — Your Buddy",
+        "wedy_chat_subtitle": "Offline LEGO WeDo 2.0 Bot",
+        "wedy_input_placeholder": "Type a model or question...",
+        "wedy_send_aria": "Send",
+        "wedy_chip_recommend": "🎯 Suggest build",
+        "wedy_chip_roulette": "🎡 Wheel",
+        "wedy_chip_tip": "⚙️ Pro tip",
+        "wedy_chip_progress": "🏆 My rank",
+        "wedy_chip_quiz": "🧠 Quiz"
     },
     "ru": {
         "app_title": "BrickBot Study Archive — схемы для LEGO® WeDo 2.0 🧱",
@@ -570,7 +592,18 @@ const I18N_DATA = {
         "seo_faq_a5": "Все торговые марки LEGO® и WeDo® принадлежат The LEGO Group. Схемы собраны исключительно в некоммерческих образовательных целях, без продаж и монетизации.",
         "seo_faq_q6": "Что изучать ребёнку после LEGO® Education WeDo 2.0 в 8–14 лет?",
         "seo_faq_a6": "После визуального конструирования и базовых датчиков дети обычно переходят к созданию игр в Scratch (8–10 лет), программированию на Python в Minecraft (9–13 лет) или разработке 2D/3D-игр на Unity и C# (11–17 лет).",
-        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® является торговой маркой группы LEGO, которая не спонсирует, не авторизует и не поддерживает этот сайт."
+        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® является торговой маркой группы LEGO, которая не спонсирует, не авторизует и не поддерживает этот сайт.",
+        "hero_ask_wedy": "💬 Спросить Вэйди",
+        "wedy_fab_label": "Помощник Вэйди",
+        "wedy_chat_title": "Вэйди — твой помощник",
+        "wedy_chat_subtitle": "Офлайн-бот LEGO WeDo 2.0",
+        "wedy_input_placeholder": "Напиши модель или вопрос...",
+        "wedy_send_aria": "Отправить",
+        "wedy_chip_recommend": "🎯 Совет модели",
+        "wedy_chip_roulette": "🎡 Рулетка",
+        "wedy_chip_tip": "⚙️ Секрет",
+        "wedy_chip_progress": "🏆 Мой ранг",
+        "wedy_chip_quiz": "🧠 Викторина"
     },
     "pl": {
         "app_title": "BrickBot Study Archive — schematy dla LEGO® WeDo 2.0 🧱",
@@ -760,7 +793,18 @@ const I18N_DATA = {
         "seo_faq_a5": "Wszystkie znaki towarowe LEGO® i WeDo® należą do The LEGO Group. Schematy zebrano wyłącznie w niekomercyjnych celach edukacyjnych, bez sprzedaży i monetyzacji.",
         "seo_faq_q6": "Czego uczyć dziecko po LEGO® Education WeDo 2.0 w wieku 8–14 lat?",
         "seo_faq_a6": "Po wizualnym konstruowaniu i podstawowych czujnikach dzieci zwykle przechodzą do tworzenia gier w Scratchu (8–10 lat), programowania w Pythonie w Minecrafcie (9–13 lat) albo tworzenia gier 2D/3D w Unity i C# (11–17 lat).",
-        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® jest znakiem towarowym grupy LEGO, która nie sponsoruje, nie autoryzuje ani nie wspiera tej strony."
+        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® jest znakiem towarowym grupy LEGO, która nie sponsoruje, nie autoryzuje ani nie wspiera tej strony.",
+        "hero_ask_wedy": "💬 Zapytaj WeDy",
+        "wedy_fab_label": "Asystent WeDy",
+        "wedy_chat_title": "WeDy — Twój pomocnik",
+        "wedy_chat_subtitle": "Bot offline LEGO WeDo 2.0",
+        "wedy_input_placeholder": "Wpisz model lub pytanie...",
+        "wedy_send_aria": "Wyślij",
+        "wedy_chip_recommend": "🎯 Poleć model",
+        "wedy_chip_roulette": "🎡 Koło",
+        "wedy_chip_tip": "⚙️ Trik",
+        "wedy_chip_progress": "🏆 Moja ranga",
+        "wedy_chip_quiz": "🧠 Quiz"
     },
     "ko": {
         "app_title": "BrickBot Study Archive — LEGO® WeDo 2.0 안내 🧱",
@@ -950,7 +994,18 @@ const I18N_DATA = {
         "seo_faq_a5": "모든 LEGO® 및 WeDo® 상표는 The LEGO Group에 속합니다. 가이드는 판매나 수익화 없이 오직 비영리 교육 목적으로만 수집되었습니다.",
         "seo_faq_q6": "8–14세 어린이가 LEGO® Education WeDo 2.0 다음에는 무엇을 배우면 좋을까요?",
         "seo_faq_a6": "시각적 조립과 기본 센서를 익힌 후에는 보통 Scratch 게임 제작(8–10세), Minecraft Python 프로그래밍(9–13세), 또는 Unity와 C#을 활용한 2D/3D 게임 개발(11–17세)로 이어집니다.",
-        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site."
+        "lego_fair_play_disclaimer": "LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.",
+        "hero_ask_wedy": "💬 웨이디에게 물어보기",
+        "wedy_fab_label": "웨이디 도우미",
+        "wedy_chat_title": "웨이디 — 로봇 친구",
+        "wedy_chat_subtitle": "오프라인 LEGO WeDo 2.0 봇",
+        "wedy_input_placeholder": "모델 이름이나 질문을 입력하세요...",
+        "wedy_send_aria": "전송",
+        "wedy_chip_recommend": "🎯 모델 추천",
+        "wedy_chip_roulette": "🎡 룰렛",
+        "wedy_chip_tip": "⚙️ 꿀팁",
+        "wedy_chip_progress": "🏆 내 등급",
+        "wedy_chip_quiz": "🧠 퀴즈"
     }
 
 
