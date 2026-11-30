@@ -227,11 +227,14 @@
                         <div class="hero-content">
                             <p class="hero-greeting" data-i18n="hero_title">Привіт, Майстер! 👋</p>
                             <h1 class="hero-h1" data-i18n="hero_h1">Інструкції LEGO® WeDo 2.0 — 597 схем для уроків робототехніки</h1>
-                            <button id="btnRandom" class="hero-random-btn" data-i18n="btn_random">🎲 Випадкова модель</button>
+                            <div class="hero-actions">
+                                <button id="btnRandom" class="hero-random-btn" data-i18n="btn_random">🎲 Випадкова модель</button>
+                                <button id="btnAskWedy" type="button" class="hero-wedy-btn" data-i18n="hero_ask_wedy">💬 Запитати Вейді</button>
+                            </div>
                         </div>
                         <div class="hero-mascot" id="heroMascot" title="Привіт! Я Вейді 🤖" data-i18n-title="mascot_greeting">
                             <div class="mascot-speech-bubble" id="mascotBubble" data-i18n="mascot_speech">Привіт, Майстер! Тисни на мене 🚀</div>
-                            <img src="icons/wedy_mascot.png" alt="WeDy Robot Mascot" data-i18n-alt="mascot_img_alt" class="mascot-img" id="mascotImg">
+                            <img src="icons/wedy-wave.webp" alt="WeDy Robot Mascot" data-i18n-alt="mascot_img_alt" class="mascot-img" id="mascotImg" width="379" height="512">
                         </div>
                     </div>
                 </section>
@@ -302,7 +305,7 @@
                 </div>
                 <div id="grid" class="grid"></div>
                 <div id="empty" class="empty hidden">
-                    <div class="empty-emoji" id="emptyEmoji">🤔</div>
+                    <div class="empty-emoji" id="emptyEmoji"><img src="icons/wedy-thinking.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-empty-img" id="emptyMascotImg" loading="lazy"></div>
                     <h3 id="emptyTitle" data-i18n="empty_title">Нічого не знайдено!</h3>
                     <p id="emptyText" data-i18n="empty_text">Спробуй іншу назву або категорію 😊</p>
                     <div class="empty-chips" id="emptyChips">
@@ -365,7 +368,10 @@
         <div class="roulette-modal" id="rouletteModal" role="dialog" aria-modal="true" aria-labelledby="rouletteTitle">
             <button class="roulette-sound-btn" id="rouletteSoundBtn" type="button" aria-pressed="false" aria-label="Увімкнути звук" title="Увімкнути звук">🔇</button>
             <button class="modal-close" id="rouletteClose" type="button" aria-label="Закрити" data-i18n-aria="aria_close">&times;</button>
-            <h2 class="roulette-title" id="rouletteTitle" data-i18n="roulette_title">🎡 Колесо Інструкцій</h2>
+            <div class="roulette-header">
+                <img src="icons/wedy-roulette.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-roulette-img" id="rouletteMascotImg" loading="lazy">
+                <h2 class="roulette-title" id="rouletteTitle" data-i18n="roulette_title">🎡 Колесо Інструкцій</h2>
+            </div>
             <div class="roulette-scope-toggle hidden" id="rouletteScopeToggle">
                 <button type="button" class="chip active" id="rouletteScopeCat" data-scope="cat" data-i18n="roulette_scope_cat">Ця тема</button>
                 <button type="button" class="chip" id="rouletteScopeAll" data-scope="all" data-i18n="roulette_scope_all">Усі 597</button>
@@ -392,6 +398,7 @@
     <!-- Build Timer Check-in Modal -->
     <div class="build-timer-overlay" id="buildTimerOverlay">
         <div class="build-timer-modal" id="buildTimerModal" role="dialog" aria-modal="true" aria-labelledby="buildTimerQuestion">
+            <img src="icons/wedy-builder.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-timer-img" id="buildTimerMascotImg" loading="lazy">
             <div class="build-timer-badge" data-i18n="build_timer_running">Таймер збірки йде:</div>
             <div class="build-timer-clock" id="buildTimerClock">00:00</div>
             <div class="build-timer-model" id="buildTimerModel"></div>
@@ -408,6 +415,7 @@
     <!-- Floating Build Timer Bar -->
     <div class="build-floating-bar hidden" id="buildFloatingBar">
         <button type="button" class="build-floating-info" id="buildFloatingExpand">
+            <img src="icons/wedy-builder.webp" alt="" aria-hidden="true" class="wedy-floating-mini" loading="lazy">
             <span class="build-floating-clock" id="buildFloatingClock">00:00</span>
             <span class="build-floating-title" id="buildFloatingTitle"></span>
         </button>
@@ -417,7 +425,7 @@
     <!-- Disclaimer Modal -->
     <div class="disclaimer-overlay" id="disclaimerOverlay">
         <div class="disclaimer-modal" role="dialog" aria-modal="true" aria-labelledby="disclaimerTitle">
-            <div class="disclaimer-icon">🤖</div>
+            <div class="disclaimer-icon"><img src="icons/wedy-wave.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-disclaimer-img"></div>
             <h2 id="disclaimerTitle" data-i18n="disclaimer_title">Правила Клубу Юних Інженерів 🧱</h2>
             <div class="disclaimer-text">
                 <p data-i18n="disclaimer_p1">Привіт, Будівельнику! Цей каталог створений виключно для навчання, творчості та уроків робототехніки.</p>
@@ -612,6 +620,34 @@
         </div>
     </footer>
 
+    <!-- WeDy Interactive Companion Chat -->
+    <button type="button" id="wedyChatFab" class="wedy-chat-fab" aria-expanded="false" aria-controls="wedyChatPanel" aria-label="Помічник Вейді" data-i18n-aria="wedy_fab_label" title="Помічник Вейді" data-i18n-title="wedy_fab_label">
+        <img src="icons/wedy-wave.webp" alt="" aria-hidden="true" class="wedy-fab-img">
+        <span class="wedy-fab-dot" aria-hidden="true"></span>
+    </button>
+    <aside id="wedyChatPanel" class="wedy-chat-panel" role="dialog" aria-label="Помічник Вейді" data-i18n-aria="wedy_chat_title" aria-hidden="true">
+        <div class="wedy-chat-header">
+            <img src="icons/wedy-wave.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-chat-avatar" id="wedyChatAvatar" data-pose="wave">
+            <div class="wedy-chat-heading">
+                <strong data-i18n="wedy_chat_title">Вейді — твій помічник</strong>
+                <small data-i18n="wedy_chat_subtitle">Офлайн-бот LEGO WeDo 2.0</small>
+            </div>
+            <button type="button" id="wedyChatClose" class="wedy-chat-close" aria-label="Закрити" data-i18n-aria="aria_close">&times;</button>
+        </div>
+        <div id="wedyChatMessages" class="wedy-chat-messages" aria-live="polite"></div>
+        <div class="wedy-quick-bar">
+            <button type="button" class="wedy-quick-chip" data-action="recommend" data-i18n="wedy_chip_recommend">🎯 Порадь модель</button>
+            <button type="button" class="wedy-quick-chip" data-action="roulette" data-i18n="wedy_chip_roulette">🎡 Рулетка</button>
+            <button type="button" class="wedy-quick-chip" data-action="tip" data-i18n="wedy_chip_tip">⚙️ Секрет</button>
+            <button type="button" class="wedy-quick-chip" data-action="progress" data-i18n="wedy_chip_progress">🏆 Мій ранг</button>
+            <button type="button" class="wedy-quick-chip" data-action="quiz" data-i18n="wedy_chip_quiz">🧠 Вікторина</button>
+        </div>
+        <form id="wedyChatForm" class="wedy-chat-form" autocomplete="off">
+            <input type="text" id="wedyChatInput" class="wedy-chat-input" placeholder="Напиши модель або питання..." data-i18n="wedy_input_placeholder">
+            <button type="submit" class="wedy-chat-send" aria-label="Надіслати" data-i18n-aria="wedy_send_aria">➤</button>
+        </form>
+    </aside>
+
     <button id="scrollTop" class="scroll-top hidden" aria-label="Нагору" data-i18n-aria="scroll_top">↑</button>
     <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
 
@@ -619,6 +655,7 @@
     <script src="store.js"></script>
     <script src="translations.js"></script>
     <script src="roulette.js"></script>
+    <script src="wedy-bot.js"></script>
     <script src="app.js"></script>
 </body>
 </html>

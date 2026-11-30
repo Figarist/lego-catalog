@@ -193,6 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const toast = document.createElement('div');
     toast.className = 'achievement-toast';
     toast.innerHTML = `
+      <img src="icons/wedy-celebrate.webp" alt="" aria-hidden="true" class="ach-wedy-img">
       <div class="ach-icon">${ach.icon}</div>
       <div class="ach-text">
         <div class="ach-label">${t('achievement_unlocked')}</div>
@@ -221,9 +222,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const rankBanner = document.createElement('div');
     rankBanner.className = 'rank-card';
+    const rankPose = LegoStore.getBuiltItems().length >= 5 ? 'icons/wedy-celebrate.webp' : 'icons/wedy-builder.webp';
     rankBanner.innerHTML = `
       <div class="rank-card-top">
         <div class="rank-card-badge">
+          <img src="${rankPose}" alt="" aria-hidden="true" class="rank-wedy-img" loading="lazy">
           <span class="rank-card-icon">${rankInfo.current.icon}</span>
           <div>
             <div class="rank-card-kicker">${escapeHTML(t('rank_card_label'))}</div>
@@ -411,6 +414,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderCategories();
     updateThemeBtn();
     updateRouletteSoundBtn();
+    if (window.WeDyBot && window.WeDyBot.refreshLang) window.WeDyBot.refreshLang();
     if (activeCat === 'home') renderHome();
     else switchView(activeCat, '', ''); // refresh current view
   }
@@ -951,7 +955,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const emptyPrompt = document.createElement('div');
         emptyPrompt.className = 'built-empty-prompt';
         emptyPrompt.innerHTML = `
-          <div class="built-empty-icon">🏆</div>
+          <div class="built-empty-icon"><img src="icons/wedy-builder.webp" alt="WeDy" class="wedy-empty-img" loading="lazy"></div>
           <div class="built-empty-title">${t('empty_built_title')}</div>
           <div class="built-empty-desc">${t('empty_built_text')}</div>
           <button class="empty-action-btn empty-action-btn-accent" id="builtExploreBtn">${t('empty_built_btn')}</button>
@@ -972,7 +976,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (activeCat === 'favorites' && items.length === 0) {
       emptyEl.classList.remove('hidden');
-      if (emptyEmoji) emptyEmoji.textContent = '❤️';
+      const emptyMascotImg = $('emptyMascotImg');
+      if (emptyMascotImg) emptyMascotImg.src = 'icons/wedy-wave.webp';
+      else if (emptyEmoji) emptyEmoji.textContent = '❤️';
       if (emptyTitle) emptyTitle.textContent = t('empty_fav_title');
       if (emptyText) emptyText.textContent = t('empty_fav_text');
       if (emptyChips) emptyChips.classList.add('hidden');
@@ -987,7 +993,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (items.length === 0) {
       emptyEl.classList.remove('hidden');
-      if (emptyEmoji) emptyEmoji.textContent = '🤔';
+      const emptyMascotImg = $('emptyMascotImg');
+      if (emptyMascotImg) emptyMascotImg.src = 'icons/wedy-thinking.webp';
+      else if (emptyEmoji) emptyEmoji.textContent = '🤔';
       if (emptyTitle) emptyTitle.textContent = t('empty_search_title') || t('empty_title');
       if (emptyText) emptyText.textContent = t('empty_search_text') || t('empty_text');
       if (emptyChips) emptyChips.classList.remove('hidden');
@@ -1378,7 +1386,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const toast = document.createElement('div');
     toast.className = 'update-toast';
-    toast.innerHTML = `<div class="toast-content"><span>${escapeHTML(t('build_timer_congrats').replace('{time}', formatBuildTime(elapsedSec)))}</span></div>`;
+    toast.innerHTML = `<div class="toast-content"><img src="icons/wedy-celebrate.webp" alt="" aria-hidden="true" class="toast-wedy-img"><span>${escapeHTML(t('build_timer_congrats').replace('{time}', formatBuildTime(elapsedSec)))}</span></div>`;
     document.body.appendChild(toast);
     setTimeout(() => toast.remove(), 4000);
   }
@@ -1477,6 +1485,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (window.LegoRoulette && window.LegoRoulette.unlockAudio) {
       window.LegoRoulette.unlockAudio();
     }
+    const rouletteMascotImg = $('rouletteMascotImg');
+    if (rouletteMascotImg) {
+      rouletteMascotImg.src = 'icons/wedy-roulette.webp';
+      rouletteMascotImg.classList.remove('wedy-pop');
+    }
     updateRouletteSoundBtn();
     syncRouletteScopeUI();
     const pool = getRoulettePool();
@@ -1499,6 +1512,12 @@ document.addEventListener('DOMContentLoaded', () => {
       },
       onWin: (item) => {
         rouletteWinningItem = item;
+        if (rouletteMascotImg) {
+          rouletteMascotImg.src = 'icons/wedy-celebrate.webp';
+          rouletteMascotImg.classList.remove('wedy-pop');
+          void rouletteMascotImg.offsetWidth;
+          rouletteMascotImg.classList.add('wedy-pop');
+        }
         if (rouletteWindow) {
           const r = rouletteWindow.getBoundingClientRect();
           triggerLegoConfetti(r.left + r.width / 2, r.top + r.height / 2);
@@ -1635,18 +1654,24 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   let mascotQuoteIdx = 0;
+  let mascotPoseTimer = null;
   if (heroMascot) {
-    heroMascot.addEventListener('click', (e) => {
+    heroMascot.addEventListener('click', () => {
       const rect = heroMascot.getBoundingClientRect();
       if (typeof triggerLegoConfetti === 'function') {
         triggerLegoConfetti(rect.left + rect.width / 2, rect.top + 30);
       }
-      
+
       const mascotImgEl = $('mascotImg');
       if (mascotImgEl) {
+        mascotImgEl.src = 'icons/wedy-celebrate.webp';
         mascotImgEl.classList.remove('mascot-jump');
         void mascotImgEl.offsetWidth;
         mascotImgEl.classList.add('mascot-jump');
+        if (mascotPoseTimer) clearTimeout(mascotPoseTimer);
+        mascotPoseTimer = setTimeout(() => {
+          mascotImgEl.src = 'icons/wedy-wave.webp';
+        }, 1600);
       }
 
       if (mascotBubble) {
@@ -1659,6 +1684,33 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
           mascotBubble.style.transform = 'scale(1)';
         }, 300);
+      }
+    });
+  }
+
+  const btnAskWedy = $('btnAskWedy');
+  if (btnAskWedy && window.WeDyBot) {
+    btnAskWedy.addEventListener('click', () => window.WeDyBot.open());
+  }
+  if (window.WeDyBot) {
+    window.WeDyBot.init({
+      openModal,
+      startRoulette,
+      triggerConfetti: triggerLegoConfetti,
+      switchView,
+      getLocalized,
+      getLocalizedCat,
+      t,
+      runSearch: (q) => {
+        if (!searchInput) return;
+        query = q.toLowerCase().trim();
+        searchInput.value = q;
+        if (clearBtn) clearBtn.classList.remove('hidden');
+        if (activeCat === 'home') {
+          homeView.classList.add('hidden');
+          gridView.classList.remove('hidden');
+        }
+        renderGrid();
       }
     });
   }

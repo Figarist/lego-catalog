@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261128b-5lang-dropdown';
+const CACHE_NAME = 'wedo-catalog-v20261130-wedy-5poses-bot';
 const ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const ASSETS = [
   './vendor/friendly-arcade/tokens.css',
   './app.css',
   './app.js',
+  './wedy-bot.js',
   './data_localized.js',
   './store.js',
   './translations.js',
@@ -14,7 +15,11 @@ const ASSETS = [
   './favicon.svg',
   './icons/icon-192x192.png',
   './icons/icon-512x512.png',
-  './icons/wedy_mascot.png'
+  './icons/wedy-wave.webp',
+  './icons/wedy-builder.webp',
+  './icons/wedy-celebrate.webp',
+  './icons/wedy-thinking.webp',
+  './icons/wedy-roulette.webp'
 ];
 
 // Install Event
