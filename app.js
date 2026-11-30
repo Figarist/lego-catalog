@@ -299,6 +299,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const next = LegoStore.getTheme() === 'light' ? 'dark' : 'light';
       LegoStore.setTheme(next);
       updateThemeBtn();
+      if (next === 'light' && window.WeDyBot && window.WeDyBot.notifyReaction) {
+        window.WeDyBot.notifyReaction('light-theme');
+      }
     });
   }
 
@@ -572,8 +575,12 @@ document.addEventListener('DOMContentLoaded', () => {
         void navBuiltEl.offsetWidth;
         navBuiltEl.classList.add('stat-pulse');
       }
+      if (LegoStore.getBuiltItems().length === 1 && window.WeDyBot && window.WeDyBot.notifyReaction) {
+        window.WeDyBot.notifyReaction('first-build');
+      }
     }
     updateGlobalUI();
+    if (currentSpotlightItem && currentSpotlightItem.p === id) renderWedySpotlight(id);
     if (activeCat === 'built') renderGrid();
     else updateCardUI(id);
   }
@@ -587,7 +594,11 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.classList.add('heart-pop');
       animateFlyingHeart(btn);
     }
+    if (adding && LegoStore.getFavorites().length === 3 && window.WeDyBot && window.WeDyBot.notifyReaction) {
+      window.WeDyBot.notifyReaction('fav-milestone', 3);
+    }
     updateGlobalUI();
+    if (currentSpotlightItem && currentSpotlightItem.p === id) renderWedySpotlight(id);
     if (activeCat === 'favorites') renderGrid();
     else updateCardUI(id);
   }
@@ -738,6 +749,62 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  let currentSpotlightItem = null;
+  const wedySpotlightSection = $('wedySpotlightSection');
+  const wedySpotlightAvatar = $('wedySpotlightAvatar');
+  const wedySpotlightSpeech = $('wedySpotlightSpeech');
+  const wedySpotlightThumb = $('wedySpotlightThumb');
+  const wedySpotlightTitle = $('wedySpotlightTitle');
+  const wedySpotlightCat = $('wedySpotlightCat');
+  const wedySpotlightOpen = $('wedySpotlightOpen');
+  const wedySpotlightNext = $('wedySpotlightNext');
+  const wedySpotlightModelBtn = $('wedySpotlightModelBtn');
+
+  function renderWedySpotlight(excludeId) {
+    if (!wedySpotlightSection || !window.WeDyBot || !window.WeDyBot.pickFreshModel) return;
+    const item = window.WeDyBot.pickFreshModel(excludeId);
+    if (!item) {
+      wedySpotlightSection.classList.add('hidden');
+      currentSpotlightItem = null;
+      return;
+    }
+    currentSpotlightItem = item;
+    wedySpotlightSection.classList.remove('hidden');
+    const titleText = getLocalized(item.t);
+    const catText = getLocalizedCat(item.c);
+    if (wedySpotlightSpeech) wedySpotlightSpeech.textContent = window.WeDyBot.getSpotlightText(titleText);
+    if (wedySpotlightTitle) wedySpotlightTitle.textContent = titleText;
+    if (wedySpotlightCat) wedySpotlightCat.textContent = (CATEGORY_EMOJI[item.c] ? CATEGORY_EMOJI[item.c] + ' ' : '') + catText;
+    if (wedySpotlightThumb) {
+      if (item.i) {
+        wedySpotlightThumb.innerHTML = `<img src="${escapeHTML(item.i)}" alt="${escapeHTML(titleText)}" loading="lazy">`;
+      } else {
+        wedySpotlightThumb.innerHTML = '<span aria-hidden="true">📋</span>';
+      }
+    }
+    if (wedySpotlightAvatar) {
+      wedySpotlightAvatar.classList.remove('wedy-pop');
+      void wedySpotlightAvatar.offsetWidth;
+      wedySpotlightAvatar.classList.add('wedy-pop');
+    }
+  }
+
+  if (wedySpotlightOpen) {
+    wedySpotlightOpen.addEventListener('click', () => {
+      if (currentSpotlightItem) openModal(currentSpotlightItem);
+    });
+  }
+  if (wedySpotlightModelBtn) {
+    wedySpotlightModelBtn.addEventListener('click', () => {
+      if (currentSpotlightItem) openModal(currentSpotlightItem);
+    });
+  }
+  if (wedySpotlightNext) {
+    wedySpotlightNext.addEventListener('click', () => {
+      renderWedySpotlight(currentSpotlightItem ? currentSpotlightItem.p : null);
+    });
+  }
+
   function renderRecent() {
     if (!recentSection || !recentGrid || !LegoStore.getRecent) return;
     const recentIds = LegoStore.getRecent();
@@ -750,6 +817,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Render Home Hub
   function renderHome() {
+    renderWedySpotlight(currentSpotlightItem ? currentSpotlightItem.p : null);
     renderRecent();
 
     // Trending: Random 8 items
@@ -1378,9 +1446,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!LegoStore.isBuilt(active.id)) {
       LegoStore.toggleBuilt(active.id, LEGO_DATA);
+      if (LegoStore.getBuiltItems().length === 1 && window.WeDyBot && window.WeDyBot.notifyReaction) {
+        window.WeDyBot.notifyReaction('first-build');
+      }
     }
     updateGlobalUI();
     updateCardUI(active.id);
+    if (currentSpotlightItem && currentSpotlightItem.p === active.id) renderWedySpotlight(active.id);
     if (activeCat === 'built') renderGrid();
     triggerLegoConfetti();
 

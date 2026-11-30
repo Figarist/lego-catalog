@@ -239,6 +239,29 @@
                     </div>
                 </section>
 
+                <section class="wedy-spotlight-section hidden" id="wedySpotlightSection" aria-label="WeDy Spotlight">
+                    <div class="wedy-spotlight-card">
+                        <div class="wedy-spotlight-mascot">
+                            <img src="icons/wedy-roulette.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-spotlight-avatar" id="wedySpotlightAvatar" loading="lazy">
+                        </div>
+                        <div class="wedy-spotlight-body">
+                            <span class="wedy-spotlight-badge" data-i18n="wedy_spotlight_badge">🤖 Вейді підглянув для тебе</span>
+                            <p class="wedy-spotlight-speech" id="wedySpotlightSpeech"></p>
+                            <div class="wedy-spotlight-actions">
+                                <button type="button" class="btn btn--primary wedy-spotlight-open" id="wedySpotlightOpen" data-i18n="wedy_spotlight_open">Спробувати цю! 🚀</button>
+                                <button type="button" class="btn wedy-spotlight-next" id="wedySpotlightNext" data-i18n="wedy_spotlight_next">Іншу ідею 🎲</button>
+                            </div>
+                        </div>
+                        <button type="button" class="wedy-spotlight-model" id="wedySpotlightModelBtn">
+                            <div class="wedy-spotlight-thumb" id="wedySpotlightThumb"></div>
+                            <div class="wedy-spotlight-meta">
+                                <div class="wedy-spotlight-title" id="wedySpotlightTitle"></div>
+                                <div class="wedy-spotlight-cat" id="wedySpotlightCat"></div>
+                            </div>
+                        </button>
+                    </div>
+                </section>
+
                 <section class="recent-section horizontal-row-wrap hidden" id="recentSection">
                     <div class="section-header">
                         <h3 data-i18n="section_recent">⏱️ Нещодавно переглянуті</h3>
@@ -621,6 +644,7 @@
     </footer>
 
     <!-- WeDy Interactive Companion Chat -->
+    <div id="wedyFabToast" class="wedy-fab-toast" role="status" aria-live="polite"></div>
     <button type="button" id="wedyChatFab" class="wedy-chat-fab" aria-expanded="false" aria-controls="wedyChatPanel" aria-label="Помічник Вейді" data-i18n-aria="wedy_fab_label" title="Помічник Вейді" data-i18n-title="wedy_fab_label">
         <img src="icons/wedy-wave.webp" alt="" aria-hidden="true" class="wedy-fab-img">
         <span class="wedy-fab-dot" aria-hidden="true"></span>
@@ -635,14 +659,16 @@
             <button type="button" id="wedyChatClose" class="wedy-chat-close" aria-label="Закрити" data-i18n-aria="aria_close">&times;</button>
         </div>
         <div id="wedyChatMessages" class="wedy-chat-messages" aria-live="polite"></div>
-        <div class="wedy-quick-bar">
-            <button type="button" class="wedy-quick-chip" data-action="recommend" data-i18n="wedy_chip_recommend">🎯 Порадь модель</button>
-            <button type="button" class="wedy-quick-chip" data-action="roulette" data-i18n="wedy_chip_roulette">🎡 Рулетка</button>
-            <button type="button" class="wedy-quick-chip" data-action="tip" data-i18n="wedy_chip_tip">⚙️ Секрет</button>
-            <button type="button" class="wedy-quick-chip" data-action="progress" data-i18n="wedy_chip_progress">🏆 Мій ранг</button>
-            <button type="button" class="wedy-quick-chip" data-action="quiz" data-i18n="wedy_chip_quiz">🧠 Вікторина</button>
+        <div id="wedyMenuPopover" class="wedy-menu-popover" role="menu" hidden>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="recommend" data-i18n="wedy_chip_recommend">🎯 Порадь модель</button>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="peek" data-i18n="wedy_chip_peek">👀 Покажи на сторінці</button>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="roulette" data-i18n="wedy_chip_roulette">🎡 Рулетка</button>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="tip" data-i18n="wedy_chip_tip">⚙️ Секрет</button>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="progress" data-i18n="wedy_chip_progress">🏆 Мій ранг</button>
+            <button type="button" class="wedy-menu-item" role="menuitem" data-action="quiz" data-i18n="wedy_chip_quiz">🧠 Вікторина</button>
         </div>
         <form id="wedyChatForm" class="wedy-chat-form" autocomplete="off">
+            <button type="button" id="wedyMenuToggle" class="wedy-menu-toggle" aria-expanded="false" aria-controls="wedyMenuPopover" aria-label="Меню команд" data-i18n-aria="wedy_menu_aria" title="Меню команд" data-i18n-title="wedy_menu_aria">⚡</button>
             <input type="text" id="wedyChatInput" class="wedy-chat-input" placeholder="Напиши модель або питання..." data-i18n="wedy_input_placeholder">
             <button type="submit" class="wedy-chat-send" aria-label="Надіслати" data-i18n-aria="wedy_send_aria">➤</button>
         </form>
