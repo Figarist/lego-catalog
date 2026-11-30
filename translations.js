@@ -201,7 +201,12 @@ const I18N_DATA = {
         "wedy_chip_roulette": "🎡 Рулетка",
         "wedy_chip_tip": "⚙️ Секрет",
         "wedy_chip_progress": "🏆 Мій ранг",
-        "wedy_chip_quiz": "🧠 Вікторина"
+        "wedy_chip_quiz": "🧠 Вікторина",
+        "wedy_chip_peek": "👀 Покажи на сторінці",
+        "wedy_menu_aria": "Меню команд",
+        "wedy_spotlight_badge": "🤖 Вейді підглянув для тебе",
+        "wedy_spotlight_open": "Спробувати цю! 🚀",
+        "wedy_spotlight_next": "Іншу ідею 🎲"
     },
     "en": {
         "app_title": "BrickBot Study Archive — for LEGO® WeDo 2.0 🧱",
@@ -402,7 +407,12 @@ const I18N_DATA = {
         "wedy_chip_roulette": "🎡 Wheel",
         "wedy_chip_tip": "⚙️ Pro tip",
         "wedy_chip_progress": "🏆 My rank",
-        "wedy_chip_quiz": "🧠 Quiz"
+        "wedy_chip_quiz": "🧠 Quiz",
+        "wedy_chip_peek": "👀 Show on page",
+        "wedy_menu_aria": "Commands menu",
+        "wedy_spotlight_badge": "🤖 WeDy picked for you",
+        "wedy_spotlight_open": "Try this one! 🚀",
+        "wedy_spotlight_next": "Another idea 🎲"
     },
     "ru": {
         "app_title": "BrickBot Study Archive — схемы для LEGO® WeDo 2.0 🧱",
@@ -603,7 +613,12 @@ const I18N_DATA = {
         "wedy_chip_roulette": "🎡 Рулетка",
         "wedy_chip_tip": "⚙️ Секрет",
         "wedy_chip_progress": "🏆 Мой ранг",
-        "wedy_chip_quiz": "🧠 Викторина"
+        "wedy_chip_quiz": "🧠 Викторина",
+        "wedy_chip_peek": "👀 Покажи на странице",
+        "wedy_menu_aria": "Меню команд",
+        "wedy_spotlight_badge": "🤖 Вэйди выбрал для тебя",
+        "wedy_spotlight_open": "Попробовать эту! 🚀",
+        "wedy_spotlight_next": "Другую идею 🎲"
     },
     "pl": {
         "app_title": "BrickBot Study Archive — schematy dla LEGO® WeDo 2.0 🧱",
@@ -804,7 +819,12 @@ const I18N_DATA = {
         "wedy_chip_roulette": "🎡 Koło",
         "wedy_chip_tip": "⚙️ Trik",
         "wedy_chip_progress": "🏆 Moja ranga",
-        "wedy_chip_quiz": "🧠 Quiz"
+        "wedy_chip_quiz": "🧠 Quiz",
+        "wedy_chip_peek": "👀 Pokaż na stronie",
+        "wedy_menu_aria": "Menu poleceń",
+        "wedy_spotlight_badge": "🤖 WeDy wybrał dla Ciebie",
+        "wedy_spotlight_open": "Spróbuj ten! 🚀",
+        "wedy_spotlight_next": "Inny pomysł 🎲"
     },
     "ko": {
         "app_title": "BrickBot Study Archive — LEGO® WeDo 2.0 안내 🧱",
@@ -1005,7 +1025,12 @@ const I18N_DATA = {
         "wedy_chip_roulette": "🎡 룰렛",
         "wedy_chip_tip": "⚙️ 꿀팁",
         "wedy_chip_progress": "🏆 내 등급",
-        "wedy_chip_quiz": "🧠 퀴즈"
+        "wedy_chip_quiz": "🧠 퀴즈",
+        "wedy_chip_peek": "👀 페이지에서 보기",
+        "wedy_menu_aria": "명령 메뉴",
+        "wedy_spotlight_badge": "🤖 웨이디의 깜짝 추천",
+        "wedy_spotlight_open": "이거 만들어 볼래! 🚀",
+        "wedy_spotlight_next": "다른 아이디어 🎲"
     }
 
 
