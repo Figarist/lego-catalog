@@ -135,7 +135,7 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' та інші' : ''}.` : '.'),
     descTail: ' Безкоштовно для уроків робототехніки.',
     h1: (name, n) => `LEGO® WeDo 2.0: інструкції — ${name} (${n} ${slavicPlural(n, 'модель', 'моделі', 'моделей')})`,
-    intro: (name, n, ex) => `У категорії «${name}» зібрано ${n} безкоштовних PDF-${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} для LEGO® Education WeDo 2.0 — без реєстрації.` +
+    intro: (name, n, ex) => `У категорії «${name}» зібрано ${n} ${slavicPlural(n, 'безкоштовна PDF-інструкція', 'безкоштовні PDF-інструкції', 'безкоштовних PDF-інструкцій')} для LEGO® Education WeDo 2.0 — без реєстрації.` +
       (ex.length ? ` Зокрема: ${joinWith(ex, ' та ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'модель', 'моделі', 'моделей')}`,
     itemListName: name => `${name} — інструкції LEGO WeDo 2.0`,
@@ -237,7 +237,7 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' и другие' : ''}.` : '.'),
     descTail: ' Бесплатно для уроков робототехники.',
     h1: (name, n) => `LEGO® WeDo 2.0: инструкции — ${name} (${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')})`,
-    intro: (name, n, ex) => `В категории «${name}» собрано ${n} бесплатных PDF-инструкций для LEGO® Education WeDo 2.0 — без регистрации.` +
+    intro: (name, n, ex) => `В категории «${name}» собрано ${n} ${slavicPlural(n, 'бесплатная PDF-инструкция', 'бесплатные PDF-инструкции', 'бесплатных PDF-инструкций')} для LEGO® Education WeDo 2.0 — без регистрации.` +
       (ex.length ? ` Включает ${joinWith(ex, ' и ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')}`,
     itemListName: name => `${name} — инструкции LEGO WeDo 2.0`,
@@ -288,7 +288,7 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' i inne' : ''}.` : '.'),
     descTail: ' Za darmo na lekcje robotyki.',
     h1: (name, n) => `LEGO® WeDo 2.0: instrukcje — ${name} (${n} ${slavicPlural(n, 'model', 'modele', 'modeli')})`,
-    intro: (name, n, ex) => `Kategoria „${name}” zawiera ${n} darmowych instrukcji PDF do LEGO® Education WeDo 2.0 — bez rejestracji.` +
+    intro: (name, n, ex) => `Kategoria „${name}” zawiera ${n} ${slavicPlural(n, 'darmową instrukcję', 'darmowe instrukcje', 'darmowych instrukcji')} PDF do LEGO® Education WeDo 2.0 — bez rejestracji.` +
       (ex.length ? ` Zawiera m.in. ${joinWith(ex, ' oraz ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'model', 'modele', 'modeli')}`,
     itemListName: name => `${name} — instrukcje LEGO WeDo 2.0`,
