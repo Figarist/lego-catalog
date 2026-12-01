@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261201b-wp1-edu';
+const CACHE_NAME = 'wedo-catalog-v20261201c-wp1-edu-fix';
 const ASSETS = [
   './',
   './index.html',

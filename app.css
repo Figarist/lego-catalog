@@ -2239,7 +2239,7 @@ body{
 .lp-next{margin:28px 0 8px;padding:18px 20px;border:1px solid var(--surface2);border-radius:14px;background:var(--surface)}
 .lp-next p{font-weight:600;line-height:1.6;margin:0 0 14px;max-width:820px}
 .lp-next-list{margin:0;padding-left:20px;display:grid;gap:10px;max-width:820px;line-height:1.6}
-.lp-next-list a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.lp-next-list a,.lp-teacher a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .lp-section-title{font-size:1.3rem;font-weight:900;margin:8px 0 14px;color:var(--text)}
 .lp-grid{list-style:none;margin-bottom:32px}
 .lp-item{display:flex}
