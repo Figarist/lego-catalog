@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261130b-wedy-v2';
+const CACHE_NAME = 'wedo-catalog-v20261201a-wp1-funnel';
 const ASSETS = [
   './',
   './index.html',
