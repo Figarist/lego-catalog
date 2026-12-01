@@ -116,10 +116,17 @@ const LOCALES = {
   uk: {
     prefix: '', htmlLang: 'uk', ogLocale: 'uk_UA', langName: 'Українська', short: 'UK',
     hub: 'https://sivochka.com/uk/',
-    nextUrl: 'https://sivochka.com/uk/tutoring/scratch/?ref=lego-catalog',
+    nextTutoringUrl: 'https://sivochka.com/uk/tutoring/scratch/',
     nextTitle: 'Що далі після WeDo 2.0?',
-    nextText: 'Коли модель зібрана, найцікавіше — запрограмувати її поведінку. Наступний крок — власні ігри в Scratch, а згодом Python. Веду індивідуальні онлайн-заняття зі Scratch для дітей 6–10 років.',
-    nextBtn: 'Заняття зі Scratch →',
+    nextLead: 'Коли базові моделі зібрані, ось три наступні кроки:',
+    nextOpt1: 'Безкоштовні проєкти у Scratch із розширенням WeDo 2.0 — програмування датчиків і моторів блоками.',
+    nextOpt2Link: 'pyScratch',
+    nextOpt2Desc: 'безкоштовний конвертер для переходу зі Scratch на Python.',
+    nextOpt3Link: 'Індивідуальні заняття з Ігорем',
+    nextOpt3Desc: 'онлайн-уроки зі Scratch для учнів, які готові створювати власні ігри.',
+    teacherTitle: 'Для вашого уроку',
+    teacherBouncy: 'безкоштовний шумомір для телевізора чи проєктора в класі.',
+    teacher3d: 'браузерна студія для шкільного 3D-гуртка та друку.',
     // Cyrillic names first (Latin-only names such as "AT-AT" go last).
     preferCyrillic: true,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} LEGO WeDo 2.0`,
@@ -128,9 +135,8 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' та інші' : ''}.` : '.'),
     descTail: ' Безкоштовно для уроків робототехніки.',
     h1: (name, n) => `LEGO® WeDo 2.0: інструкції — ${name} (${n} ${slavicPlural(n, 'модель', 'моделі', 'моделей')})`,
-    intro: (name, n, ex) => `У категорії «${name}» зібрано ${n} ${slavicPlural(n, 'схема', 'схеми', 'схем')} збірки для наборів LEGO® Education WeDo 2.0` +
-      (ex.length ? `, зокрема ${joinWith(ex, ' та ')}` : '') +
-      '. Натисніть на модель, щоб відкрити покрокову інструкцію в новій вкладці.',
+    intro: (name, n, ex) => `У категорії «${name}» зібрано ${n} безкоштовних PDF-${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} для LEGO® Education WeDo 2.0 — без реєстрації.` +
+      (ex.length ? ` Зокрема: ${joinWith(ex, ' та ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'модель', 'моделі', 'моделей')}`,
     itemListName: name => `${name} — інструкції LEGO WeDo 2.0`,
     also: 'Також: ',
@@ -162,10 +168,17 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
-    nextUrl: 'https://sivochka.com/tutoring/scratch/?ref=lego-catalog',
-    nextTitle: 'What comes after WeDo 2.0?',
-    nextText: 'Once a model is built, the fun part is programming how it behaves. The next step is making your own games in Scratch, then Python. I teach 1-on-1 online Scratch lessons for kids ages 6–10.',
-    nextBtn: 'Scratch lessons →',
+    nextTutoringUrl: 'https://sivochka.com/tutoring/scratch/',
+    nextTitle: 'What after WeDo 2.0?',
+    nextLead: 'Once the core models are built, here are three next steps:',
+    nextOpt1: 'Free Scratch projects with the WeDo 2.0 extension — block coding for motors and sensors.',
+    nextOpt2Link: 'pyScratch',
+    nextOpt2Desc: 'free converter for moving from Scratch to Python.',
+    nextOpt3Link: '1-on-1 lessons with Ihor',
+    nextOpt3Desc: 'online Scratch lessons for students ready to build their own games.',
+    teacherTitle: 'For your lesson',
+    teacherBouncy: 'free noise meter for the classroom TV or projector.',
+    teacher3d: 'browser studio for a school 3D modeling and printing club.',
     preferCyrillic: false,
     title: (name, n) => `${name} — ${n} LEGO WeDo 2.0 ${enPlural(n, 'instruction', 'instructions')}`,
     titleShort: (name, n) => `${name} — ${n} WeDo 2.0 ${enPlural(n, 'guide', 'guides')}`,
@@ -173,9 +186,8 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' and more' : ''}.` : '.'),
     descTail: ' Free for robotics lessons.',
     h1: (name, n) => `LEGO® WeDo 2.0 instructions — ${name} (${n} ${enPlural(n, 'model', 'models')})`,
-    intro: (name, n, ex) => `The “${name}” category collects ${n} building ${enPlural(n, 'guide', 'guides')} for LEGO® Education WeDo 2.0 sets` +
-      (ex.length ? `, including ${joinWith(ex, ' and ')}` : '') +
-      '. Click a model to open its step-by-step instructions in a new tab.',
+    intro: (name, n, ex) => `The “${name}” category includes ${n} free PDF building ${enPlural(n, 'guide', 'guides')} for LEGO® Education WeDo 2.0, with no sign-up required.` +
+      (ex.length ? ` Includes ${joinWith(ex, ' and ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${enPlural(n, 'model', 'models')}`,
     itemListName: name => `${name} — LEGO WeDo 2.0 instructions`,
     also: 'Also: ',
@@ -207,10 +219,17 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/ru/',
-    nextUrl: 'https://sivochka.com/ru/tutoring/scratch/?ref=lego-catalog',
+    nextTutoringUrl: 'https://sivochka.com/ru/tutoring/scratch/',
     nextTitle: 'Что дальше после WeDo 2.0?',
-    nextText: 'Когда модель собрана, самое интересное — запрограммировать её поведение. Следующий шаг — свои игры в Scratch, а потом Python. Веду индивидуальные онлайн-занятия по Scratch для детей 6–10 лет.',
-    nextBtn: 'Занятия по Scratch →',
+    nextLead: 'Когда базовые модели собраны, вот три следующих шага:',
+    nextOpt1: 'Бесплатные проекты в Scratch с расширением WeDo 2.0 — программирование моторов и датчиков блоками.',
+    nextOpt2Link: 'pyScratch',
+    nextOpt2Desc: 'бесплатный конвертер для перехода со Scratch на Python.',
+    nextOpt3Link: 'Индивидуальные занятия с Игорем',
+    nextOpt3Desc: 'онлайн-уроки по Scratch для учеников, готовых создавать собственные игры.',
+    teacherTitle: 'Для вашего урока',
+    teacherBouncy: 'бесплатный шумомер для телевизора или проектора в классе.',
+    teacher3d: 'браузерная студия для школьного 3D-кружка и печати.',
     preferCyrillic: true,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} LEGO WeDo 2.0`,
     titleShort: (name, n) => `${name} — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} WeDo 2.0`,
@@ -218,9 +237,8 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' и другие' : ''}.` : '.'),
     descTail: ' Бесплатно для уроков робототехники.',
     h1: (name, n) => `LEGO® WeDo 2.0: инструкции — ${name} (${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')})`,
-    intro: (name, n, ex) => `В категории «${name}» собрано ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} сборки для наборов LEGO® Education WeDo 2.0` +
-      (ex.length ? `, в том числе ${joinWith(ex, ' и ')}` : '') +
-      '. Нажмите на модель, чтобы открыть пошаговую инструкцию в новой вкладке.',
+    intro: (name, n, ex) => `В категории «${name}» собрано ${n} бесплатных PDF-инструкций для LEGO® Education WeDo 2.0 — без регистрации.` +
+      (ex.length ? ` Включает ${joinWith(ex, ' и ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')}`,
     itemListName: name => `${name} — инструкции LEGO WeDo 2.0`,
     also: 'Также: ',
@@ -252,10 +270,17 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
-    nextUrl: 'https://sivochka.com/tutoring/scratch/?ref=lego-catalog',
+    nextTutoringUrl: 'https://sivochka.com/pl/tutoring/scratch/',
     nextTitle: 'Co dalej po WeDo 2.0?',
-    nextText: 'Gdy model jest już złożony, najciekawsze jest zaprogramowanie jego zachowania. Kolejny krok to własne gry w Scratch, a potem Python. Prowadzę indywidualne lekcje Scratch online dla dzieci w wieku 6–10 lat.',
-    nextBtn: 'Lekcje Scratch →',
+    nextLead: 'Gdy podstawowe modele są gotowe, oto trzy kolejne kroki:',
+    nextOpt1: 'Darmowe projekty w Scratch z rozszerzeniem WeDo 2.0 — programowanie silników i czujników blokami.',
+    nextOpt2Link: 'pyScratch',
+    nextOpt2Desc: 'darmowy konwerter ułatwiający przejście ze Scratcha do Pythona.',
+    nextOpt3Link: 'Lekcje indywidualne z Igorem',
+    nextOpt3Desc: 'zajęcia online ze Scratcha dla uczniów gotowych na własne gry.',
+    teacherTitle: 'Na Twoją lekcję',
+    teacherBouncy: 'darmowy miernik hałasu na telewizor lub projektor w klasie.',
+    teacher3d: 'studio w przeglądarce dla szkolnego koła 3D i druku.',
     preferCyrillic: false,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} LEGO WeDo 2.0`,
     titleShort: (name, n) => `${name} — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} WeDo 2.0`,
@@ -263,9 +288,8 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' i inne' : ''}.` : '.'),
     descTail: ' Za darmo na lekcje robotyki.',
     h1: (name, n) => `LEGO® WeDo 2.0: instrukcje — ${name} (${n} ${slavicPlural(n, 'model', 'modele', 'modeli')})`,
-    intro: (name, n, ex) => `W kategorii „${name}” zebrano ${n} ${slavicPlural(n, 'schemat', 'schematy', 'schematów')} budowy dla zestawów LEGO® Education WeDo 2.0` +
-      (ex.length ? `, w tym ${joinWith(ex, ' oraz ')}` : '') +
-      '. Kliknij model, aby otworzyć instrukcję krok po kroku w nowej karcie.',
+    intro: (name, n, ex) => `Kategoria „${name}” zawiera ${n} darmowych instrukcji PDF do LEGO® Education WeDo 2.0 — bez rejestracji.` +
+      (ex.length ? ` Zawiera m.in. ${joinWith(ex, ' oraz ')}.` : ''),
     section: (name, n) => `${name}: ${n} ${slavicPlural(n, 'model', 'modele', 'modeli')}`,
     itemListName: name => `${name} — instrukcje LEGO WeDo 2.0`,
     also: 'Również: ',
@@ -297,10 +321,17 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
-    nextUrl: 'https://sivochka.com/tutoring/scratch/?ref=lego-catalog',
+    nextTutoringUrl: 'https://sivochka.com/ko/tutoring/scratch/',
     nextTitle: 'WeDo 2.0 다음 단계는 무엇인가요?',
-    nextText: '모델을 조립한 뒤 가장 재미있는 부분은 동작을 프로그래밍하는 것입니다. 다음 단계는 Scratch로 나만의 게임을 만들고, 이어서 Python을 배우는 것입니다. 6–10세 어린이를 위한 1:1 온라인 Scratch 수업을 진행하고 있습니다.',
-    nextBtn: 'Scratch 수업 보기 →',
+    nextLead: '기본 모델 조립을 마쳤다면 다음 세 가지 단계를 살펴보세요:',
+    nextOpt1: 'WeDo 2.0 확장을 활용한 무료 Scratch 프로젝트 — 블록 코딩으로 모터와 센서를 제어합니다.',
+    nextOpt2Link: 'pyScratch',
+    nextOpt2Desc: 'Scratch에서 Python으로 넘어갈 때 쓰는 무료 변환기입니다.',
+    nextOpt3Link: '이호르와의 1:1 수업',
+    nextOpt3Desc: '나만의 게임을 만들 준비가 된 학생을 위한 온라인 Scratch 수업입니다.',
+    teacherTitle: '수업 시간 도구',
+    teacherBouncy: '교실 TV나 프로젝터용 무료 소음 측정기입니다.',
+    teacher3d: '학교 3D 모델링·프린팅 동아리를 위한 브라우저 스튜디오입니다.',
     preferCyrillic: false,
     title: (name, n) => `${name} — LEGO WeDo 2.0 조립 설명서 ${n}개`,
     titleShort: (name, n) => `${name} — WeDo 2.0 ${n}개`,
@@ -308,9 +339,8 @@ const LOCALES = {
       (ex.length ? `: ${ex.join(', ')}${more ? ' 등' : ''}.` : '.'),
     descTail: ' 로봇 공학 수업용 무료 제공.',
     h1: (name, n) => `LEGO® WeDo 2.0 조립 설명서 — ${name} (${n}개 모델)`,
-    intro: (name, n, ex) => `«${name}» 카테고리에는 LEGO® Education WeDo 2.0 세트용 조립 설명서 ${n}개가 모여 있습니다` +
-      (ex.length ? ` (${ex.join(', ')})` : '') +
-      '. 모델을 클릭하면 새 탭에서 단계별 설명서가 열립니다.',
+    intro: (name, n, ex) => `«${name}» 카테고리에는 회원가입 없이 무료로 이용할 수 있는 LEGO® Education WeDo 2.0 PDF 조립 설명서 ${n}개가 포함되어 있습니다.` +
+      (ex.length ? ` (${ex.join(', ')})` : ''),
     section: (name, n) => `${name}: ${n}개 모델`,
     itemListName: name => `${name} — LEGO WeDo 2.0 조립 설명서`,
     also: '함께 보기: ',
@@ -621,11 +651,7 @@ ${siblings}
             </ul>
         </nav>
 
-        <aside class="lp-next" aria-labelledby="lpNextTitle">
-            <h2 id="lpNextTitle" class="lp-section-title">${esc(L.nextTitle)}</h2>
-            <p>${esc(L.nextText)}</p>
-            <a class="lp-app-btn" href="${L.nextUrl}" data-goatcounter-click="lego-tutoring-scratch">${esc(L.nextBtn)}</a>
-        </aside>
+${renderNextAsides(L, `lego-${lang}-${cat.slug}`)}
     </main>
 
 ${renderFooter(L, t, appHref, legalHref)}
@@ -633,6 +659,26 @@ ${LANG_DROPDOWN_SCRIPT}
 </body>
 </html>
 `;
+}
+
+function renderNextAsides(L, refTag) {
+  return `        <aside class="lp-next" aria-labelledby="lpNextTitle">
+            <h2 id="lpNextTitle" class="lp-section-title">${esc(L.nextTitle)}</h2>
+            <p class="lp-next-lead">${esc(L.nextLead)}</p>
+            <ol class="lp-next-list">
+                <li>${esc(L.nextOpt1)}</li>
+                <li><a href="https://sivochka.com/pyScratch/?ref=${esc(refTag)}">${esc(L.nextOpt2Link)}</a> — ${esc(L.nextOpt2Desc)}</li>
+                <li><a href="${L.nextTutoringUrl}?ref=${esc(refTag)}" data-goatcounter-click="lego-tutoring-scratch">${esc(L.nextOpt3Link)}</a> — ${esc(L.nextOpt3Desc)}</li>
+            </ol>
+        </aside>
+
+        <aside class="lp-next lp-teacher" aria-labelledby="lpTeacherTitle">
+            <h2 id="lpTeacherTitle" class="lp-section-title">${esc(L.teacherTitle)}</h2>
+            <ul class="lp-next-list">
+                <li><a href="https://sivochka.com/bouncy/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-bouncy">Bouncy</a> — ${esc(L.teacherBouncy)}</li>
+                <li><a href="https://sivochka.com/3d-club-studio/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-3d">3D Club Studio</a> — ${esc(L.teacher3d)}</li>
+            </ul>
+        </aside>`;
 }
 
 function renderFooter(L, t, appHref, legalHref) {
@@ -816,6 +862,8 @@ ${catItems}
             <h2 id="lpFaqTitle" class="lp-section-title">${esc(A.faqTitle)}</h2>
 ${faqItems}
         </section>
+
+${renderNextAsides(L, `lego-${lang}-root`)}
     </main>
 
 ${renderFooter(L, t, appHref, legalHref)}
