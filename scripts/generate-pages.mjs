@@ -682,7 +682,7 @@ function renderNextAsides(L, refTag) {
             <ul class="lp-next-list">
                 <li><a href="https://sivochka.com/bouncy/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-bouncy">Bouncy</a> — ${esc(L.teacherBouncy)}</li>
                 <li><a href="https://sivochka.com/3d-club-studio/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-3d">3D Club Studio</a> — ${esc(L.teacher3d)}</li>
-                <li><a href="${L.hub}education/?ref=${esc(refTag)}">${esc(L.teacherEdu)}</a></li>
+                <li><a href="${L.hub}education/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-education">${esc(L.teacherEdu)}</a></li>
             </ul>
         </aside>`;
 }
