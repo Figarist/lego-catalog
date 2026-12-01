@@ -543,7 +543,7 @@ function renderCategoryPage(cat, ctx, lang) {
       return o ? o.names[lang] : c;
     });
     const img = it.i
-      ? `<img src="${esc(relRoot + encodeURI(it.i))}" alt="${label}" loading="lazy" decoding="async">`
+      ? `<img src="${esc(relRoot + encodeURI(it.i))}" alt="${label}" width="320" height="240" loading="lazy" decoding="async">`
       : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
     const href = instructionHref(it.p, relRoot);
     const note = href
