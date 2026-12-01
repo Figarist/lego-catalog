@@ -127,6 +127,7 @@ const LOCALES = {
     teacherTitle: 'Для вашого уроку',
     teacherBouncy: 'безкоштовний шумомір для телевізора чи проєктора в класі.',
     teacher3d: 'браузерна студія для шкільного 3D-гуртка та друку.',
+    teacherEdu: 'Усі інструменти для класу →',
     // Cyrillic names first (Latin-only names such as "AT-AT" go last).
     preferCyrillic: true,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} LEGO WeDo 2.0`,
@@ -179,6 +180,7 @@ const LOCALES = {
     teacherTitle: 'For your lesson',
     teacherBouncy: 'free noise meter for the classroom TV or projector.',
     teacher3d: 'browser studio for a school 3D modeling and printing club.',
+    teacherEdu: 'All classroom tools →',
     preferCyrillic: false,
     title: (name, n) => `${name} — ${n} LEGO WeDo 2.0 ${enPlural(n, 'instruction', 'instructions')}`,
     titleShort: (name, n) => `${name} — ${n} WeDo 2.0 ${enPlural(n, 'guide', 'guides')}`,
@@ -230,6 +232,7 @@ const LOCALES = {
     teacherTitle: 'Для вашего урока',
     teacherBouncy: 'бесплатный шумомер для телевизора или проектора в классе.',
     teacher3d: 'браузерная студия для школьного 3D-кружка и печати.',
+    teacherEdu: 'Все инструменты для класса →',
     preferCyrillic: true,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} LEGO WeDo 2.0`,
     titleShort: (name, n) => `${name} — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} WeDo 2.0`,
@@ -281,6 +284,7 @@ const LOCALES = {
     teacherTitle: 'Na Twoją lekcję',
     teacherBouncy: 'darmowy miernik hałasu na telewizor lub projektor w klasie.',
     teacher3d: 'studio w przeglądarce dla szkolnego koła 3D i druku.',
+    teacherEdu: 'Wszystkie narzędzia dla klasy →',
     preferCyrillic: false,
     title: (name, n) => `${name} — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} LEGO WeDo 2.0`,
     titleShort: (name, n) => `${name} — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} WeDo 2.0`,
@@ -332,6 +336,7 @@ const LOCALES = {
     teacherTitle: '수업 시간 도구',
     teacherBouncy: '교실 TV나 프로젝터용 무료 소음 측정기입니다.',
     teacher3d: '학교 3D 모델링·프린팅 동아리를 위한 브라우저 스튜디오입니다.',
+    teacherEdu: '모든 수업 도구 보기 →',
     preferCyrillic: false,
     title: (name, n) => `${name} — LEGO WeDo 2.0 조립 설명서 ${n}개`,
     titleShort: (name, n) => `${name} — WeDo 2.0 ${n}개`,
@@ -677,6 +682,7 @@ function renderNextAsides(L, refTag) {
             <ul class="lp-next-list">
                 <li><a href="https://sivochka.com/bouncy/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-bouncy">Bouncy</a> — ${esc(L.teacherBouncy)}</li>
                 <li><a href="https://sivochka.com/3d-club-studio/?ref=${esc(refTag)}" data-goatcounter-click="lego-teacher-3d">3D Club Studio</a> — ${esc(L.teacher3d)}</li>
+                <li><a href="${L.hub}education/?ref=${esc(refTag)}">${esc(L.teacherEdu)}</a></li>
             </ul>
         </aside>`;
 }
