@@ -406,6 +406,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Update active language dropdown
     const langCurrentCode = $('langCurrentCode');
     if (langCurrentCode) langCurrentCode.textContent = lang.toUpperCase();
+    const langToggleBtn = $('langToggle');
+    if (langToggleBtn) langToggleBtn.setAttribute('aria-label', `Language: ${lang.toUpperCase()}`);
     document.querySelectorAll('.lang-option').forEach(btn => {
       const isCur = btn.dataset.lang === lang;
       btn.classList.toggle('active', isCur);

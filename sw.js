@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261201d-wp6-img-a11y';
+const CACHE_NAME = 'wedo-catalog-v20261201e-wp6-round2';
 const ASSETS = [
   './',
   './index.html',
