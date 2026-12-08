@@ -665,6 +665,7 @@ ${renderNextAsides(L, `lego-${lang}-${cat.slug}`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
+    <script src="${relRoot}snow.js" defer></script>
 </body>
 </html>
 `;
@@ -882,6 +883,7 @@ ${renderNextAsides(L, `lego-${lang}-root`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
+    <script src="${relRoot}snow.js" defer></script>
 </body>
 </html>
 `;

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261208a-seasonal';
+const CACHE_NAME = 'wedo-catalog-v20261208b-snow';
 const ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const ASSETS = [
   './store.js',
   './translations.js',
   './roulette.js',
+  './snow.js',
   './manifest.json',
   './favicon.svg',
   './icons/icon-192x192.png',
