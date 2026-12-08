@@ -2256,6 +2256,13 @@ body{
 .lp-cat.is-current{border-color:var(--yellow)}
 .lp-cnt{font-size:.75rem;color:var(--text2);font-weight:800}
 .seo-cat-nav{display:flex;flex-direction:column;gap:12px}
+.lp-seasonal{margin:0 0 20px}
+.lp-seasonal-link{
+  display:flex;align-items:center;min-height:44px;padding:10px 16px;
+  border-radius:var(--r-pill);background:var(--surface);border:2px solid var(--yellow);
+  color:var(--text);font-weight:800;font-size:.95rem;line-height:1.3;text-decoration:none;
+}
+.lp-seasonal-link:hover{border-color:var(--green)}
 @media(max-width:600px){
   .lp-header{justify-content:center}
   .lp-hero{padding:18px 16px}
