@@ -341,7 +341,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const key = el.dataset.i18n;
       if (I18N_DATA[lang] && I18N_DATA[lang][key]) {
         if (el.tagName === 'INPUT') el.placeholder = I18N_DATA[lang][key];
-        else el.textContent = I18N_DATA[lang][key];
+        else el.textContent = el.dataset.n ? I18N_DATA[lang][key].replace('{n}', el.dataset.n) : I18N_DATA[lang][key];
       }
     });
 
