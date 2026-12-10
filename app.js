@@ -415,13 +415,17 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Refresh dynamic content
+    updateGlobalUI();
     rebuildSearchIndex();
     renderCategories();
     updateThemeBtn();
     updateRouletteSoundBtn();
     if (window.WeDyBot && window.WeDyBot.refreshLang) window.WeDyBot.refreshLang();
     if (activeCat === 'home') renderHome();
-    else switchView(activeCat, '', ''); // refresh current view
+    else {
+      const catEmoji = activeCat === CAT_KEY_NEW ? '🆕' : (activeCat === CAT_KEY_OFFICIAL ? '📋' : ((typeof CATEGORY_EMOJI !== 'undefined' && CATEGORY_EMOJI[activeCat]) || ''));
+      switchView(activeCat, activeCat, catEmoji); // refresh current view with localized title
+    }
   }
 
   // Lang Dropdown Listeners

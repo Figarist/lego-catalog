@@ -4445,9 +4445,13 @@
     </footer>
     <script>
     (function(){
+      var pageLang=document.documentElement.lang||'uk';
+      function saveLang(l){try{localStorage.setItem('app_lang',l);}catch(_){}}
+      document.querySelectorAll('.lp-app-btn,.footer-links a[href$="/"],.footer-links a[href*="legal.html"]').forEach(function(a){a.addEventListener('click',function(){saveLang(pageLang);});});
       var dd=document.querySelector('.lang-dropdown');if(!dd)return;
       var btn=dd.querySelector('.lang-toggle'),menu=dd.querySelector('.lang-menu');
       if(!btn||!menu)return;
+      dd.querySelectorAll('.lang-option[lang]').forEach(function(a){a.addEventListener('click',function(){saveLang(a.getAttribute('lang'));});});
       function close(){menu.hidden=true;btn.setAttribute('aria-expanded','false');}
       btn.addEventListener('click',function(e){e.stopPropagation();var o=menu.hidden;menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');});
       document.addEventListener('click',function(e){if(!menu.hidden&&!dd.contains(e.target))close();});

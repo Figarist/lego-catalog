@@ -99,6 +99,45 @@ while ((fm = FAQ_TAG_RE.exec(indexHtml)) !== null) {
   }
 }
 
+// Verify wedy-bot.js BOT_I18N parity across all 5 locales
+const wedySrc = readFileSync(join(ROOT, 'wedy-bot.js'), 'utf8');
+const wedyMatch = wedySrc.match(/const BOT_I18N = (\{[\s\S]*?\n  \});/);
+if (!wedyMatch) {
+  errors.push('wedy-bot.js is missing BOT_I18N');
+} else {
+  const wedyCtx = {};
+  vm.runInNewContext(`globalThis.__BOT_I18N = ${wedyMatch[1]}`, wedyCtx);
+  const BOT_I18N = wedyCtx.__BOT_I18N;
+  const botKeys = new Set(Object.keys(BOT_I18N.uk || {}));
+  for (const lang of LANGS) {
+    if (!BOT_I18N[lang]) {
+      errors.push(`wedy-bot.js BOT_I18N is missing locale "${lang}"`);
+      continue;
+    }
+    for (const k of botKeys) {
+      if (!(k in BOT_I18N[lang])) {
+        errors.push(`wedy-bot.js BOT_I18N.${lang} is missing key "${k}"`);
+      } else if (Array.isArray(BOT_I18N.uk[k]) && (!Array.isArray(BOT_I18N[lang][k]) || BOT_I18N[lang][k].length === 0)) {
+        errors.push(`wedy-bot.js BOT_I18N.${lang}.${k} must be a non-empty array`);
+      }
+    }
+  }
+}
+
+// Verify index.html body has no hardcoded Cyrillic outside lang-option, generated category links, and data-i18n elements
+const indexBody = indexHtml
+  .replace(/<head[\s\S]*?<\/head>/i, '')
+  .replace(/<script[\s\S]*?<\/script>/gi, '')
+  .replace(/<style[\s\S]*?<\/style>/gi, '')
+  .replace(/<!-- GENERATED:category-links:start[\s\S]*?GENERATED:category-links:end -->/, '')
+  .replace(/<([a-z0-9]+)\b[^>]*\bdata-i18n="[^"]+"[^>]*>[\s\S]*?<\/\1>/gi, '');
+const CYR_RE = /[а-яА-ЯёЁєіїґЄІЇҐ]/;
+for (const line of indexBody.split(/\r?\n/)) {
+  if (CYR_RE.test(line) && !/data-i18n/.test(line) && !/class="lang-option"/.test(line)) {
+    errors.push(`index.html body has untranslated Cyrillic without data-i18n: ${line.trim().slice(0, 100)}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`i18n check FAILED (${errors.length} issue(s)):`);
   for (const e of errors) console.error(' - ' + e);

@@ -77,7 +77,7 @@ window.LegoStore = (function() {
             const cleanUrl = window.location.pathname + (qs ? '?' + qs : '') + window.location.hash;
             try { window.history.replaceState(null, '', cleanUrl); } catch (e) { /* ignore */ }
         }
-    } else if (refLang && supportedLangs.includes(refLang)) {
+    } else if (!currentLang && refLang && supportedLangs.includes(refLang)) {
         currentLang = refLang;
         localStorage.setItem('app_lang', currentLang);
     }
@@ -89,8 +89,8 @@ window.LegoStore = (function() {
         } else {
             const langs = (navigator.languages && navigator.languages.length)
                 ? navigator.languages
-                : [navigator.language || navigator.userLanguage || 'uk'];
-            currentLang = 'uk';
+                : [navigator.language || navigator.userLanguage || 'en'];
+            currentLang = 'en';
             for (let i = 0; i < langs.length; i++) {
                 const base = String(langs[i] || '').toLowerCase().split('-')[0];
                 if (supportedLangs.includes(base)) {
