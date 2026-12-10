@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Localized SEO category links
     const catPrefix = lang === 'uk' ? '' : `${lang}/`;
-    document.querySelectorAll('.seo-cats a.lp-cat').forEach(a => {
+    document.querySelectorAll('.seo-cat-nav a.lp-cat').forEach(a => {
       const ukName = a.dataset.catUk;
       const slug = a.dataset.catSlug;
       if (!ukName || !slug) return;
