@@ -271,7 +271,7 @@
           "name": "Jak wyszukiwać modele i filtrować je według tematu lub słów kluczowych?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w czterech językach (ukraiński, angielski, polski i rosyjski) i przełączają się natychmiast, bez przeładowania strony."
+            "text": "Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w pięciu językach (ukraiński, angielski, polski, rosyjski i koreański) i przełączają się natychmiast, bez przeładowania strony."
           }
         },
         {
@@ -390,7 +390,7 @@
             </details>
             <details class="seo-faq-item">
                 <summary class="seo-faq-summary">Jak wyszukiwać modele i filtrować je według tematu lub słów kluczowych?</summary>
-                <p class="seo-faq-answer">Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w czterech językach (ukraiński, angielski, polski i rosyjski) i przełączają się natychmiast, bez przeładowania strony.</p>
+                <p class="seo-faq-answer">Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w pięciu językach (ukraiński, angielski, polski, rosyjski i koreański) i przełączają się natychmiast, bez przeładowania strony.</p>
             </details>
             <details class="seo-faq-item">
                 <summary class="seo-faq-summary">Do czego służą Ruletka instrukcji i znacznik „Zbudowałem to!”?</summary>
@@ -456,9 +456,13 @@
     </footer>
     <script>
     (function(){
+      var pageLang=document.documentElement.lang||'uk';
+      function saveLang(l){try{localStorage.setItem('app_lang',l);}catch(_){}}
+      document.querySelectorAll('.lp-app-btn,.footer-links a[href$="/"],.footer-links a[href*="legal.html"]').forEach(function(a){a.addEventListener('click',function(){saveLang(pageLang);});});
       var dd=document.querySelector('.lang-dropdown');if(!dd)return;
       var btn=dd.querySelector('.lang-toggle'),menu=dd.querySelector('.lang-menu');
       if(!btn||!menu)return;
+      dd.querySelectorAll('.lang-option[lang]').forEach(function(a){a.addEventListener('click',function(){saveLang(a.getAttribute('lang'));});});
       function close(){menu.hidden=true;btn.setAttribute('aria-expanded','false');}
       btn.addEventListener('click',function(e){e.stopPropagation();var o=menu.hidden;menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');});
       document.addEventListener('click',function(e){if(!menu.hidden&&!dd.contains(e.target))close();});

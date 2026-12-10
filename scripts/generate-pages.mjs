@@ -165,7 +165,7 @@ const LOCALES = {
       faqTitle: '🧱 Frequently asked questions',
       faq: (n, c) => [
         [`How many models and categories does the LEGO WeDo 2.0 catalog contain?`, `The catalog covers ${n} models for the LEGO Education WeDo 2.0 core set (45300), grouped into ${c} categories: official LEGO instructions, animals, dinosaurs, robots, mechanisms, space, transport, walking machines and models without a smart hub.`],
-        [`How do I search and filter models by theme or keyword?`, `Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in four languages (Ukrainian, English, Polish and Russian) and switch instantly without reloading the page.`],
+        [`How do I search and filter models by theme or keyword?`, `Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in five languages (Ukrainian, English, Polish, Russian and Korean) and switch instantly without reloading the page.`],
         [`What are the Instruction Roulette and the “I built it!” tracker for?`, `The roulette picks a random robot to build when kids cannot decide. The “I built it!” mark, star ratings and favourites are stored locally in your browser and unlock playful achievements.`],
         [`Does the catalog work for free on tablets, smart boards and offline?`, `Yes. The web app has no external dependencies, is designed for touch screens and works as a PWA with a cached app shell, so it stays reliable during lessons. External PDF instructions open separately in Google Drive or your browser.`],
         [`Who made the catalog and who owns the rights to the instructions?`, `All LEGO® and WeDo® trademarks belong to the LEGO Group. The guides are collected for non-commercial educational use only, with no sales or monetization.`],
@@ -217,7 +217,7 @@ const LOCALES = {
       faqTitle: '🧱 Частые вопросы о каталоге',
       faq: (n, c) => [
         [`Сколько моделей и категорий в каталоге инструкций LEGO WeDo 2.0?`, `Каталог объединяет ${n} моделей для базового набора LEGO Education WeDo 2.0 (45300), разложенных по ${c} тематическим категориям: официальные инструкции LEGO, животные, динозавры, роботы, механизмы, космос, транспорт, шагающие механизмы и модели без смартхаба.`],
-        [`Как искать модели и фильтровать их по темам или ключевым словам?`, `Используйте строку мгновенного поиска в шапке интерактивного каталога или боковую панель категорий. Названия моделей и интерфейс переведены на четыре языка (украинский, английский, польский и русский) с мгновенным переключением без перезагрузки страницы.`],
+        [`Как искать модели и фильтровать их по темам или ключевым словам?`, `Используйте строку мгновенного поиска в шапке интерактивного каталога или боковую панель категорий. Названия моделей и интерфейс доступны на пяти языках (украинский, английский, польский, русский и корейский) с мгновенным переключением без перезагрузки страницы.`],
         [`Для чего нужны Рулетка инструкций и трекер «Я это собрал!»?`, `Рулетка случайно выбирает робота для сборки, когда детям трудно определиться. Отметка «Я это собрал!», оценки звёздами и избранное хранятся локально в браузере и открывают игровые достижения.`],
         [`Работает ли каталог бесплатно на планшетах, смарт-досках и офлайн?`, `Да. Веб-приложение не использует внешних зависимостей, адаптировано для сенсорных экранов и работает как PWA с кэшированием оболочки, поэтому стабильно на уроках. Внешние PDF-инструкции открываются отдельно в Google Drive или браузере.`],
         [`Кто создал каталог и кому принадлежат права на схемы?`, `Все торговые марки LEGO® и WeDo® принадлежат The LEGO Group. Схемы собраны исключительно в некоммерческих образовательных целях, без продаж и монетизации.`],
@@ -269,7 +269,7 @@ const LOCALES = {
       faqTitle: '🧱 Najczęstsze pytania o katalog',
       faq: (n, c) => [
         [`Ile modeli i kategorii zawiera katalog instrukcji LEGO WeDo 2.0?`, `Katalog obejmuje ${n} modeli do podstawowego zestawu LEGO Education WeDo 2.0 (45300), podzielonych na ${c} kategorii tematycznych: oficjalne instrukcje LEGO, zwierzęta, dinozaury, roboty, mechanizmy, kosmos, transport, maszyny kroczące i modele bez smart huba.`],
-        [`Jak wyszukiwać modele i filtrować je według tematu lub słów kluczowych?`, `Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w czterech językach (ukraiński, angielski, polski i rosyjski) i przełączają się natychmiast, bez przeładowania strony.`],
+        [`Jak wyszukiwać modele i filtrować je według tematu lub słów kluczowych?`, `Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w pięciu językach (ukraiński, angielski, polski, rosyjski i koreański) i przełączają się natychmiast, bez przeładowania strony.`],
         [`Do czego służą Ruletka instrukcji i znacznik „Zbudowałem to!”?`, `Ruletka losuje robota do zbudowania, gdy dzieciom trudno wybrać. Oznaczenie „Zbudowałem to!”, oceny gwiazdkami i ulubione są zapisywane lokalnie w przeglądarce i odblokowują osiągnięcia.`],
         [`Czy katalog działa za darmo na tabletach, tablicach interaktywnych i offline?`, `Tak. Aplikacja nie ma zewnętrznych zależności, jest dostosowana do ekranów dotykowych i działa jako PWA z buforowaną powłoką, więc sprawdza się na lekcjach. Zewnętrzne instrukcje PDF otwierają się osobno w Google Drive lub przeglądarce.`],
         [`Kto stworzył katalog i do kogo należą prawa do instrukcji?`, `Wszystkie znaki towarowe LEGO® i WeDo® należą do The LEGO Group. Schematy zebrano wyłącznie w niekomercyjnych celach edukacyjnych, bez sprzedaży i monetyzacji.`],
@@ -384,9 +384,13 @@ function renderLangDropdown(L, lang, hrefFor) {
 
 const LANG_DROPDOWN_SCRIPT = `    <script>
     (function(){
+      var pageLang=document.documentElement.lang||'uk';
+      function saveLang(l){try{localStorage.setItem('app_lang',l);}catch(_){}}
+      document.querySelectorAll('.lp-app-btn,.footer-links a[href$="/"],.footer-links a[href*="legal.html"]').forEach(function(a){a.addEventListener('click',function(){saveLang(pageLang);});});
       var dd=document.querySelector('.lang-dropdown');if(!dd)return;
       var btn=dd.querySelector('.lang-toggle'),menu=dd.querySelector('.lang-menu');
       if(!btn||!menu)return;
+      dd.querySelectorAll('.lang-option[lang]').forEach(function(a){a.addEventListener('click',function(){saveLang(a.getAttribute('lang'));});});
       function close(){menu.hidden=true;btn.setAttribute('aria-expanded','false');}
       btn.addEventListener('click',function(e){e.stopPropagation();var o=menu.hidden;menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');});
       document.addEventListener('click',function(e){if(!menu.hidden&&!dd.contains(e.target))close();});
@@ -980,7 +984,7 @@ let changed = 0;
 for (const [rel, content] of outputs) {
   const abs = join(ROOT, rel);
   const old = existsSync(abs) ? readFileSync(abs, 'utf8') : null;
-  if (old === content) continue;
+  if (old !== null && old.replace(/\r\n/g, '\n') === content.replace(/\r\n/g, '\n')) continue;
   changed++;
   if (CHECK) { console.log(`out of date: ${rel}`); continue; }
   mkdirSync(dirname(abs), { recursive: true });

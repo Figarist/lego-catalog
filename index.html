@@ -65,7 +65,7 @@
           "description": "Відкритий некомерційний освітній довідник: 597 інструкцій і схем збірки для наборів LEGO® Education WeDo 2.0 у 26 категоріях для вчителів робототехніки, шкіл та гуртків.",
           "url": "https://sivochka.com/lego-catalog/",
           "image": "https://sivochka.com/lego-catalog/icons/social-card.png",
-          "inLanguage": ["uk", "en", "ru", "pl"],
+          "inLanguage": ["uk", "en", "ru", "pl", "ko"],
           "isAccessibleForFree": true,
           "educationalUse": "Робототехніка, вивчення програмування, STEM",
           "learningResourceType": "Інструкції зі збірки",
@@ -127,7 +127,7 @@
               "name": "Як шукати моделі та фільтрувати їх за темами чи ключовими словами?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Використовуйте рядок миттєвого пошуку у шапці сайту або бічну панель категорій ліворуч. Назви моделей та інтерфейс перекладені чотирма мовами (українською, англійською, польською та російською) з миттєвим перемиканням без перезавантаження сторінки."
+                "text": "Використовуйте рядок миттєвого пошуку у шапці сайту або бічну панель категорій ліворуч. Назви моделей та інтерфейс перекладені п'ятьма мовами (українською, англійською, польською, російською та корейською) з миттєвим перемиканням без перезавантаження сторінки."
               }
             },
             {
@@ -196,7 +196,7 @@
                 <button id="clearSearch" class="clear-btn hidden" aria-label="Clear">&times;</button>
             </div>
             <div class="header-stats">
-                <button id="themeToggle" class="theme-toggle-btn" type="button" title="Світла тема (для класу)" aria-label="Світла тема (для класу)" aria-pressed="false">☀️</button>
+                <button id="themeToggle" class="theme-toggle-btn" type="button" title="Світла тема (для класу)" data-i18n-title="theme_to_light" aria-label="Світла тема (для класу)" data-i18n-aria="theme_to_light" aria-pressed="false">☀️</button>
                 <button id="aboutBtn" class="header-about-btn" title="Про автора та проєкт" data-i18n-title="header_about_btn" aria-label="Про автора та проєкт" data-i18n-aria="header_about_btn">
                     <span class="about-btn-text" data-i18n="header_about_btn">Про автора та проєкт</span>
                 </button>
@@ -206,7 +206,7 @@
                 </button>
                 <div class="stat-item stat-rank is-clickable" title="Зібрано моделей" data-i18n-title="nav_built" id="navBuilt">
                     <span class="stat-icon" id="navRankIcon">🌱</span>
-                    <span class="stat-text"><span id="navRankName" class="nav-rank-name">Новачок</span> · <span id="builtCount">0</span>/<span id="totalCount">0</span></span>
+                    <span class="stat-text"><span id="navRankName" class="nav-rank-name" data-i18n="rank_novice">Новачок</span> · <span id="builtCount">0</span>/<span id="totalCount">0</span></span>
                     <span class="nav-rank-bar" aria-hidden="true"><span class="nav-rank-fill" id="navRankFill"></span></span>
                 </div>
             </div>
@@ -393,7 +393,7 @@
     <!-- Roulette Overlay -->
     <div class="roulette-overlay" id="rouletteOverlay">
         <div class="roulette-modal" id="rouletteModal" role="dialog" aria-modal="true" aria-labelledby="rouletteTitle">
-            <button class="roulette-sound-btn" id="rouletteSoundBtn" type="button" aria-pressed="false" aria-label="Увімкнути звук" title="Увімкнути звук">🔇</button>
+            <button class="roulette-sound-btn" id="rouletteSoundBtn" type="button" aria-pressed="false" aria-label="Увімкнути звук" data-i18n-aria="roulette_sound_on" title="Увімкнути звук" data-i18n-title="roulette_sound_on">🔇</button>
             <button class="modal-close" id="rouletteClose" type="button" aria-label="Закрити" data-i18n-aria="aria_close">&times;</button>
             <div class="roulette-header">
                 <img src="icons/wedy-roulette.webp" alt="WeDy" data-i18n-alt="mascot_img_alt" class="wedy-roulette-img" id="rouletteMascotImg" width="120" height="120" loading="lazy">
@@ -619,21 +619,21 @@
                 <a href="https://github.com/Figarist/friendly-arcade" target="_blank" rel="noopener noreferrer" class="seo-eco-link">🎮 Friendly Arcade UI ↗</a>
             </nav>
             <aside class="lp-next" aria-labelledby="lpNextTitle">
-                <h2 id="lpNextTitle" class="lp-section-title">Що далі після WeDo 2.0?</h2>
-                <p class="lp-next-lead">Коли базові моделі зібрані, ось три наступні кроки:</p>
+                <h2 id="lpNextTitle" class="lp-section-title" data-i18n="next_title">Що далі після WeDo 2.0?</h2>
+                <p class="lp-next-lead" data-i18n="next_lead">Коли базові моделі зібрані, ось три наступні кроки:</p>
                 <ol class="lp-next-list">
-                    <li>Безкоштовні проєкти у Scratch із розширенням WeDo 2.0 — програмування датчиків і моторів блоками.</li>
-                    <li><a href="https://sivochka.com/pyScratch/?ref=lego-uk-root">pyScratch</a> — безкоштовний конвертер для переходу зі Scratch на Python.</li>
-                    <li><a href="https://sivochka.com/uk/tutoring/scratch/?ref=lego-uk-root" data-goatcounter-click="lego-tutoring-scratch">Індивідуальні заняття з Ігорем</a> — онлайн-уроки зі Scratch для учнів, які готові створювати власні ігри.</li>
+                    <li data-i18n="next_opt1">Безкоштовні проєкти у Scratch із розширенням WeDo 2.0 — програмування датчиків і моторів блоками.</li>
+                    <li><a href="https://sivochka.com/pyScratch/?ref=lego-uk-root">pyScratch</a> <span data-i18n="next_opt2_desc">— безкоштовний конвертер для переходу зі Scratch на Python.</span></li>
+                    <li><a href="https://sivochka.com/uk/tutoring/scratch/?ref=lego-uk-root" data-goatcounter-click="lego-tutoring-scratch" data-i18n="next_opt3_link" data-i18n-href="next_opt3_url">Індивідуальні заняття з Ігорем</a> <span data-i18n="next_opt3_desc">— онлайн-уроки зі Scratch для учнів, які готові створювати власні ігри.</span></li>
                 </ol>
             </aside>
 
             <aside class="lp-next lp-teacher" aria-labelledby="lpTeacherTitle">
-                <h2 id="lpTeacherTitle" class="lp-section-title">Для вашого уроку</h2>
+                <h2 id="lpTeacherTitle" class="lp-section-title" data-i18n="teacher_title">Для вашого уроку</h2>
                 <ul class="lp-next-list">
-                    <li><a href="https://sivochka.com/bouncy/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-bouncy">Bouncy</a> — безкоштовний шумомір для телевізора чи проєктора в класі.</li>
-                    <li><a href="https://sivochka.com/3d-club-studio/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-3d">3D Club Studio</a> — браузерна студія для шкільного 3D-гуртка та друку.</li>
-                    <li><a href="https://sivochka.com/uk/education/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-education">Усі інструменти для класу →</a></li>
+                    <li><a href="https://sivochka.com/bouncy/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-bouncy">Bouncy</a> <span data-i18n="teacher_bouncy_desc">— безкоштовний шумомір для телевізора чи проєктора в класі.</span></li>
+                    <li><a href="https://sivochka.com/3d-club-studio/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-3d">3D Club Studio</a> <span data-i18n="teacher_3d_desc">— браузерна студія для шкільного 3D-гуртка та друку.</span></li>
+                    <li><a href="https://sivochka.com/uk/education/?ref=lego-uk-root" data-goatcounter-click="lego-teacher-education" data-i18n="teacher_edu_link" data-i18n-href="teacher_edu_url">Усі інструменти для класу →</a></li>
                 </ul>
             </aside>
         </div>

@@ -271,7 +271,7 @@
           "name": "How do I search and filter models by theme or keyword?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in four languages (Ukrainian, English, Polish and Russian) and switch instantly without reloading the page."
+            "text": "Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in five languages (Ukrainian, English, Polish, Russian and Korean) and switch instantly without reloading the page."
           }
         },
         {
@@ -390,7 +390,7 @@
             </details>
             <details class="seo-faq-item">
                 <summary class="seo-faq-summary">How do I search and filter models by theme or keyword?</summary>
-                <p class="seo-faq-answer">Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in four languages (Ukrainian, English, Polish and Russian) and switch instantly without reloading the page.</p>
+                <p class="seo-faq-answer">Use the instant search box in the header or the category sidebar of the interactive catalog. Model names and the interface are available in five languages (Ukrainian, English, Polish, Russian and Korean) and switch instantly without reloading the page.</p>
             </details>
             <details class="seo-faq-item">
                 <summary class="seo-faq-summary">What are the Instruction Roulette and the “I built it!” tracker for?</summary>
@@ -456,9 +456,13 @@
     </footer>
     <script>
     (function(){
+      var pageLang=document.documentElement.lang||'uk';
+      function saveLang(l){try{localStorage.setItem('app_lang',l);}catch(_){}}
+      document.querySelectorAll('.lp-app-btn,.footer-links a[href$="/"],.footer-links a[href*="legal.html"]').forEach(function(a){a.addEventListener('click',function(){saveLang(pageLang);});});
       var dd=document.querySelector('.lang-dropdown');if(!dd)return;
       var btn=dd.querySelector('.lang-toggle'),menu=dd.querySelector('.lang-menu');
       if(!btn||!menu)return;
+      dd.querySelectorAll('.lang-option[lang]').forEach(function(a){a.addEventListener('click',function(){saveLang(a.getAttribute('lang'));});});
       function close(){menu.hidden=true;btn.setAttribute('aria-expanded','false');}
       btn.addEventListener('click',function(e){e.stopPropagation();var o=menu.hidden;menu.hidden=!o;btn.setAttribute('aria-expanded',o?'true':'false');});
       document.addEventListener('click',function(e){if(!menu.hidden&&!dd.contains(e.target))close();});
