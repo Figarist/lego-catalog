@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 · LEGO WeDo 2.0 — Каталог інструкцій</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#1a1a2e">
+    <!-- GitHub Pages serves this file for any missing URL under /lego-catalog/, at that URL,
+         so every link and asset here uses an absolute /lego-catalog/ path. -->
+    <link rel="icon" type="image/svg+xml" href="/lego-catalog/favicon.svg">
+    <link rel="stylesheet" href="/lego-catalog/vendor/friendly-arcade/tokens.css">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+               background: var(--bg); color: var(--text); font-family: var(--font-sans); padding: 24px; box-sizing: border-box; }
+        main { max-width: 560px; width: 100%; text-align: center; }
+        .nf-img { width: 120px; height: auto; }
+        h1 { font-size: 28px; margin: 12px 0 8px; }
+        p { color: var(--text-muted); line-height: 1.5; margin: 0 0 20px; }
+        .nf-cta { display: inline-block; background: var(--green); color: var(--on-green); font-weight: 700;
+                  padding: 14px 24px; border-radius: var(--r-pill, 999px); text-decoration: none; }
+        .nf-cta:focus-visible, .nf-langs a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+        .nf-langs { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .nf-langs a { display: inline-block; padding: 8px 14px; border-radius: var(--r-pill, 999px);
+                      border: 2px solid var(--border-strong); color: var(--text); text-decoration: none; font-size: 14px; }
+    </style>
+    <script>
+        // Count 404s in GoatCounter under "404/<missing path>" so broken incoming links show up in the dashboard.
+        window.goatcounter = { path: function (p) { return '404' + p; } };
+    </script>
+    <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
+</head>
+<body>
+    <main>
+        <img class="nf-img" src="/lego-catalog/icons/wedy-thinking.webp" alt="" width="120" height="120">
+        <h1 id="nfTitle">Такої сторінки немає</h1>
+        <p id="nfText">Можливо, посилання застаріло. Усі 597 інструкцій LEGO® WeDo 2.0 — у каталозі.</p>
+        <a class="nf-cta" id="nfCta" href="/lego-catalog/" data-goatcounter-click="lego-404-catalog">🧱 Відкрити каталог</a>
+        <ul class="nf-langs" aria-label="Мова / Language">
+            <li><a href="/lego-catalog/" hreflang="uk" lang="uk">Українська</a></li>
+            <li><a href="/lego-catalog/en/" hreflang="en" lang="en">English</a></li>
+            <li><a href="/lego-catalog/pl/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="/lego-catalog/ru/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="/lego-catalog/ko/" hreflang="ko" lang="ko">한국어</a></li>
+        </ul>
+    </main>
+    <script>
+    (function () {
+        // Pick the visitor's language: locale folder in the missing URL, then saved app language, then browser.
+        var copy = {
+            en: ['Page not found', 'The link may be out of date. All 597 LEGO® WeDo 2.0 instructions are in the catalog.', '🧱 Open the catalog', '/lego-catalog/en/'],
+            pl: ['Nie ma takiej strony', 'Link mógł się zdezaktualizować. Wszystkie 597 instrukcji LEGO® WeDo 2.0 są w katalogu.', '🧱 Otwórz katalog', '/lego-catalog/pl/'],
+            ru: ['Такой страницы нет', 'Возможно, ссылка устарела. Все 597 инструкций LEGO® WeDo 2.0 — в каталоге.', '🧱 Открыть каталог', '/lego-catalog/ru/'],
+            ko: ['페이지를 찾을 수 없습니다', '링크가 오래되었을 수 있습니다. LEGO® WeDo 2.0 조립 설명서 597개는 모두 카탈로그에 있습니다.', '🧱 카탈로그 열기', '/lego-catalog/ko/']
+        };
+        var m = location.pathname.match(/\/lego-catalog\/(en|pl|ru|ko)(\/|$)/);
+        var lang = m ? m[1] : null;
+        if (!lang) { try { lang = localStorage.getItem('app_lang'); } catch (e) { /* storage blocked */ } }
+        if (!lang) { lang = String(navigator.language || '').toLowerCase().split('-')[0]; }
+        var c = copy[lang];
+        if (!c) return;
+        document.documentElement.lang = lang;
+        document.title = '404 · ' + c[0];
+        document.getElementById('nfTitle').textContent = c[0];
+        document.getElementById('nfText').textContent = c[1];
+        var cta = document.getElementById('nfCta');
+        cta.textContent = c[2];
+        cta.setAttribute('href', c[3]);
+    })();
+    </script>
+</body>
+</html>
