@@ -209,7 +209,7 @@ const LOCALES = {
   ru: {
     prefix: 'ru/', htmlLang: 'ru', ogLocale: 'ru_RU', langName: 'Русский', short: 'RU',
     landing: {
-      title: (n, c) => `Инструкции LEGO WeDo 2.0 — ${n} схем сборки`,
+      title: (n, c) => `Инструкции LEGO WeDo 2.0 PDF — ${n} схем сборки`,
       description: (n, c) => `Бесплатные инструкции LEGO® WeDo 2.0: ${n} схем сборки в ${c} категориях — роботы, динозавры, животные, механизмы, космос. Для уроков робототехники.`,
       h1: (n, c) => `Инструкции LEGO WeDo 2.0 — ${n} пошаговых схем сборки`,
       intro: (n, c) => `Бесплатный некоммерческий каталог из ${n} схем сборки для наборов LEGO® Education WeDo 2.0, разложенных по ${c} категориям для учителей, кружков робототехники и родителей. Выберите категорию ниже или откройте интерактивный каталог: поиск по всем моделям, случайный выбор и отметки о собранных моделях.`,
@@ -398,6 +398,21 @@ const LANG_DROPDOWN_SCRIPT = `    <script>
     })();
     </script>`;
 
+// Query-first titles for pages that Google already shows at positions 4–9 but that get few clicks
+// (Search Console, 28 days to 2026-12-10). Keyed by "<lang>:<slug>". Everything else keeps the
+// locale template above. Measure before rolling the pattern out to more pages (see docs/AUDIT-2026-12.md).
+const TITLE_OVERRIDES = {
+  // "lego wedo 2.0 инструкции животные": pos 4.7, 19 impr, 0 clicks; page CTR 9%.
+  'ru:tvaryny': (name, n) => `LEGO WeDo 2.0 инструкции: животные — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} (PDF)`,
+  // "lego wedo 2.0 схемы сборки машины" / "... инструкции машины": pos 4–6, 0 clicks; page CTR 4.6%.
+  'ru:avtomobili-mototsykly': (name, n) => `Схемы сборки машин LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
+  // "lego wedo 2.0 instrukcje" (+ "pdf", "po polsku"): pos 7–9, 100 impr, CTR 4%.
+  // Seasonal: 118 impr, CTR 6.8% at pos 7.5, while the ru/en Christmas pages get 19–20%.
+  // The adjective alone ("Bożonarodzeniowe — ...") reads oddly as a title; name the thing.
+  'pl:novorichni': (name, n) => `Świąteczne modele LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} (PDF)`,
+  'pl:novi-instruktsii': (name, n) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${slavicPlural(n, 'nowy schemat', 'nowe schematy', 'nowych schematów')} budowy`
+};
+
 const nameOf = (item, lang) => (item.t[lang] || (lang === 'ko' ? item.t.en : '') || item.t.uk).trim();
 const pageUrl = (lang, slug) => `${BASE_URL}${LOCALES[lang].prefix}c/${slug}/`;
 const pagePath = (lang, slug) => `${LOCALES[lang].prefix}c/${slug}/index.html`;
@@ -457,8 +472,9 @@ function buildMeta(cat, items, lang) {
   const L = LOCALES[lang];
   const name = cat.names[lang];
   const n = items.length;
-  let title = L.title(name, n);
-  if (title.length > 60) title = L.titleShort(name, n);
+  const override = TITLE_OVERRIDES[`${lang}:${cat.slug}`];
+  let title = override ? override(name, n) : L.title(name, n);
+  if (!override && title.length > 60) title = L.titleShort(name, n);
   const examples = exampleNames(items, lang, 4);
   let description = '';
   for (let k = examples.length; k >= 0; k--) {
