@@ -353,6 +353,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
+    // Cross-promo links on a home page carry ?ref=lego-<lang>-root; keep the label in step with the shown language
+    document.querySelectorAll('a[href*="ref=lego-"]').forEach(el => {
+      const href = el.getAttribute('href');
+      const next = href.replace(/([?&]ref=lego-)(uk|en|pl|ru|ko)(-root)(?=$|[&#])/, `$1${lang}$3`);
+      if (next !== href) el.setAttribute('href', next);
+    });
+
     // Aria Labels and Titles (tooltips)
     document.querySelectorAll('[aria-label]').forEach(el => {
       if (el.id === 'clearSearch') el.setAttribute('aria-label', t('aria_clear'));
