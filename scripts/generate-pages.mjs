@@ -405,8 +405,79 @@ const TITLE_OVERRIDES = {
   'ru:avtomobili-mototsykly': (name, n) => `Схемы сборки машин LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
   // The adjective alone ("Bożonarodzeniowe — ...") reads oddly as a title; name the thing.
   'pl:novorichni': (name, n) => `Świąteczne modele LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} (PDF)`,
-  'pl:novi-instruktsii': (name, n) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${slavicPlural(n, 'nowy schemat', 'nowe schematy', 'nowych schematów')} budowy`
+  'pl:novi-instruktsii': (name, n) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${slavicPlural(n, 'nowy schemat', 'nowe schematy', 'nowych schematów')} budowy`,
+  'uk:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 для змагань — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
+  'en:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 Competition Models — ${n} Free PDF Guides`,
+  'ru:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 для соревнований — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} PDF`,
+  'pl:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 na zawody — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} PDF`
 };
+
+const COMPETITION_GUIDE = {
+  uk: {
+    title: '🏆 Ідеї для шкільних змагань з WeDo 2.0 (урок 45 хв)',
+    lead: 'Формат заняття: 20 хв збірка, 15 хв програмування, 10 хв мінітурнір. Усі команди використовують однаковий базовий набір 45300.',
+    items: [
+      ['Сумо (ринг 60–80 см)', 'Задача — виштовхнути робота суперника за межі кола. Найкраще підходять «Сумо-воїн», «Боксер» і «Двомоторна платформа».'],
+      ['Перегони по лінії', 'Перемагає робот, який найшвидше проїде замкнену чорну трасу з датчиком відстані/нахилу («Рух по лінії»).'],
+      ['Швидкісний спринт (3 м)', 'Прямий заїзд на час. Перевірте передаточне число шестерень і зчеплення коліс («ЗігЗаг», «Гусеничний»).'],
+      ['Перетягування канату', 'Два роботи з’єднані мотузкою; перемагає конструкція з вищим крутним моментом на пониженій передачі.']
+    ]
+  },
+  en: {
+    title: '🏆 Classroom Robotics Competition Formats (45-min Lesson)',
+    lead: 'Suggested lesson split: 20 min build, 15 min coding, 10 min mini-tournament. Every team uses one standard WeDo 2.0 (45300) kit.',
+    items: [
+      ['Mini-Sumo (60–80 cm ring)', 'Push the opponent outside the ring boundary. Try Sumo Warrior, Boxer, or Twin-Motor Platform.'],
+      ['Line Following', 'Fastest robot to complete a taped track loop using sensor feedback (Line Following build).'],
+      ['3-Meter Sprint', 'Straight speed trial testing gear ratios and wheel traction (ZigZag, Tracked Rover).'],
+      ['Tug-of-War', 'Two robots linked by string; low-gear high-torque builds win best of three pulls.']
+    ]
+  },
+  ru: {
+    title: '🏆 Форматы школьных соревнований WeDo 2.0 (урок 45 мин)',
+    lead: 'Схема урока: 20 мин сборка, 15 мин программирование, 10 мин мини-турнир. Все команды используют один базовый набор 45300.',
+    items: [
+      ['Сумо (ринг 60–80 см)', 'Задача — вытолкнуть робота соперника за круг. Подойдут «Воин сумо», «Боксер» и «Двухмоторная платформа».'],
+      ['Движение по линии', 'Побеждает робот, который быстрее всех пройдет трассу из черной ленты («Движение по линии»).'],
+      ['Спринт на 3 метра', 'Прямой заезд на время: дети тестируют передаточные числа и сцепление колес («ЗигЗаг»).'],
+      ['Перетягивание каната', 'Два робота соединены шнуром; побеждает конструкция с высоким крутящим моментом на пониженной передаче.']
+    ]
+  },
+  pl: {
+    title: '🏆 Pomysły na szkolne zawody WeDo 2.0 (lekcja 45 min)',
+    lead: 'Podział lekcji: 20 min budowanie, 15 min programowanie, 10 min mini-turniej. Każda drużyna korzysta z jednego zestawu 45300.',
+    items: [
+      ['Mini-Sumo (ring 60–80 cm)', 'Wypchnij robota przeciwnika poza linię. Sprawdzą się Robot sumo, Bokser i Platforma dwusilnikowa.'],
+      ['Jazda po linii', 'Wygrywa robot, który najszybciej pokona pętlę z czarnej taśmy (model Line Following).'],
+      ['Sprint na 3 metry', 'Wyścig na czas — test przełożeń zębatych i przyczepności kół (ZigZag).'],
+      ['Przeciąganie liny', 'Dwa roboty połączone sznurkiem; wygrywa konstrukcja z większym momentem obrotowym.']
+    ]
+  },
+  ko: {
+    title: '🏆 학교 로봇 대회 진행 가이드 (45분 수업용)',
+    lead: '수업 구성: 조립 20분, 코딩 15분, 미니 토너먼트 10분. 모든 팀은 동일한 기본 세트(45300)를 사용합니다.',
+    items: [
+      ['미니 스모 (60~80cm 링)', '상대 로봇을 원 밖으로 밀어내는 경기입니다. Sumo Warrior, Boxer, Twin-Motor Platform을 추천합니다.'],
+      ['라인 트레이싱', '검은 테이프 트랙을 가장 빠르게 완주하는 경기입니다 (Line Following 모델).'],
+      ['3m 직선 스프린트', '기어비와 바퀴 접지력을 테스트하는 속도전입니다 (ZigZag 모델).'],
+      ['줄다리기', '줄로 연결된 두 로봇 중 토크가 높은 저속 기어 구조가 승리합니다.']
+    ]
+  }
+};
+
+function renderCompetitionGuide(cat, lang) {
+  if (cat.slug !== 'modeli-dlia-zmahan') return '';
+  const g = COMPETITION_GUIDE[lang];
+  if (!g) return '';
+  const lis = g.items.map(([k, v]) => `                <li><strong>${esc(k)}:</strong> ${esc(v)}</li>`).join('\n');
+  return `        <aside class="lp-next" aria-labelledby="lpCompTitle">
+            <h2 id="lpCompTitle" class="lp-section-title">${esc(g.title)}</h2>
+            <p>${esc(g.lead)}</p>
+            <ul class="lp-next-list">
+${lis}
+            </ul>
+        </aside>\n`;
+}
 
 const nameOf = (item, lang) => (item.t[lang] || (lang === 'ko' ? item.t.en : '') || item.t.uk).trim();
 const pageUrl = (lang, slug) => `${BASE_URL}${LOCALES[lang].prefix}c/${slug}/`;
@@ -663,7 +734,7 @@ ${jsonText}
             <p>${esc(intro)}</p>
         </section>
 
-        <h2 class="lp-section-title">${cat.emoji} ${esc(L.section(name, n))}</h2>
+${renderCompetitionGuide(cat, lang)}        <h2 class="lp-section-title">${cat.emoji} ${esc(L.section(name, n))}</h2>
         <ul class="grid lp-grid">
 ${cards}
         </ul>
