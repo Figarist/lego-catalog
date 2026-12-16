@@ -839,7 +839,6 @@ function renderLandingPage(ctx, lang) {
         description,
         inLanguage: L.htmlLang,
         isAccessibleForFree: true,
-        numberOfItems: n,
         image: SOCIAL_IMAGE,
         author: { '@id': 'https://sivochka.com#person' },
         isPartOf: { '@id': 'https://sivochka.com#website' },
@@ -1031,6 +1030,10 @@ let rootHtml = indexHtml.slice(0, s) + renderIndexBlock(ctx.cats) + indexHtml.sl
 const ss = rootHtml.indexOf(SEASONAL_START), se = rootHtml.indexOf(SEASONAL_END);
 if (ss < 0 || se < ss) throw new Error('index.html is missing the GENERATED:seasonal markers');
 rootHtml = rootHtml.slice(0, ss) + renderSeasonalRoot(ctx.cats, ctx) + rootHtml.slice(se + SEASONAL_END.length);
+// Root landing JSON-LD: dateModified follows the last commit of the page inputs (same source as the sitemap).
+const dateModifiedRe = /("dateModified": ")\d{4}-\d{2}-\d{2}(")/;
+if (!dateModifiedRe.test(rootHtml)) throw new Error('index.html JSON-LD is missing "dateModified"');
+rootHtml = rootHtml.replace(dateModifiedRe, `$1${pagesLastmod}$2`);
 outputs.set('index.html', rootHtml);
 
 const withAlt = (urlOf) => [...LANGS.map(l => ({ hreflang: LOCALES[l].htmlLang, href: urlOf(l) })), { hreflang: 'x-default', href: urlOf('uk') }];
