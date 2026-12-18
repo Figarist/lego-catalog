@@ -403,8 +403,12 @@ const LANG_DROPDOWN_SCRIPT = `    <script>
 const TITLE_OVERRIDES = {
   'ru:tvaryny': (name, n) => `LEGO WeDo 2.0 инструкции: животные — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} (PDF)`,
   'ru:avtomobili-mototsykly': (name, n) => `Схемы сборки машин LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
+  'uk:novorichni': (name, n) => `Новорічні моделі LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
+  'en:novorichni': (name, n) => `Christmas LEGO WeDo 2.0 Instructions — ${n} Free PDFs`,
+  'ru:novorichni': (name, n) => `Новогодние модели LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} PDF`,
   // The adjective alone ("Bożonarodzeniowe — ...") reads oddly as a title; name the thing.
   'pl:novorichni': (name, n) => `Świąteczne modele LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} (PDF)`,
+  'ko:novorichni': (name, n) => `크리스마스 LEGO WeDo 2.0 조립 설명서 — ${n}개 무료 PDF`,
   'pl:novi-instruktsii': (name, n) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${slavicPlural(n, 'nowy schemat', 'nowe schematy', 'nowych schematów')} budowy`,
   'uk:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 для змагань — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
   'en:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 Competition Models — ${n} Free PDF Guides`,
@@ -412,66 +416,129 @@ const TITLE_OVERRIDES = {
   'pl:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 na zawody — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} PDF`
 };
 
-const COMPETITION_GUIDE = {
-  uk: {
-    title: '🏆 Ідеї для шкільних змагань з WeDo 2.0 (урок 45 хв)',
-    lead: 'Формат заняття: 20 хв збірка, 15 хв програмування, 10 хв мінітурнір. Усі команди використовують однаковий базовий набір 45300.',
-    items: [
-      ['Сумо (ринг 60–80 см)', 'Задача — виштовхнути робота суперника за межі кола. Найкраще підходять «Сумо-воїн», «Боксер» і «Двомоторна платформа».'],
-      ['Перегони по лінії', 'Перемагає робот, який найшвидше проїде замкнену чорну трасу з датчиком відстані/нахилу («Рух по лінії»).'],
-      ['Швидкісний спринт (3 м)', 'Прямий заїзд на час. Перевірте передаточне число шестерень і зчеплення коліс («ЗігЗаг», «Гусеничний»).'],
-      ['Перетягування канату', 'Два роботи з’єднані мотузкою; перемагає конструкція з вищим крутним моментом на пониженій передачі.']
-    ]
+const H1_OVERRIDES = {
+  'uk:novorichni': (name, n) => `Новорічні та різдвяні моделі LEGO® WeDo 2.0 (${n} PDF-інструкцій)`,
+  'en:novorichni': (name, n) => `Christmas LEGO® WeDo 2.0 Building Instructions (${n} Free PDF Models)`,
+  'ru:novorichni': (name, n) => `Новогодние и рождественские модели LEGO® WeDo 2.0 (${n} PDF-инструкций)`,
+  'pl:novorichni': (name, n) => `Świąteczne modele LEGO® WeDo 2.0 — instrukcje (${n} darmowych PDF)`,
+  'ko:novorichni': (name, n) => `크리스마스 LEGO® WeDo 2.0 조립 설명서 (${n}개 무료 PDF 모델)`
+};
+
+const CATEGORY_GUIDES = {
+  'modeli-dlia-zmahan': {
+    uk: {
+      title: '🏆 Ідеї для шкільних змагань з WeDo 2.0 (урок 45 хв)',
+      lead: 'Формат заняття: 20 хв збірка, 15 хв програмування, 10 хв мінітурнір. Усі команди використовують однаковий базовий набір 45300.',
+      items: [
+        ['Сумо (ринг 60–80 см)', 'Задача — виштовхнути робота суперника за межі кола. Найкраще підходять «Сумо-воїн», «Боксер» і «Двомоторна платформа».'],
+        ['Перегони по лінії', 'Перемагає робот, який найшвидше проїде замкнену чорну трасу з датчиком відстані/нахилу («Рух по лінії»).'],
+        ['Швидкісний спринт (3 м)', 'Прямий заїзд на час. Перевірте передаточне число шестерень і зчеплення коліс («ЗігЗаг», «Гусеничний»).'],
+        ['Перетягування канату', 'Два роботи з’єднані мотузкою; перемагає конструкція з вищим крутним моментом на пониженій передачі.']
+      ]
+    },
+    en: {
+      title: '🏆 Classroom Robotics Competition Formats (45-min Lesson)',
+      lead: 'Suggested lesson split: 20 min build, 15 min coding, 10 min mini-tournament. Every team uses one standard WeDo 2.0 (45300) kit.',
+      items: [
+        ['Mini-Sumo (60–80 cm ring)', 'Push the opponent outside the ring boundary. Try Sumo Warrior, Boxer, or Twin-Motor Platform.'],
+        ['Line Following', 'Fastest robot to complete a taped track loop using sensor feedback (Line Following build).'],
+        ['3-Meter Sprint', 'Straight speed trial testing gear ratios and wheel traction (ZigZag, Tracked Rover).'],
+        ['Tug-of-War', 'Two robots linked by string; low-gear high-torque builds win best of three pulls.']
+      ]
+    },
+    ru: {
+      title: '🏆 Форматы школьных соревнований WeDo 2.0 (урок 45 мин)',
+      lead: 'Схема урока: 20 мин сборка, 15 мин программирование, 10 мин мини-турнир. Все команды используют один базовый набор 45300.',
+      items: [
+        ['Сумо (ринг 60–80 см)', 'Задача — вытолкнуть робота соперника за круг. Подойдут «Воин сумо», «Боксер» и «Двухмоторная платформа».'],
+        ['Движение по линии', 'Побеждает робот, который быстрее всех пройдет трассу из черной ленты («Движение по линии»).'],
+        ['Спринт на 3 метра', 'Прямой заезд на время: дети тестируют передаточные числа и сцепление колес («ЗигЗаг»).'],
+        ['Перетягивание каната', 'Два робота соединены шнуром; побеждает конструкция с высоким крутящим моментом на пониженной передаче.']
+      ]
+    },
+    pl: {
+      title: '🏆 Pomysły na szkolne zawody WeDo 2.0 (lekcja 45 min)',
+      lead: 'Podział lekcji: 20 min budowanie, 15 min programowanie, 10 min mini-turniej. Każda drużyna korzysta z jednego zestawu 45300.',
+      items: [
+        ['Mini-Sumo (ring 60–80 cm)', 'Wypchnij robota przeciwnika poza linię. Sprawdzą się Robot sumo, Bokser i Platforma dwusilnikowa.'],
+        ['Jazda po linii', 'Wygrywa robot, który najszybciej pokona pętlę z czarnej taśmy (model Line Following).'],
+        ['Sprint na 3 metry', 'Wyścig na czas — test przełożeń zębatych i przyczepności kół (ZigZag).'],
+        ['Przeciąganie liny', 'Dwa roboty połączone sznurkiem; wygrywa konstrukcja z większym momentem obrotowym.']
+      ]
+    },
+    ko: {
+      title: '🏆 학교 로봇 대회 진행 가이드 (45분 수업용)',
+      lead: '수업 구성: 조립 20분, 코딩 15분, 미니 토너먼트 10분. 모든 팀은 동일한 기본 세트(45300)를 사용합니다.',
+      items: [
+        ['미니 스모 (60~80cm 링)', '상대 로봇을 원 밖으로 밀어내는 경기입니다. Sumo Warrior, Boxer, Twin-Motor Platform을 추천합니다.'],
+        ['라인 트레이싱', '검은 테이프 트랙을 가장 빠르게 완주하는 경기입니다 (Line Following 모델).'],
+        ['3m 직선 스프린트', '기어비와 바퀴 접지력을 테스트하는 속도전입니다 (ZigZag 모델).'],
+        ['줄다리기', '줄로 연결된 두 로봇 중 토크가 높은 저속 기어 구조가 승리합니다.']
+      ]
+    }
   },
-  en: {
-    title: '🏆 Classroom Robotics Competition Formats (45-min Lesson)',
-    lead: 'Suggested lesson split: 20 min build, 15 min coding, 10 min mini-tournament. Every team uses one standard WeDo 2.0 (45300) kit.',
-    items: [
-      ['Mini-Sumo (60–80 cm ring)', 'Push the opponent outside the ring boundary. Try Sumo Warrior, Boxer, or Twin-Motor Platform.'],
-      ['Line Following', 'Fastest robot to complete a taped track loop using sensor feedback (Line Following build).'],
-      ['3-Meter Sprint', 'Straight speed trial testing gear ratios and wheel traction (ZigZag, Tracked Rover).'],
-      ['Tug-of-War', 'Two robots linked by string; low-gear high-torque builds win best of three pulls.']
-    ]
-  },
-  ru: {
-    title: '🏆 Форматы школьных соревнований WeDo 2.0 (урок 45 мин)',
-    lead: 'Схема урока: 20 мин сборка, 15 мин программирование, 10 мин мини-турнир. Все команды используют один базовый набор 45300.',
-    items: [
-      ['Сумо (ринг 60–80 см)', 'Задача — вытолкнуть робота соперника за круг. Подойдут «Воин сумо», «Боксер» и «Двухмоторная платформа».'],
-      ['Движение по линии', 'Побеждает робот, который быстрее всех пройдет трассу из черной ленты («Движение по линии»).'],
-      ['Спринт на 3 метра', 'Прямой заезд на время: дети тестируют передаточные числа и сцепление колес («ЗигЗаг»).'],
-      ['Перетягивание каната', 'Два робота соединены шнуром; побеждает конструкция с высоким крутящим моментом на пониженной передаче.']
-    ]
-  },
-  pl: {
-    title: '🏆 Pomysły na szkolne zawody WeDo 2.0 (lekcja 45 min)',
-    lead: 'Podział lekcji: 20 min budowanie, 15 min programowanie, 10 min mini-turniej. Każda drużyna korzysta z jednego zestawu 45300.',
-    items: [
-      ['Mini-Sumo (ring 60–80 cm)', 'Wypchnij robota przeciwnika poza linię. Sprawdzą się Robot sumo, Bokser i Platforma dwusilnikowa.'],
-      ['Jazda po linii', 'Wygrywa robot, który najszybciej pokona pętlę z czarnej taśmy (model Line Following).'],
-      ['Sprint na 3 metry', 'Wyścig na czas — test przełożeń zębatych i przyczepności kół (ZigZag).'],
-      ['Przeciąganie liny', 'Dwa roboty połączone sznurkiem; wygrywa konstrukcja z większym momentem obrotowym.']
-    ]
-  },
-  ko: {
-    title: '🏆 학교 로봇 대회 진행 가이드 (45분 수업용)',
-    lead: '수업 구성: 조립 20분, 코딩 15분, 미니 토너먼트 10분. 모든 팀은 동일한 기본 세트(45300)를 사용합니다.',
-    items: [
-      ['미니 스모 (60~80cm 링)', '상대 로봇을 원 밖으로 밀어내는 경기입니다. Sumo Warrior, Boxer, Twin-Motor Platform을 추천합니다.'],
-      ['라인 트레이싱', '검은 테이프 트랙을 가장 빠르게 완주하는 경기입니다 (Line Following 모델).'],
-      ['3m 직선 스프린트', '기어비와 바퀴 접지력을 테스트하는 속도전입니다 (ZigZag 모델).'],
-      ['줄다리기', '줄로 연결된 두 로봇 중 토크가 높은 저속 기어 구조가 승리합니다.']
-    ]
+  'novorichni': {
+    uk: {
+      title: '🎄 Святковий STEM-урок з WeDo 2.0 (45 хв)',
+      lead: 'Усі моделі нижче збираються зі стандартного набору LEGO Education WeDo 2.0 (45300): 20 хв збірка, 15 хв програмування моторів і датчиків, 10 хв демонстрація.',
+      items: [
+        ['Швидкий старт (1–2 клас)', '«Новорічна ялинка» — обертання через зубчасту передачу, зміна кольору світлодіода СмартХаба та святкова мелодія.'],
+        ['Датчик відстані (2–3 клас)', '«Літаючий Санта» або «Візок Санти» — запуск руху саней, коли рука наближається до датчика руху.'],
+        ['Кривошипно-шатунний механізм', '«Олень Рудольф» і «Олень Свен» — перетворення обертання мотора на ходу або рух голови.'],
+        ['Моторизований потяг', '«Новорічний експрес» і «Новорічний паровоз» — рух по колії з зупинкою за таймером або датчиком нахилу.']
+      ]
+    },
+    en: {
+      title: '🎄 Holiday STEM Lesson Plan with WeDo 2.0 (45-min Class)',
+      lead: 'Every Christmas build below uses one standard LEGO® Education WeDo 2.0 core set (45300): 20 min building, 15 min block coding, 10 min showcase.',
+      items: [
+        ['Easy Starter (Ages 6–8)', 'Christmas Tree — simple gear drive to spin the tree, cycle Smart Hub LED colors, and play a holiday tune.'],
+        ['Motion Sensor Trigger', 'Flying Santa or Santa’s Cart — trigger sleigh motion and sound effects when a hand approaches the motion sensor.'],
+        ['Crank & Walking Linkage', 'Rudolph the Reindeer or Sven — convert motor rotation into leg or head movement using beams and axles.'],
+        ['Motorized Holiday Train', 'New Year Express or Steam Train — program forward/reverse speed levels and stops with a tilt sensor.']
+      ]
+    },
+    ru: {
+      title: '🎄 Праздничный STEM-урок с WeDo 2.0 (45 мин)',
+      lead: 'Все новогодние модели ниже собираются из базового набора LEGO Education WeDo 2.0 (45300): 20 мин сборка, 15 мин программирование, 10 мин показ.',
+      items: [
+        ['Лёгкий старт (1–2 класс)', '«Новогодняя елка» — вращение через зубчатую передачу, смена цвета светодиода СмартХаба и мелодия.'],
+        ['Датчик расстояния', '«Летающий Санта» или «Тележка Санты» — запуск саней, когда рука приближается к датчику движения.'],
+        ['Кривошип и рычаги', '«Олень Рудольф» и «Олень Свен» — преобразование вращения мотора в шаг или движение головы.'],
+        ['Моторизованный поезд', '«Новогодний экспресс» и «Новогодний паровоз» — программирование скорости и остановок по датчику наклона.']
+      ]
+    },
+    pl: {
+      title: '🎄 Świąteczna lekcja STEM z WeDo 2.0 (45 min)',
+      lead: 'Wszystkie świąteczne modele poniżej powstają z jednego zestawu bazowego LEGO Education WeDo 2.0 (45300): 20 min budowania, 15 min kodowania, 10 min pokazu.',
+      items: [
+        ['Łatwy start (klasy 1–2)', 'Choinka świąteczna — obrót przez przekładnię zębatą, zmiana koloru diody Smart Huba i melodia.'],
+        ['Czujnik ruchu', 'Latający Święty Mikołaj lub Wózek Mikołaja — uruchomienie sań, gdy dłoń zbliży się do czujnika.'],
+        ['Mechanizm korbowy', 'Renifer Rudolf i Sven — zamiana ruchu obrotowego silnika w chód lub ruch głowy.'],
+        ['Świąteczny pociąg', 'Noworoczny ekspres i parowóz — sterowanie prędkością oraz zatrzymaniem przez czujnik przechyłu.']
+      ]
+    },
+    ko: {
+      title: '🎄 크리스마스 WeDo 2.0 STEM 수업 가이드 (45분)',
+      lead: '아래 모든 크리스마스 모델은 기본 LEGO Education WeDo 2.0 세트(45300) 하나로 조립할 수 있습니다: 조립 20분, 코딩 15분, 발표 10분.',
+      items: [
+        ['쉬운 입문 (초등 저학년)', '크리스마스 트리 — 기어로 트리를 회전시키고 스마트 허브 LED 색상과 멜로디를 코딩합니다.'],
+        ['모션 센서 활용', '날아가는 산타 또는 산타의 수레 — 손이 센서에 가까워지면 썰매가 움직이도록 설정합니다.'],
+        ['크랭크·링크 메커니즘', '루돌프 사슴과 스벤 — 모터의 회전 운동을 다리나 머리 움직임으로 바꿉니다.'],
+        ['모터 기차 모델', '신년 특급 열차와 증기 기관차 — 기울기 센서로 속도와 정지를 제어합니다.']
+      ]
+    }
   }
 };
 
-function renderCompetitionGuide(cat, lang) {
-  if (cat.slug !== 'modeli-dlia-zmahan') return '';
-  const g = COMPETITION_GUIDE[lang];
+function renderCategoryGuide(cat, lang) {
+  const catGuides = CATEGORY_GUIDES[cat.slug];
+  if (!catGuides) return '';
+  const g = catGuides[lang];
   if (!g) return '';
   const lis = g.items.map(([k, v]) => `                <li><strong>${esc(k)}:</strong> ${esc(v)}</li>`).join('\n');
-  return `        <aside class="lp-next" aria-labelledby="lpCompTitle">
-            <h2 id="lpCompTitle" class="lp-section-title">${esc(g.title)}</h2>
+  return `        <aside class="lp-next" aria-labelledby="lpGuideTitle">
+            <h2 id="lpGuideTitle" class="lp-section-title">${esc(g.title)}</h2>
             <p>${esc(g.lead)}</p>
             <ul class="lp-next-list">
 ${lis}
@@ -579,7 +646,8 @@ function renderCategoryPage(cat, ctx, lang) {
   const n = items.length;
   const url = pageUrl(lang, cat.slug);
   const { title, description, examples } = buildMeta(cat, items, lang);
-  const h1 = L.h1(name, n);
+  const h1Override = H1_OVERRIDES[`${lang}:${cat.slug}`];
+  const h1 = h1Override ? h1Override(name, n) : L.h1(name, n);
   const intro = L.intro(name, n, examples.slice(0, 3));
 
   const linked = items.filter(it => instructionHref(it.p, relRoot));
@@ -734,7 +802,7 @@ ${jsonText}
             <p>${esc(intro)}</p>
         </section>
 
-${renderCompetitionGuide(cat, lang)}        <h2 class="lp-section-title">${cat.emoji} ${esc(L.section(name, n))}</h2>
+${renderCategoryGuide(cat, lang)}        <h2 class="lp-section-title">${cat.emoji} ${esc(L.section(name, n))}</h2>
         <ul class="grid lp-grid">
 ${cards}
         </ul>
