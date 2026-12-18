@@ -2779,7 +2779,7 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літаючих Санта",
+   "uk": "Літаючий Санта",
    "en": "Flying Santa",
    "ru": "Летающий Санта",
    "pl": "Latający Święty Mikołaj"
@@ -6632,14 +6632,16 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Олень Рудольф",
-   "en": "Rudolph the Reindeer",
-   "ru": "Олень Рудольф",
-   "pl": "Renifer Rudolf"
+   "uk": "Олень Рудольф (2)",
+   "en": "Rudolph the Reindeer (2)",
+   "ru": "Олень Рудольф (2)",
+   "pl": "Renifer Rudolf (2)"
   },
   "c": "Нові інструкції",
   "ac": [
    "Нові інструкції",
+   "Новорічні",
+   "Тварини",
    "Різне"
   ],
   "p": "https://drive.google.com/file/d/1CJldxrpvuypZXk3YGXLskSWVzwcTwHXt/preview",
@@ -6962,14 +6964,15 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Новорічна ялинка",
-   "en": "Christmas Tree",
-   "ru": "Новогодняя елка",
-   "pl": "Choinka świąteczna"
+   "uk": "Новорічна ялинка (2)",
+   "en": "Christmas Tree (2)",
+   "ru": "Новогодняя елка (2)",
+   "pl": "Choinka świąteczna (2)"
   },
   "c": "Нові інструкції",
   "ac": [
    "Нові інструкції",
+   "Новорічні",
    "Різне"
   ],
   "p": "https://drive.google.com/file/d/1Bqkk-ZXwKVtX6te-xkY1UyBbPv0Uu7Zw/preview",
@@ -7337,14 +7340,15 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Новорічна ялинка",
-   "en": "Christmas Tree",
-   "ru": "Новогодняя елка",
-   "pl": "Choinka świąteczna"
+   "uk": "Новорічна ялинка (3)",
+   "en": "Christmas Tree (3)",
+   "ru": "Новогодняя елка (3)",
+   "pl": "Choinka świąteczna (3)"
   },
   "c": "Нові інструкції",
   "ac": [
    "Нові інструкції",
+   "Новорічні",
    "Різне"
   ],
   "p": "https://drive.google.com/file/d/1dujOtFCIBRPCoop8AA7dvwgOA45tgtZF/preview",
