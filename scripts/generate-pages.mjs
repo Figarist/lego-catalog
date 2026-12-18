@@ -401,14 +401,68 @@ const LANG_DROPDOWN_SCRIPT = `    <script>
 // Query-first titles for a few category pages. Keyed by "<lang>:<slug>".
 // Everything else keeps the locale template above.
 const TITLE_OVERRIDES = {
-  'ru:tvaryny': (name, n) => `LEGO WeDo 2.0 инструкции: животные — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} (PDF)`,
-  'ru:avtomobili-mototsykly': (name, n) => `Схемы сборки машин LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
+  // Seasonal: novorichni
   'uk:novorichni': (name, n) => `Новорічні моделі LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
   'en:novorichni': (name, n) => `Christmas LEGO WeDo 2.0 Instructions — ${n} Free PDFs`,
   'ru:novorichni': (name, n) => `Новогодние модели LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} PDF`,
   // The adjective alone ("Bożonarodzeniowe — ...") reads oddly as a title; name the thing.
   'pl:novorichni': (name, n) => `Świąteczne modele LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} (PDF)`,
   'ko:novorichni': (name, n) => `크리스마스 LEGO WeDo 2.0 조립 설명서 — ${n}개 무료 PDF`,
+  // Evergreen: roboty
+  'uk:roboty': (name, n) => `Роботи LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} збірки PDF`,
+  'en:roboty': (name, n) => `LEGO WeDo 2.0 Robot Instructions — ${n} Free PDF Models`,
+  'ru:roboty': (name, n) => `Роботы LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} сборки (PDF)`,
+  'pl:roboty': (name, n) => `Roboty LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} budowy PDF`,
+  'ko:roboty': (name, n) => `LEGO WeDo 2.0 로봇 조립 설명서 — ${n}개 무료 PDF 모델`,
+  // Evergreen: dynozavry
+  'uk:dynozavry': (name, n) => `Динозаври LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} (PDF)`,
+  'en:dynozavry': (name, n) => `LEGO WeDo 2.0 Dinosaur Instructions — ${n} Free PDFs`,
+  'ru:dynozavry': (name, n) => `Динозавры LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
+  'pl:dynozavry': (name, n) => `Dinozaury LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} PDF`,
+  'ko:dynozavry': (name, n) => `LEGO WeDo 2.0 공룡 조립 설명서 — ${n}개 무료 PDF`,
+  // Evergreen: tvaryny
+  'uk:tvaryny': (name, n) => `Тварини LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схеми', 'схем')} збірки (PDF)`,
+  'en:tvaryny': (name, n) => `LEGO WeDo 2.0 Animal Instructions — ${n} Free PDF Models`,
+  'ru:tvaryny': (name, n) => `LEGO WeDo 2.0 инструкции: животные — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} (PDF)`,
+  'pl:tvaryny': (name, n) => `Zwierzęta LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} PDF`,
+  'ko:tvaryny': (name, n) => `LEGO WeDo 2.0 동물 조립 설명서 — ${n}개 무료 PDF 모델`,
+  // Evergreen: mekhanizmy
+  'uk:mekhanizmy': (name, n) => `Механізми LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схеми', 'схем')} збірки PDF`,
+  'en:mekhanizmy': (name, n) => `LEGO WeDo 2.0 Mechanisms — ${n} Free PDF Instructions`,
+  'ru:mekhanizmy': (name, n) => `Механизмы LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} сборки (PDF)`,
+  'pl:mekhanizmy': (name, n) => `Mechanizmy LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'schemat', 'schematy', 'schematów')} PDF`,
+  'ko:mekhanizmy': (name, n) => `LEGO WeDo 2.0 메커니즘 — ${n}개 무료 PDF 조립 설명서`,
+  // Evergreen: kosmos
+  'uk:kosmos': (name, n) => `Космос LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} збірки PDF`,
+  'en:kosmos': (name, n) => `LEGO WeDo 2.0 Space Models — ${n} Free PDF Instructions`,
+  'ru:kosmos': (name, n) => `Космос LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} сборки (PDF)`,
+  'pl:kosmos': (name, n) => `Kosmos LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} budowy PDF`,
+  'ko:kosmos': (name, n) => `LEGO WeDo 2.0 우주 모델 — ${n}개 무료 PDF 조립 설명서`,
+  // Evergreen: avtomobili-mototsykly
+  'uk:avtomobili-mototsykly': (name, n) => `Машини LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} збірки PDF`,
+  'en:avtomobili-mototsykly': (name, n) => `LEGO WeDo 2.0 Car Instructions — ${n} Free PDF Models`,
+  'ru:avtomobili-mototsykly': (name, n) => `Схемы сборки машин LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'инструкция', 'инструкции', 'инструкций')} (PDF)`,
+  'pl:avtomobili-mototsykly': (name, n) => `Auta LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} budowy PDF`,
+  'ko:avtomobili-mototsykly': (name, n) => `LEGO WeDo 2.0 자동차 조립 설명서 — ${n}개 무료 PDF`,
+  // Evergreen: krokuiuchi
+  'uk:krokuiuchi': (name, n) => `Крокуючі роботи LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
+  'en:krokuiuchi': (name, n) => `LEGO WeDo 2.0 Walking Robots — ${n} Free PDF Guides`,
+  'ru:krokuiuchi': (name, n) => `Шагающие роботы LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} PDF`,
+  'pl:krokuiuchi': (name, n) => `Maszyny kroczące LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'instrukcja', 'instrukcje', 'instrukcji')} PDF`,
+  'ko:krokuiuchi': (name, n) => `LEGO WeDo 2.0 보행 로봇 — ${n}개 무료 PDF 조립 가이드`,
+  // Evergreen: ofitsiini-instruktsii-lego
+  'uk:ofitsiini-instruktsii-lego': (name, n) => `Офіційні інструкції LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схеми', 'схем')} PDF`,
+  'en:ofitsiini-instruktsii-lego': (name, n) => `Official LEGO WeDo 2.0 Instructions — ${n} Core PDFs`,
+  'ru:ofitsiini-instruktsii-lego': (name, n) => `Официальные инструкции LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} PDF`,
+  'pl:ofitsiini-instruktsii-lego': (name, n) => `Oficjalne instrukcje LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'model', 'modele', 'modeli')} PDF`,
+  'ko:ofitsiini-instruktsii-lego': (name, n) => `공식 LEGO WeDo 2.0 설명서 — ${n}개 핵심 PDF`,
+  // Evergreen: modeli-bez-smartkhaba
+  'uk:modeli-bez-smartkhaba': (name, n) => `LEGO WeDo 2.0 без СмартХаба — ${n} ${slavicPlural(n, 'модель', 'моделі', 'моделей')} (PDF)`,
+  'en:modeli-bez-smartkhaba': (name, n) => `LEGO WeDo 2.0 Models Without Smart Hub — ${n} PDFs`,
+  'ru:modeli-bez-smartkhaba': (name, n) => `LEGO WeDo 2.0 без СмартХаба — ${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')} (PDF)`,
+  'pl:modeli-bez-smartkhaba': (name, n) => `LEGO WeDo 2.0 bez Smart Huba — ${n} ${slavicPlural(n, 'model', 'modele', 'modeli')} PDF`,
+  'ko:modeli-bez-smartkhaba': (name, n) => `스마트 허브 없는 LEGO WeDo 2.0 모델 — ${n}개 PDF`,
+  // Other overrides
   'pl:novi-instruktsii': (name, n) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${slavicPlural(n, 'nowy schemat', 'nowe schematy', 'nowych schematów')} budowy`,
   'uk:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 для змагань — ${n} ${slavicPlural(n, 'інструкція', 'інструкції', 'інструкцій')} PDF`,
   'en:modeli-dlia-zmahan': (name, n) => `LEGO WeDo 2.0 Competition Models — ${n} Free PDF Guides`,
@@ -526,6 +580,147 @@ const CATEGORY_GUIDES = {
         ['모션 센서 활용', '날아가는 산타 또는 산타의 수레 — 손이 센서에 가까워지면 썰매가 움직이도록 설정합니다.'],
         ['크랭크·링크 메커니즘', '루돌프 사슴과 스벤 — 모터의 회전 운동을 다리나 머리 움직임으로 바꿉니다.'],
         ['모터 기차 모델', '신년 특급 열차와 증기 기관차 — 기울기 센서로 속도와 정지를 제어합니다.']
+      ]
+    }
+  },
+  'dynozavry': {
+    uk: {
+      title: '🦖 Урок робототехніки «Динозаври» з WeDo 2.0 (45 хв)',
+      lead: 'Моделі динозаврів з набору 45300 чудово підходять для вивчення кривошипних механізмів, зубчастих передач і датчика відстані: 20 хв збірка, 15 хв код, 10 хв мінідемо.',
+      items: [
+        ['Для початківців', 'Прості механізми з рухомою пащею або хвостом — базове керування мотором і звуками рику.'],
+        ['Датчик руху в дії', 'Запрограмуйте динозавра реагувати на наближення руки: увімкнення мотора, червоний індикатор і звук.'],
+        ['Крокуючі динозаври', 'Складніші збірки з важільними передачами для 3–4 класу — дослідження балансу та тертя лап.']
+      ]
+    },
+    en: {
+      title: '🦖 Dinosaur Robotics Lesson Plan with WeDo 2.0 (45-min Class)',
+      lead: 'Dinosaur builds from the 45300 core set teach crank linkages, gear trains, and motion sensing: 20 min build, 15 min block coding, 10 min showcase.',
+      items: [
+        ['Starter Builds (Ages 6–8)', 'Jaw-snapping or tail-wagging dinosaurs focusing on motor direction, power levels, and sound blocks.'],
+        ['Motion Sensor Trigger', 'Program the dinosaur to lunge or roar when a hand passes in front of the motion sensor.'],
+        ['Walking Linkages (Ages 8–10)', 'Multi-leg dinosaurs using cam and lever mechanisms to explore balance and friction.']
+      ]
+    },
+    ru: {
+      title: '🦖 Урок робототехники «Динозавры» с WeDo 2.0 (45 мин)',
+      lead: 'Модели динозавров из набора 45300 отлично подходят для изучения кривошипов, зубчатых передач и датчика расстояния: 20 мин сборка, 15 мин код, 10 мин показ.',
+      items: [
+        ['Для начинающих', 'Простые модели с подвижной пастью или хвостом — базовое управление мотором и звуками.'],
+        ['Датчик движения', 'Запрограммируйте динозавра реагировать на приближение руки: запуск мотора, красный свет и рык.'],
+        ['Шагающие динозавры', 'Более сложные сборки с рычажными механизмами для изучения баланса и сцепления лап.']
+      ]
+    },
+    pl: {
+      title: '🦖 Lekcja robotyki „Dinozaury” z WeDo 2.0 (45 min)',
+      lead: 'Modele dinozaurów z zestawu 45300 uczą mechanizmów korbowych, przekładni zębatych i czujnika ruchu: 20 min budowania, 15 min kodowania, 10 min pokazu.',
+      items: [
+        ['Na start (klasy 1–2)', 'Proste dinozaury z ruchomą szczęką lub ogonem — podstawy sterowania silnikiem i dźwiękiem.'],
+        ['Czujnik ruchu', 'Zaprogramuj reakcję dinozaura na zbliżenie dłoni: uruchomienie silnika, czerwona dioda i ryk.'],
+        ['Chodzące dinozaury', 'Zaawansowane konstrukcje z dźwigniami do badania równowagi i przyczepności łap.']
+      ]
+    },
+    ko: {
+      title: '🦖 WeDo 2.0 공룡 로봇 수업 가이드 (45분)',
+      lead: '45300 기본 세트의 공룡 모델은 크랭크, 기어, 모션 센서를 배우기에 좋습니다: 조립 20분, 코딩 15분, 발표 10분.',
+      items: [
+        ['입문 모델', '턱이나 꼬리가 움직이는 간단한 공룡으로 모터 방향과 소리 블록을 익힙니다.'],
+        ['모션 센서 반응', '손이 센서 앞에 다가가면 공룡이 움직이고 LED와 소리가 나도록 코딩합니다.'],
+        ['보행 링크 구조', '레버와 캠 구조를 활용한 2족·4족 보행 공룡으로 균형과 마찰을 탐구합니다.']
+      ]
+    }
+  },
+  'roboty': {
+    uk: {
+      title: '🤖 План заняття «Роботи-помічники» з WeDo 2.0 (45 хв)',
+      lead: 'Усі роботи збираються з одного набору 45300 і демонструють цикл «сенсор → умова → дія»: 20 хв збірка, 15 хв програмування, 10 хв тестування.',
+      items: [
+        ['Колісні та гусеничні боти', 'Вивчаємо передачу обертання на колеса, розворот одним мотором і зміну швидкості.'],
+        ['Роботи з датчиком нахилу', 'Керування роботом за допомогою нахилу або зупинка при перекиданні.'],
+        ['Маніпулятори та захвати', 'Черв’ячна та зубчаста передачі для підйому або захоплення кубиків.']
+      ]
+    },
+    en: {
+      title: '🤖 Robot Engineering Lesson Plan with WeDo 2.0 (45-min Class)',
+      lead: 'Every robot uses the standard 45300 kit to teach the sense-think-act loop: 20 min build, 15 min block coding, 10 min testing.',
+      items: [
+        ['Wheeled & Tracked Bots', 'Explore gear ratios, single-motor steering, and timed distance control.'],
+        ['Tilt-Controlled Robots', 'Use the tilt sensor as a handheld remote or safety stop trigger.'],
+        ['Grippers & Arms', 'Combine worm gears and spur gears to lift, grab, or sort LEGO bricks.']
+      ]
+    },
+    ru: {
+      title: '🤖 План урока «Роботы» с WeDo 2.0 (45 мин)',
+      lead: 'Все роботы собираются из базового набора 45300 и показывают цикл «датчик → условие → действие»: 20 мин сборка, 15 мин код, 10 мин тесты.',
+      items: [
+        ['Колёсные и гусеничные боты', 'Изучаем передачу вращения на колёса, поворот одним мотором и управление скоростью.'],
+        ['Роботы с датчиком наклона', 'Используем датчик наклона как пульт управления или защиту от опрокидывания.'],
+        ['Манипуляторы и захваты', 'Червячная и прямозубая передачи для подъёма и захвата деталей.']
+      ]
+    },
+    pl: {
+      title: '🤖 Plan lekcji „Roboty” z WeDo 2.0 (45 min)',
+      lead: 'Wszystkie roboty powstają z zestawu 45300 i uczą pętli „czujnik → warunek → ruch”: 20 min budowania, 15 min kodowania, 10 min testów.',
+      items: [
+        ['Roboty kołowe i gąsienicowe', 'Nauka przełożeń zębatych, skrętu jednym silnikiem i regulacji prędkości.'],
+        ['Sterowanie przechyłem', 'Wykorzystanie czujnika przechyłu jako pilota lub wyłącznika bezpieczeństwa.'],
+        ['Chwytaki i ramiona', 'Przekładnia ślimakowa i zębata do podnoszenia oraz przenoszenia klocków.']
+      ]
+    },
+    ko: {
+      title: '🤖 WeDo 2.0 로봇 공학 수업 가이드 (45분)',
+      lead: '45300 기본 세트 하나로 ‘센서 → 조건 → 동작’ 루프를 배웁니다: 조립 20분, 코딩 15분, 테스트 10분.',
+      items: [
+        ['바퀴·궤도 로봇', '기어비, 단일 모터 조향, 시간 기반 이동 제어를 학습합니다.'],
+        ['기울기 센서 제어', '기울기 센서를 무선 리모컨이나 안전 정지 트리거로 활용합니다.'],
+        ['그리퍼·로봇 팔', '웜 기어와 평기어를 조합해 블록을 집고 들어 올립니다.']
+      ]
+    }
+  },
+  'mekhanizmy': {
+    uk: {
+      title: '⚙️ Механізми та передачі WeDo 2.0 (урок 45 хв)',
+      lead: 'Категорія для відпрацювання класичної механіки на базі набору 45300: 15 хв збірка вузла, 15 хв експерименти з передаточним числом, 15 хв модифікації.',
+      items: [
+        ['Зубчаста та конічна передача', 'Зміна швидкості, крутного моменту та осі обертання під кутом 90°.'],
+        ['Ремінна та черв’ячна передача', 'Захист від перевантаження через шків і пасок; самогальмування у підйомниках.'],
+        ['Кривошип, рейка та ножиці', 'Перетворення обертального руху на поступальний або коливальний.']
+      ]
+    },
+    en: {
+      title: '⚙️ Mechanisms & Gear Trains Lesson Plan (WeDo 2.0, 45 min)',
+      lead: 'Focused mechanical-engineering builds for the 45300 kit: 15 min assembly, 15 min gear-ratio experiments, 15 min student modifications.',
+      items: [
+        ['Spur & Bevel Gears', 'Compare speed vs torque and transfer rotation across a 90° angle.'],
+        ['Belt & Worm Drives', 'Observe slip-safe pulley drives and self-locking worm gears in lifts.'],
+        ['Crank, Rack & Scissor Lifts', 'Convert continuous motor rotation into linear push-pull or oscillating motion.']
+      ]
+    },
+    ru: {
+      title: '⚙️ Механизмы и передачи WeDo 2.0 (урок 45 мин)',
+      lead: 'Категория для изучения классической механики на наборе 45300: 15 мин сборка узла, 15 мин опыты с передаточным числом, 15 мин доработка.',
+      items: [
+        ['Прямозубая и коническая передачи', 'Изменение скорости, крутящего момента и передача вращения под углом 90°.'],
+        ['Ремённая и червячная передачи', 'Защита от перегрузки через шкив и ремень; самоторможение в подъёмниках.'],
+        ['Кривошип, рейка и ножницы', 'Преобразование вращательного движения в поступательное или колебательное.']
+      ]
+    },
+    pl: {
+      title: '⚙️ Mechanizmy i przekładnie WeDo 2.0 (lekcja 45 min)',
+      lead: 'Kategoria do nauki podstaw mechaniki z zestawu 45300: 15 min montażu, 15 min testów przełożeń, 15 min własnych modyfikacji.',
+      items: [
+        ['Przekładnia zębata i stożkowa', 'Zmiana prędkości, momentu obrotowego i przeniesienie napędu pod kątem 90°.'],
+        ['Napęd pasowy i ślimakowy', 'Płynna praca paska oraz samohamowna przekładnia ślimakowa w podnośnikach.'],
+        ['Korba, zębatka i nożyce', 'Zamiana ruchu obrotowego na ruch posuwisto-zwrotny lub wahadłowy.']
+      ]
+    },
+    ko: {
+      title: '⚙️ WeDo 2.0 메커니즘·기어 수업 가이드 (45분)',
+      lead: '45300 세트로 기초 기계 공학을 실험하는 수업입니다: 조립 15분, 기어비 실험 15분, 응용 개조 15분.',
+      items: [
+        ['평기어·베벨 기어', '속도와 토크의 관계를 비교하고 90° 각도로 회전을 전달합니다.'],
+        ['벨트·웜 기어', '과부하를 줄이는 풀리 구동과 리프트의 역회전 방지 원리를 배웁니다.'],
+        ['크랭크·래크·시저 리프트', '모터의 회전 운동을 직선 왕복 운동으로 바꿉니다.']
       ]
     }
   }
