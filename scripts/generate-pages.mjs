@@ -28,7 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
-const ASSET_VER = '20261219d';
+const ASSET_VER = '20261219e';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',

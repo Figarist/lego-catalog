@@ -1483,6 +1483,9 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       clearBtn.classList.remove('hidden');
       renderGrid();
+      if (window.innerWidth <= 768 && window.scrollY > 180) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     } else {
       clearBtn.classList.add('hidden');
       if (activeCat === 'home') {
