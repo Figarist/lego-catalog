@@ -51,7 +51,8 @@ function loadData() {
   const code = [
     readFileSync(join(ROOT, 'data_localized.js'), 'utf8'),
     readFileSync(join(ROOT, 'translations.js'), 'utf8'),
-    ';({ LEGO_DATA, CATEGORY_MAP, CATEGORY_EMOJI, I18N_DATA });'
+    existsSync(join(ROOT, 'wedo-programs.js')) ? readFileSync(join(ROOT, 'wedo-programs.js'), 'utf8') : 'const WEDO_PROGRAMS = {};',
+    ';({ LEGO_DATA, CATEGORY_MAP, CATEGORY_EMOJI, I18N_DATA, WEDO_PROGRAMS });'
   ].join('\n');
   return vm.runInNewContext(code, {}, { filename: 'catalog-data' });
 }
@@ -752,7 +753,7 @@ const appQuery = () => '';
 
 // ---------- Build category model ----------
 function buildCategories(data) {
-  const { LEGO_DATA, CATEGORY_MAP, CATEGORY_EMOJI, I18N_DATA } = data;
+  const { LEGO_DATA, CATEGORY_MAP, CATEGORY_EMOJI, I18N_DATA, WEDO_PROGRAMS } = data;
   const byCat = new Map();
   const items = [];
   const seenModelSlugs = new Set();
@@ -778,7 +779,7 @@ function buildCategories(data) {
     if (!c.slug || seen.has(c.slug)) throw new Error(`Empty or duplicate slug "${c.slug}" for category ${c.key}`);
     seen.add(c.slug);
   }
-  return { cats, items, total: LEGO_DATA.length, i18n: I18N_DATA };
+  return { cats, items, total: LEGO_DATA.length, i18n: I18N_DATA, programs: WEDO_PROGRAMS || {} };
 }
 
 // Items in display order for one language: localized collation, data order breaks ties.
@@ -1042,7 +1043,10 @@ const MODEL_LOCALE = {
     formatVal: 'Безкоштовна покрокова PDF-схема (Google Drive)',
     catLabel: 'Тематика:',
     relatedTitle: catName => `Схожі моделі з категорії «${catName}»`,
-    allCatLink: catName => `Усі моделі категорії «${catName}» →`
+    allCatLink: catName => `Усі моделі категорії «${catName}» →`,
+    programTitle: 'Приклад програми (Scratch 3.0 / WeDo 2.0)',
+    copyBtn: 'Копіювати блоки',
+    copiedBtn: '✓ Скопійовано'
   },
   en: {
     title: name => `${name} — LEGO WeDo 2.0 Building Instructions (PDF)`,
@@ -1054,7 +1058,10 @@ const MODEL_LOCALE = {
     formatVal: 'Free step-by-step PDF guide (Google Drive)',
     catLabel: 'Category:',
     relatedTitle: catName => `More "${catName}" models`,
-    allCatLink: catName => `View all ${catName} models →`
+    allCatLink: catName => `View all ${catName} models →`,
+    programTitle: 'Sample Program (Scratch 3.0 / WeDo 2.0)',
+    copyBtn: 'Copy blocks',
+    copiedBtn: '✓ Copied'
   },
   ru: {
     title: name => `${name} — LEGO WeDo 2.0 инструкция сборки (PDF)`,
@@ -1066,7 +1073,10 @@ const MODEL_LOCALE = {
     formatVal: 'Бесплатная пошаговая PDF-схема (Google Drive)',
     catLabel: 'Категория:',
     relatedTitle: catName => `Похожие модели из категории «${catName}»`,
-    allCatLink: catName => `Все модели категории «${catName}» →`
+    allCatLink: catName => `Все модели категории «${catName}» →`,
+    programTitle: 'Пример программы (Scratch 3.0 / WeDo 2.0)',
+    copyBtn: 'Копировать блоки',
+    copiedBtn: '✓ Скопировано'
   },
   pl: {
     title: name => `${name} — LEGO WeDo 2.0 instrukcja budowy (PDF)`,
@@ -1078,7 +1088,10 @@ const MODEL_LOCALE = {
     formatVal: 'Darmowy schemat krok po kroku PDF (Google Drive)',
     catLabel: 'Kategoria:',
     relatedTitle: catName => `Podobne modele z kategorii „${catName}”`,
-    allCatLink: catName => `Wszystkie modele: ${catName} →`
+    allCatLink: catName => `Wszystkie modele: ${catName} →`,
+    programTitle: 'Przykładowy program (Scratch 3.0 / WeDo 2.0)',
+    copyBtn: 'Kopiuj bloki',
+    copiedBtn: '✓ Skopiowano'
   },
   ko: {
     title: name => `${name} — LEGO WeDo 2.0 조립 설명서 (PDF)`,
@@ -1090,7 +1103,10 @@ const MODEL_LOCALE = {
     formatVal: '무료 단계별 PDF 가이드 (Google Drive)',
     catLabel: '카테고리:',
     relatedTitle: catName => `「${catName}」 관련 모델`,
-    allCatLink: catName => `${catName} 전체 보기 →`
+    allCatLink: catName => `${catName} 전체 보기 →`,
+    programTitle: '예제 프로그램 (Scratch 3.0 / WeDo 2.0)',
+    copyBtn: '블록 복사',
+    copiedBtn: '✓ 복사됨'
   }
 };
 
@@ -1189,6 +1205,18 @@ function renderModelPage(item, ctx, lang) {
   const mediaHtml = item.i
     ? `<img src="${esc(relRoot + encodeURI(item.i))}" alt="${esc(name)}" width="640" height="480" decoding="async">`
     : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
+  const prog = ctx.programs[item.slug];
+  const programHtml = prog ? `        <section class="wedo-program-box" data-wedo-blocks data-lang="${lang}" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">${esc(ML.programTitle)}</h2>
+                </div>
+                <button type="button" class="wedo-copy-btn" data-copied="${esc(ML.copiedBtn)}">${esc(ML.copyBtn)}</button>
+            </div>
+            <pre class="wedo-blocks-raw">${esc(prog.code)}</pre>
+        </section>\n\n` : '';
+  const programScript = prog ? `    <script defer src="${relRoot}wedo-blocks.js" data-vendor="${relRoot}vendor/scratchblocks/"></script>\n` : '';
 
   return `<!DOCTYPE html>
 ${GENERATED_MARK}
@@ -1274,7 +1302,7 @@ ${tagChips}
             </div>
         </section>
 
-        ${related.length ? `<section aria-labelledby="relatedModelsTitle">
+        ${programHtml}${related.length ? `<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">${primaryCat.emoji} ${esc(ML.relatedTitle(catName))}</h2>
             <ul class="grid lp-grid">
 ${relatedCards}
@@ -1287,7 +1315,7 @@ ${renderNextAsides(L, `lego-${lang}-model-${item.slug}`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
-    <script src="${relRoot}snow.js" defer></script>
+${programScript}    <script src="${relRoot}snow.js" defer></script>
 </body>
 </html>
 `;
@@ -1550,7 +1578,7 @@ ${body}
 // ---------- Main ----------
 const outputs = new Map(); // relative path -> content
 const ctx = buildCategories(loadData());
-const pageInputs = ['data_localized.js', 'translations.js', 'scripts/generate-pages.mjs'];
+const pageInputs = ['data_localized.js', 'translations.js', 'wedo-programs.js', 'scripts/generate-pages.mjs'];
 const pagesLastmod = lastmodFor(pageInputs);
 
 for (const lang of LANGS) {

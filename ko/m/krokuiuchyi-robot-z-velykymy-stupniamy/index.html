@@ -168,7 +168,26 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ko" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">예제 프로그램 (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <button type="button" class="wedo-copy-btn" data-copied="✓ 복사됨">블록 복사</button>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set motor power to (55) :: wedo
+forever
+  turn motor on for (2) seconds :: wedo
+  if &lt;(distance :: wedo) &lt; (20)&gt; then
+    turn motor off :: wedo
+    wait (1.5) seconds
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🤖 「로봇」 관련 모델</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -306,6 +325,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
