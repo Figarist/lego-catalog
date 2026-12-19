@@ -1050,16 +1050,54 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const UK_TRANSLIT = {
+    а: 'a', б: 'b', в: 'v', г: 'h', ґ: 'g', д: 'd', е: 'e', є: ['ye', 'ie'], ж: 'zh', з: 'z', и: 'y',
+    і: 'i', ї: ['yi', 'i'], й: ['y', 'i'], к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
+    с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ь: '', ю: ['yu', 'iu'],
+    я: ['ya', 'ia'], ы: 'y', э: 'e', ё: 'yo', ъ: '', "'": '', '’': '', 'ʼ': ''
+  };
+
+  function slugifyUk(text) {
+    const s = String(text || '').toLowerCase();
+    let out = '';
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+      const m = UK_TRANSLIT[ch];
+      if (m === undefined) { out += ch; continue; }
+      if (Array.isArray(m)) {
+        const wordStart = i === 0 || !/[a-zа-яіїєґ'’ʼ]/.test(s[i - 1]);
+        out += wordStart ? m[0] : m[1];
+      } else if (ch === 'г' && s[i - 1] === 'з') {
+        out += 'gh';
+      } else {
+        out += m;
+      }
+    }
+    return out.normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  function getModelPageUrl(item) {
+    const lang = LegoStore.getLang();
+    const prefix = lang === 'uk' ? '' : `${lang}/`;
+    const slug = slugifyUk(item && item.t && item.t.uk);
+    const base = window.location.origin + window.location.pathname.replace(/index\.html$/, '');
+    return new URL(`${prefix}m/${slug}/`, base.endsWith('/') ? base : base + '/').toString();
+  }
+
   function getModelFacets(item) {
     const name = ((item.t && item.t.uk) || '') + ' ' + ((item.t && item.t.en) || '');
     const lower = name.toLowerCase();
     const cats = item.ac || [item.c];
+    const slug = slugifyUk(item.t && item.t.uk);
+    const progCode = (typeof WEDO_PROGRAMS !== 'undefined' && WEDO_PROGRAMS[slug] && WEDO_PROGRAMS[slug].code) || '';
 
-    let sensor = 'motion';
+    let sensor = 'motor';
     if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
       sensor = 'none';
-    } else if (/нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+    } else if (/when tilted/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
       sensor = 'tilt';
+    } else if (/distance/.test(progCode) || /переміщ|руху|радар|датчик|sensor|motion|radar|distance|сортувальник|по лінії|line follow|сумо|sumo|охоронець|шпигун|пошук|guard|spy|seeker|alarm|сигнал|воротар|goalkeeper|автоматичні ворота|automatic gate|шлагбаум|barrier|каса|cash register/.test(lower)) {
+      sensor = 'motion';
     } else if (cats.includes('Міні-моделі') || cats.includes('Рослини')) {
       sensor = 'none';
     }
@@ -1176,6 +1214,12 @@ document.addEventListener('DOMContentLoaded', () => {
         emptyResetBtn.onclick = () => {
           if (searchInput) searchInput.value = '';
           if (clearBtn) clearBtn.classList.add('hidden');
+          activeFilters.unbuilt = false;
+          activeFilters.rated = false;
+          activeFilters.inCat = false;
+          activeFilters.sensor = '';
+          activeFilters.mech = '';
+          activeFilters.diff = '';
           switchView('all', t('view_all'), '🎯');
           renderGrid();
         };
@@ -1243,6 +1287,15 @@ document.addEventListener('DOMContentLoaded', () => {
     modalShareBtn.innerHTML = `<span>🔗</span> ${t('btn_share')}`;
     modalShareBtn.onclick = () => handleShare(item);
     if (modalItemActions) modalItemActions.appendChild(modalShareBtn);
+
+    // Link to static model page (+ Scratch)
+    if (modalItemActions && hasOnlineInstruction(item)) {
+      const modalPageLink = document.createElement('a');
+      modalPageLink.className = 'modal-share-btn';
+      modalPageLink.href = getModelPageUrl(item);
+      modalPageLink.innerHTML = `<span>📄</span> ${t('btn_model_page')}`;
+      modalItemActions.appendChild(modalPageLink);
+    }
 
     const online = hasOnlineInstruction(item);
     if (online) {
@@ -1890,15 +1943,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // --- Share Logic with Deep Linking ---
+  // --- Share Logic with Clean Model Page URL ---
   async function handleShare(item) {
-    const shareUrl = new URL(window.location.origin + window.location.pathname);
-    shareUrl.searchParams.set('model', item.p);
-
     const shareData = {
       title: getLocalized(item.t),
       text: `${getLocalized(item.t)} — ${t('app_subtitle')}`,
-      url: shareUrl.toString()
+      url: hasOnlineInstruction(item) ? getModelPageUrl(item) : (window.location.origin + window.location.pathname)
     };
 
     if (navigator.share) {

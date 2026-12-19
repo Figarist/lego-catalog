@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261219-fa-215';
+const CACHE_NAME = 'wedo-catalog-v20261219-fa-216';
 const ASSETS = [
   './',
   './index.html',
@@ -51,7 +51,7 @@ self.addEventListener('fetch', event => {
   if (!event.request.url.startsWith(self.location.origin)) {
     return;
   }
-  if (new URL(event.request.url).pathname.startsWith('/m/')) {
+  if (/(^|\/lego-catalog)(\/(en|ru|pl|ko))?\/(m|c)\//.test(new URL(event.request.url).pathname)) {
     return;
   }
 

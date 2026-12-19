@@ -145,7 +145,7 @@
     var pre = box.querySelector('.wedo-blocks-raw');
     if (!btn || !pre) return;
     btn.addEventListener('click', function () {
-      var text = pre.textContent.trim();
+      var text = pre.textContent.replace(/\s*::\s*wedo\b/g, '').trim();
       var doneLabel = btn.getAttribute('data-copied') || '✓';
       var origLabel = btn.textContent;
       if (navigator.clipboard && navigator.clipboard.writeText) {
