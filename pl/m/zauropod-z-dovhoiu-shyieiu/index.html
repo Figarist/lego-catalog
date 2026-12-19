@@ -166,7 +166,26 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="pl" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Przykładowy program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <button type="button" class="wedo-copy-btn" data-copied="✓ Skopiowano">Kopiuj bloki</button>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set motor power to (45) :: wedo
+forever
+  set motor direction to [this way v] :: wedo
+  turn motor on for (1) seconds :: wedo
+  wait (0.5) seconds
+  set motor direction to [that way v] :: wedo
+  turn motor on for (1) seconds :: wedo
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🦕 Podobne modele z kategorii „Dinozaury”</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -304,6 +323,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
