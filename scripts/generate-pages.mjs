@@ -1032,6 +1032,49 @@ ${LANG_DROPDOWN_SCRIPT}
 `;
 }
 
+const CATEGORY_BLOG_SLUGS = {
+  'Тварини': 'lego-wedo-2-0-animals',
+  'Автомобілі, мотоцикли': 'lego-wedo-2-0-car-models',
+  'Офіційні інструкції LEGO': 'lego-wedo-2-0-projects',
+  'Новорічні': 'lego-wedo-2-0-christmas-models'
+};
+
+function getModelFacets(item, prog) {
+  const name = ((item.t && item.t.uk) || '') + ' ' + ((item.t && item.t.en) || '');
+  const lower = name.toLowerCase();
+  const cats = item.ac || [item.c];
+  const progCode = (prog && prog.code) || '';
+
+  let sensor = 'motor';
+  if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
+    sensor = 'none';
+  } else if (/when tilted/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+    sensor = 'tilt';
+  } else if (/distance/.test(progCode) || /переміщ|руху|радар|датчик|sensor|motion|radar|distance|сортувальник|по лінії|line follow|сумо|sumo|охоронець|шпигун|пошук|guard|spy|seeker|alarm|сигнал|воротар|goalkeeper|автоматичні ворота|automatic gate|шлагбаум|barrier|каса|cash register/.test(lower)) {
+    sensor = 'motion';
+  } else if (cats.includes('Міні-моделі') || cats.includes('Рослини')) {
+    sensor = 'none';
+  }
+
+  let mech = 'gears';
+  if (cats.includes('Крокуючі') || /крокуюч|walking|at-at|at-st|павук|spider|кенгуру|динозавр|тиранозавр|зауропод/.test(lower)) {
+    mech = 'walking';
+  } else if (cats.includes('Літаки, вертольоти') || cats.includes('Птахи') || /вертоліт|літак|аероплан|біплан|гідроплан|квадрокоптер|конвертоплан|вентилятор|млин|бабка|муха|бджола|птах|сова|папуга|helicopter|airplane|plane|fan|dragonfly/.test(lower)) {
+    mech = 'wings';
+  } else if (cats.includes('Автомобілі, мотоцикли') || cats.includes('Транспорт') || /автомобіль|машин|баггі|джип|мотоцикл|трактор|поїзд|паровоз|експрес|тролейбус|автобус|тягач|самоскид|навантажувач|на колесах|car|buggy|truck|train|tractor|wheels/.test(lower)) {
+    mech = 'wheels';
+  }
+
+  let diff = '2';
+  if (cats.includes('Міні-моделі') || cats.includes('Моделі без смартхаба') || /маленьк|прост|пласк|міні|small|flat|little/.test(lower)) {
+    diff = '1';
+  } else if (cats.includes('Моделі для змагань') || cats.includes('Спецтехніка') || /двомоторн|сортувальник|маніпулятор|баштовий кран|сумо|високий|at-at|twin-motor|crane|sumo|sorting|tall/.test(lower)) {
+    diff = '3';
+  }
+
+  return { sensor, mech, diff };
+}
+
 const MODEL_LOCALE = {
   uk: {
     title: name => `${name} — LEGO WeDo 2.0 інструкція збірки (PDF)`,
@@ -1046,7 +1089,15 @@ const MODEL_LOCALE = {
     allCatLink: catName => `Усі моделі категорії «${catName}» →`,
     programTitle: 'Приклад програми (Scratch 3.0 / WeDo 2.0)',
     copyBtn: 'Копіювати блоки',
-    copiedBtn: '✓ Скопійовано'
+    copiedBtn: '✓ Скопійовано',
+    mechLabel: 'Механізм:',
+    sensorLabel: 'Електроніка:',
+    diffLabel: 'Складність і час:',
+    blogLabel: 'Гайд і код у блозі:',
+    blogBtn: 'Читати статтю з ідеями для уроку →',
+    mechNames: { wheels: 'Колісний привод', walking: 'Крокуючий механізм', gears: 'Шестерні / важіль / передача', wings: 'Крила / гвинт / ротор' },
+    sensorNames: { motion: 'SmartHub + мотор + датчик руху', tilt: 'SmartHub + мотор + датчик нахилу', motor: 'SmartHub + мотор (базова збірка)', none: 'Механічна збірка (без датчиків)' },
+    diffNames: { '1': 'Базовий · ~15–25 хв', '2': 'Середній · ~30–45 хв', '3': 'Просунутий · ~45–60 хв' }
   },
   en: {
     title: name => `${name} — LEGO WeDo 2.0 Building Instructions (PDF)`,
@@ -1061,7 +1112,15 @@ const MODEL_LOCALE = {
     allCatLink: catName => `View all ${catName} models →`,
     programTitle: 'Sample Program (Scratch 3.0 / WeDo 2.0)',
     copyBtn: 'Copy blocks',
-    copiedBtn: '✓ Copied'
+    copiedBtn: '✓ Copied',
+    mechLabel: 'Mechanism:',
+    sensorLabel: 'Electronics:',
+    diffLabel: 'Difficulty & time:',
+    blogLabel: 'Classroom guide:',
+    blogBtn: 'Read the blog guide & code ideas →',
+    mechNames: { wheels: 'Wheeled drivetrain', walking: 'Walking linkage', gears: 'Gears / lever / pulley', wings: 'Wings / propeller / rotor' },
+    sensorNames: { motion: 'SmartHub + motor + motion sensor', tilt: 'SmartHub + motor + tilt sensor', motor: 'SmartHub + motor (core build)', none: 'Mechanical build (no sensors)' },
+    diffNames: { '1': 'Beginner · ~15–25 min', '2': 'Intermediate · ~30–45 min', '3': 'Advanced · ~45–60 min' }
   },
   ru: {
     title: name => `${name} — LEGO WeDo 2.0 инструкция сборки (PDF)`,
@@ -1076,7 +1135,15 @@ const MODEL_LOCALE = {
     allCatLink: catName => `Все модели категории «${catName}» →`,
     programTitle: 'Пример программы (Scratch 3.0 / WeDo 2.0)',
     copyBtn: 'Копировать блоки',
-    copiedBtn: '✓ Скопировано'
+    copiedBtn: '✓ Скопировано',
+    mechLabel: 'Механизм:',
+    sensorLabel: 'Электроника:',
+    diffLabel: 'Сложность и время:',
+    blogLabel: 'Гайд и код в блоге:',
+    blogBtn: 'Читать статью с идеями для урока →',
+    mechNames: { wheels: 'Колёсный привод', walking: 'Шагающий механизм', gears: 'Шестерни / рычаг / передача', wings: 'Крылья / винт / ротор' },
+    sensorNames: { motion: 'SmartHub + мотор + датчик движения', tilt: 'SmartHub + мотор + датчик наклона', motor: 'SmartHub + мотор (базовая сборка)', none: 'Механическая сборка (без датчиков)' },
+    diffNames: { '1': 'Базовый · ~15–25 мин', '2': 'Средний · ~30–45 мин', '3': 'Продвинутый · ~45–60 мин' }
   },
   pl: {
     title: name => `${name} — LEGO WeDo 2.0 instrukcja budowy (PDF)`,
@@ -1091,7 +1158,15 @@ const MODEL_LOCALE = {
     allCatLink: catName => `Wszystkie modele: ${catName} →`,
     programTitle: 'Przykładowy program (Scratch 3.0 / WeDo 2.0)',
     copyBtn: 'Kopiuj bloki',
-    copiedBtn: '✓ Skopiowano'
+    copiedBtn: '✓ Skopiowano',
+    mechLabel: 'Mechanizm:',
+    sensorLabel: 'Elektronika:',
+    diffLabel: 'Trudność i czas:',
+    blogLabel: 'Poradnik na blogu:',
+    blogBtn: 'Przeczytaj artykuł i zobacz kod →',
+    mechNames: { wheels: 'Napęd kołowy', walking: 'Mechanizm kroczący', gears: 'Zębatki / dźwignia / przekładnia', wings: 'Skrzydła / śmigło / wirnik' },
+    sensorNames: { motion: 'SmartHub + silnik + czujnik ruchu', tilt: 'SmartHub + silnik + czujnik przechylenia', motor: 'SmartHub + silnik (podstawa)', none: 'Konstrukcja mechaniczna (bez czujników)' },
+    diffNames: { '1': 'Podstawowy · ~15–25 min', '2': 'Średni · ~30–45 min', '3': 'Zaawansowany · ~45–60 min' }
   },
   ko: {
     title: name => `${name} — LEGO WeDo 2.0 조립 설명서 (PDF)`,
@@ -1106,7 +1181,15 @@ const MODEL_LOCALE = {
     allCatLink: catName => `${catName} 전체 보기 →`,
     programTitle: '예제 프로그램 (Scratch 3.0 / WeDo 2.0)',
     copyBtn: '블록 복사',
-    copiedBtn: '✓ 복사됨'
+    copiedBtn: '✓ 복사됨',
+    mechLabel: '메커니즘:',
+    sensorLabel: '전자 부품:',
+    diffLabel: '난이도 및 시간:',
+    blogLabel: '블로그 가이드:',
+    blogBtn: '수업 가이드와 코드 보기 →',
+    mechNames: { wheels: '바퀴 구동', walking: '보행 메커니즘', gears: '기어 / 지레 / 도르래', wings: '날개 / 프로펠러 / 로터' },
+    sensorNames: { motion: '스마트허브 + 모터 + 모션 센서', tilt: '스마트허브 + 모터 + 기울기 센서', motor: '스마트허브 + 모터 (기본 조립)', none: '기계식 조립 (센서 없음)' },
+    diffNames: { '1': '초급 · ~15–25분', '2': '중급 · ~30–45분', '3': '고급 · ~45–60분' }
   }
 };
 
@@ -1206,6 +1289,10 @@ function renderModelPage(item, ctx, lang) {
     ? `<img src="${esc(relRoot + encodeURI(item.i))}" alt="${esc(name)}" width="640" height="480" decoding="async">`
     : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
   const prog = ctx.programs[item.slug];
+  const facets = getModelFacets(item, prog);
+  const blogSlug = CATEGORY_BLOG_SLUGS[primaryCat.key] || (item.ac || []).map(k => CATEGORY_BLOG_SLUGS[k]).find(Boolean) || '';
+  const blogHref = blogSlug ? `https://sivochka.com/${lang === 'en' ? '' : `${lang}/`}blog/${blogSlug}/` : '';
+  const blogLi = blogHref ? `\n                    <li><strong>${esc(ML.blogLabel)}</strong> <a href="${esc(blogHref)}">${esc(ML.blogBtn)}</a></li>` : '';
   const programHtml = prog ? `        <section class="wedo-program-box" data-wedo-blocks data-lang="${lang}" aria-labelledby="wedoProgramTitle">
             <div class="wedo-program-head">
                 <div>
@@ -1297,7 +1384,10 @@ ${tagChips}
                 <ul class="model-specs">
                     <li><strong>${esc(ML.setLabel)}</strong> ${esc(ML.setVal)}</li>
                     <li><strong>${esc(ML.formatLabel)}</strong> ${esc(ML.formatVal)}</li>
-                    <li><strong>${esc(ML.catLabel)}</strong> <a href="${esc(catHref)}">${primaryCat.emoji} ${esc(catName)}</a></li>
+                    <li><strong>${esc(ML.mechLabel)}</strong> ${esc(ML.mechNames[facets.mech])}</li>
+                    <li><strong>${esc(ML.sensorLabel)}</strong> ${esc(ML.sensorNames[facets.sensor])}</li>
+                    <li><strong>${esc(ML.diffLabel)}</strong> ${esc(ML.diffNames[facets.diff])}</li>
+                    <li><strong>${esc(ML.catLabel)}</strong> <a href="${esc(catHref)}">${primaryCat.emoji} ${esc(catName)}</a></li>${blogLi}
                 </ul>
             </div>
         </section>
