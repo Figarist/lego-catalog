@@ -47,11 +47,11 @@
       ],
       howAreYou: [
         'Батарейки на 100%, маячок світиться, шестерні змащені! 🔋 А в тебе як настрій?',
-        'Чудово! Щойно перерахував усі 597 інструкцій — жодна не загубилась! 😄',
+        'Чудово! Щойно перерахував усі 582 інструкції — жодна не загубилась! 😄',
         'Супер! Мрію, щоб ти сьогодні зібрав якогось крутого динозавра або робота! 🦖'
       ],
       whoAreYou: [
-        'Я Вейді — твій робот-помічник із набору LEGO WeDo 2.0! 🧱 Живу прямо в цьому каталозі, знаю всі 597 схем і обожнюю шестерні!',
+        'Я Вейді — твій робот-помічник із набору LEGO WeDo 2.0! 🧱 Живу прямо в цьому каталозі, знаю всі 582 схеми і обожнюю шестерні!',
         'Мене звати Вейді 🤖 Я зібраний із салатових кубиків і працюю навіть без інтернету, щоб допомагати тобі на уроках робототехніки!'
       ],
       thanks: [
@@ -122,11 +122,11 @@
       ],
       howAreYou: [
         'Battery at 100%, beacon glowing, gears oiled! 🔋 How are you doing?',
-        'Awesome! Just double-checked all 597 guides — every single one is ready! 😄',
+        'Awesome! Just double-checked all 582 guides — every single one is ready! 😄',
         'Feeling super! Hoping we build a dinosaur or a space rover today! 🦖'
       ],
       whoAreYou: [
-        'I’m WeDy — your brick-built robotics buddy! 🧱 I live right inside this catalog and know all 597 WeDo 2.0 models.',
+        'I’m WeDy — your brick-built robotics buddy! 🧱 I live right inside this catalog and know all 582 WeDo 2.0 models.',
         'My name is WeDy 🤖 I work 100% offline to help kids and teachers pick awesome LEGO WeDo 2.0 builds!'
       ],
       thanks: [
@@ -195,10 +195,10 @@
       ],
       howAreYou: [
         'Батарейки на 100%, маячок светит, шестерни в порядке! 🔋 А у тебя как дела?',
-        'Отлично! Только что пересчитал все 597 схем — ни одна не потерялась! 😄'
+        'Отлично! Только что пересчитал все 582 схемы — ни одна не потерялась! 😄'
       ],
       whoAreYou: [
-        'Я Вэйди — твой робот-помощник из мира LEGO WeDo 2.0! 🧱 Знаю все 597 моделей и работаю даже офлайн!'
+        'Я Вэйди — твой робот-помощник из мира LEGO WeDo 2.0! 🧱 Знаю все 582 модели и работаю даже офлайн!'
       ],
       thanks: [
         'Всегда рад помочь, Мастер! 🛠️ Ты супер!',
@@ -261,7 +261,7 @@
       ],
       howAreYou: [
         'Bateria na 100%, lampka świeci! 🔋 A jak u Ciebie?',
-        'Świetnie! Właśnie policzyłem wszystkie 597 modeli — żaden nie zginął! 😄'
+        'Świetnie! Właśnie policzyłem wszystkie 582 modele — żaden nie zginął! 😄'
       ],
       whoAreYou: [
         'Jestem WeDy — Twój robot-pomocnik z klocków LEGO WeDo 2.0! 🧱 Działam nawet offline!'
@@ -323,7 +323,7 @@
       ],
       howAreYou: [
         '배터리 100%, 안테나 반짝반짝! 🔋 너는 어때?',
-        '최고야! 방금 597개 설명서를 다 확인했어! 😄'
+        '최고야! 방금 582개 설명서를 다 확인했어! 😄'
       ],
       whoAreYou: [
         '나는 웨이디 — LEGO WeDo 2.0 카탈로그에 사는 오프라인 로봇 친구야! 🧱'
@@ -798,7 +798,7 @@
 
   function actionProgress() {
     const built = LegoStore.getBuiltItems().length;
-    const total = typeof LEGO_DATA !== 'undefined' ? LEGO_DATA.length : 597;
+    const total = typeof LEGO_DATA !== 'undefined' ? LEGO_DATA.length : 582;
     const rankInfo = LegoStore.getRankInfo();
     const rankName = deps.t('rank_' + rankInfo.current.id);
 
