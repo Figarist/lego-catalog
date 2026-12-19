@@ -15,7 +15,9 @@ import vm from 'node:vm';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const LANGS = ['uk', 'en', 'pl', 'ru', 'ko'];
+const NON_CYRILLIC_LANGS = ['en', 'pl', 'ko'];
 const UK_CYRILLIC_RE = /[єіїґЄІЇҐ]/;
+const ALL_CYRILLIC_RE = /[а-яА-ЯёЁєіїґЄІЇҐ]/;
 
 const translationsSrc = readFileSync(join(ROOT, 'translations.js'), 'utf8');
 const ctx = {};
@@ -49,6 +51,18 @@ function checkLocaleParity(obj, name) {
   }
 }
 
+function checkCyrillicLeak(val, label, lang) {
+  if (typeof val === 'string') {
+    if (NON_CYRILLIC_LANGS.includes(lang) && ALL_CYRILLIC_RE.test(val)) {
+      errors.push(`${label} contains Cyrillic character(s) in non-Cyrillic locale "${lang}": ${val}`);
+    } else if (lang === 'ru' && UK_CYRILLIC_RE.test(val)) {
+      errors.push(`${label} contains Ukrainian-only Cyrillic character(s): ${val}`);
+    }
+  } else if (Array.isArray(val)) {
+    val.forEach((item, idx) => checkCyrillicLeak(item, `${label}[${idx}]`, lang));
+  }
+}
+
 checkLocaleParity(I18N_DATA, 'I18N_DATA');
 checkLocaleParity(I18N_ACHIEVEMENTS, 'I18N_ACHIEVEMENTS');
 
@@ -59,16 +73,18 @@ if (!CATEGORY_MAP || typeof CATEGORY_MAP !== 'object') {
     for (const lang of LANGS) {
       if (!map || typeof map[lang] !== 'string' || map[lang].trim() === '') {
         errors.push(`CATEGORY_MAP["${ukCat}"].${lang} is missing or empty`);
+      } else {
+        checkCyrillicLeak(map[lang], `CATEGORY_MAP["${ukCat}"].${lang}`, lang);
       }
     }
   }
 }
 
 for (const lang of ['en', 'pl', 'ru', 'ko']) {
-  const dict = I18N_DATA[lang] || {};
-  for (const [k, v] of Object.entries(dict)) {
-    if (typeof v === 'string' && UK_CYRILLIC_RE.test(v)) {
-      errors.push(`I18N_DATA.${lang}.${k} contains Ukrainian-only Cyrillic character(s): ${v}`);
+  for (const [dictName, dictObj] of [['I18N_DATA', I18N_DATA], ['I18N_ACHIEVEMENTS', I18N_ACHIEVEMENTS]]) {
+    const dict = (dictObj && dictObj[lang]) || {};
+    for (const [k, v] of Object.entries(dict)) {
+      checkCyrillicLeak(v, `${dictName}.${lang}.${k}`, lang);
     }
   }
 }
@@ -99,7 +115,22 @@ while ((fm = FAQ_TAG_RE.exec(indexHtml)) !== null) {
   }
 }
 
-// Verify wedy-bot.js BOT_I18N parity across all 5 locales
+// Verify every .seo-cat-nav a.lp-cat has both data-cat-uk and data-cat-slug for live re-translation
+const SEO_CAT_LINK_RE = /<a\b([^>]*class="[^"]*\blp-cat\b[^"]*"[^>]*)>/g;
+let catLinkCount = 0;
+let cm;
+while ((cm = SEO_CAT_LINK_RE.exec(indexHtml)) !== null) {
+  catLinkCount++;
+  const attrs = cm[1];
+  if (!/\bdata-cat-uk="[^"]+"/.test(attrs) || !/\bdata-cat-slug="[^"]+"/.test(attrs)) {
+    errors.push(`index.html <a ${attrs.trim()}> is missing data-cat-uk or data-cat-slug`);
+  }
+}
+if (catLinkCount === 0) {
+  errors.push('index.html has no .lp-cat category links in .seo-cat-nav');
+}
+
+// Verify wedy-bot.js BOT_I18N parity and Cyrillic leakage across all 5 locales
 const wedySrc = readFileSync(join(ROOT, 'wedy-bot.js'), 'utf8');
 const wedyMatch = wedySrc.match(/const BOT_I18N = (\{[\s\S]*?\n  \});/);
 if (!wedyMatch) {
@@ -119,6 +150,8 @@ if (!wedyMatch) {
         errors.push(`wedy-bot.js BOT_I18N.${lang} is missing key "${k}"`);
       } else if (Array.isArray(BOT_I18N.uk[k]) && (!Array.isArray(BOT_I18N[lang][k]) || BOT_I18N[lang][k].length === 0)) {
         errors.push(`wedy-bot.js BOT_I18N.${lang}.${k} must be a non-empty array`);
+      } else {
+        checkCyrillicLeak(BOT_I18N[lang][k], `BOT_I18N.${lang}.${k}`, lang);
       }
     }
   }
@@ -131,9 +164,8 @@ const indexBody = indexHtml
   .replace(/<style[\s\S]*?<\/style>/gi, '')
   .replace(/<!-- GENERATED:category-links:start[\s\S]*?GENERATED:category-links:end -->/, '')
   .replace(/<([a-z0-9]+)\b[^>]*\bdata-i18n="[^"]+"[^>]*>[\s\S]*?<\/\1>/gi, '');
-const CYR_RE = /[а-яА-ЯёЁєіїґЄІЇҐ]/;
 for (const line of indexBody.split(/\r?\n/)) {
-  if (CYR_RE.test(line) && !/data-i18n/.test(line) && !/class="lang-option"/.test(line)) {
+  if (ALL_CYRILLIC_RE.test(line) && !/data-i18n/.test(line) && !/class="lang-option"/.test(line)) {
     errors.push(`index.html body has untranslated Cyrillic without data-i18n: ${line.trim().slice(0, 100)}`);
   }
 }
