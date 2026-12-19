@@ -171,7 +171,26 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ko" data-editor="https://sivochka.com/pyScratch/ko/" data-slug="ventyliator-na-khrestovyni" data-open-label="pyScratch에서 열기" data-dl-label=".sb3 다운로드" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">예제 프로그램 (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (50)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set [motor v] power to (75)
+turn [motor v] on for (2) seconds
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">⚙️ 「메커니즘」 관련 모델</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -255,7 +274,7 @@
             <p class="lp-next-lead">기본 모델 조립을 마쳤다면 다음 세 가지 단계를 살펴보세요:</p>
             <ol class="lp-next-list">
                 <li>WeDo 2.0 확장을 활용한 무료 Scratch 프로젝트 — 블록 코딩으로 모터와 센서를 제어합니다.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-ko-model-ventyliator-na-khrestovyni">pyScratch</a> — Scratch에서 Python으로 넘어갈 때 쓰는 무료 변환기입니다.</li>
+                <li><a href="https://sivochka.com/pyScratch/ko/?ref=lego-ko-model-ventyliator-na-khrestovyni">pyScratch</a> — Scratch에서 Python으로 넘어갈 때 쓰는 무료 변환기입니다.</li>
                 <li><a href="https://sivochka.com/ko/tutoring/scratch/?ref=lego-ko-model-ventyliator-na-khrestovyni" data-goatcounter-click="lego-tutoring-scratch">이호르와의 1:1 수업</a> — 나만의 게임을 만들 준비가 된 학생을 위한 온라인 Scratch 수업입니다.</li>
             </ol>
         </aside>
@@ -309,6 +328,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

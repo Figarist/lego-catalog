@@ -170,22 +170,22 @@
             </div>
         </section>
 
-                <section class="wedo-program-box" data-wedo-blocks data-lang="uk" aria-labelledby="wedoProgramTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="uk" data-editor="https://sivochka.com/pyScratch/" data-slug="vizok-santy" data-open-label="Відкрити в pyScratch" data-dl-label="Завантажити .sb3" aria-labelledby="wedoProgramTitle">
             <div class="wedo-program-head">
                 <div>
                     <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
                     <h2 id="wedoProgramTitle" class="lp-section-title">Приклад програми (Scratch 3.0 / WeDo 2.0)</h2>
                 </div>
-                <button type="button" class="wedo-copy-btn" data-copied="✓ Скопійовано">Копіювати блоки</button>
+                <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set light color to (0) :: wedo
-set motor power to (60) :: wedo
+set light color to (0)
+set [motor v] power to (60)
 forever
-  turn motor on for (1.5) seconds :: wedo
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1.5) seconds :: wedo
-  set motor direction to [this way v] :: wedo
+  turn [motor v] on for (1.5) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.5) seconds
+  set [motor v] direction to [this way v]
 end</pre>
         </section>
 

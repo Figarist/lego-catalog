@@ -171,24 +171,24 @@
             </div>
         </section>
 
-                <section class="wedo-program-box" data-wedo-blocks data-lang="pl" aria-labelledby="wedoProgramTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="pl" data-editor="https://sivochka.com/pyScratch/pl/" data-slug="at-at" data-open-label="Otwórz w pyScratch" data-dl-label="Pobierz .sb3" aria-labelledby="wedoProgramTitle">
             <div class="wedo-program-head">
                 <div>
                     <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
                     <h2 id="wedoProgramTitle" class="lp-section-title">Przykładowy program (Scratch 3.0 / WeDo 2.0)</h2>
                 </div>
-                <button type="button" class="wedo-copy-btn" data-copied="✓ Skopiowano">Kopiuj bloki</button>
+                <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set motor power to (60) :: wedo
-set light color to (3) :: wedo
+set [motor v] power to (60)
+set light color to (66)
 forever
-  turn motor on for (2) seconds :: wedo
-  if &lt;(distance :: wedo) &lt; (20)&gt; then
-    turn motor off :: wedo
-    set light color to (9) :: wedo
+  turn [motor v] on for (2) seconds
+  if &lt;(distance) &lt; (20)&gt; then
+    turn [motor v] off
+    set light color to (0)
     wait (1) seconds
-    set light color to (3) :: wedo
+    set light color to (66)
   end
 end</pre>
         </section>
@@ -277,7 +277,7 @@ end</pre>
             <p class="lp-next-lead">Gdy podstawowe modele są gotowe, oto trzy kolejne kroki:</p>
             <ol class="lp-next-list">
                 <li>Darmowe projekty w Scratch z rozszerzeniem WeDo 2.0 — programowanie silników i czujników blokami.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-pl-model-at-at">pyScratch</a> — darmowy konwerter ułatwiający przejście ze Scratcha do Pythona.</li>
+                <li><a href="https://sivochka.com/pyScratch/pl/?ref=lego-pl-model-at-at">pyScratch</a> — darmowy konwerter ułatwiający przejście ze Scratcha do Pythona.</li>
                 <li><a href="https://sivochka.com/pl/tutoring/scratch/?ref=lego-pl-model-at-at" data-goatcounter-click="lego-tutoring-scratch">Lekcje indywidualne z Igorem</a> — zajęcia online ze Scratcha dla uczniów gotowych na własne gry.</li>
             </ol>
         </aside>

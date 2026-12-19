@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261219b-fa-217';
+const CACHE_NAME = 'wedo-catalog-v20261219c-wedo-122';
 const ASSETS = [
   './',
   './index.html',

@@ -169,22 +169,22 @@
             </div>
         </section>
 
-                <section class="wedo-program-box" data-wedo-blocks data-lang="ru" aria-labelledby="wedoProgramTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ru" data-editor="https://sivochka.com/pyScratch/ru/" data-slug="poverny" data-open-label="Открыть в pyScratch" data-dl-label="Скачать .sb3" aria-labelledby="wedoProgramTitle">
             <div class="wedo-program-head">
                 <div>
                     <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
                     <h2 id="wedoProgramTitle" class="lp-section-title">Пример программы (Scratch 3.0 / WeDo 2.0)</h2>
                 </div>
-                <button type="button" class="wedo-copy-btn" data-copied="✓ Скопировано">Копировать блоки</button>
+                <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set motor power to (50) :: wedo
+set [motor v] power to (50)
 forever
-  set motor direction to [this way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
   wait (0.5) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
   wait (0.5) seconds
 end</pre>
         </section>
@@ -273,7 +273,7 @@ end</pre>
             <p class="lp-next-lead">Когда базовые модели собраны, вот три следующих шага:</p>
             <ol class="lp-next-list">
                 <li>Бесплатные проекты в Scratch с расширением WeDo 2.0 — программирование моторов и датчиков блоками.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-ru-model-poverny">pyScratch</a> — бесплатный конвертер для перехода со Scratch на Python.</li>
+                <li><a href="https://sivochka.com/pyScratch/ru/?ref=lego-ru-model-poverny">pyScratch</a> — бесплатный конвертер для перехода со Scratch на Python.</li>
                 <li><a href="https://sivochka.com/ru/tutoring/scratch/?ref=lego-ru-model-poverny" data-goatcounter-click="lego-tutoring-scratch">Индивидуальные занятия с Игорем</a> — онлайн-уроки по Scratch для учеников, готовых создавать собственные игры.</li>
             </ol>
         </aside>

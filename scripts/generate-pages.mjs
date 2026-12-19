@@ -121,6 +121,7 @@ const LOCALES = {
   uk: {
     prefix: '', htmlLang: 'uk', ogLocale: 'uk_UA', langName: 'Українська', short: 'UK',
     hub: 'https://sivochka.com/uk/',
+    pyScratchUrl: 'https://sivochka.com/pyScratch/',
     nextTutoringUrl: 'https://sivochka.com/uk/tutoring/scratch/',
     nextTitle: 'Що далі після WeDo 2.0?',
     nextLead: 'Коли базові моделі зібрані, ось три наступні кроки:',
@@ -174,6 +175,7 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
+    pyScratchUrl: 'https://sivochka.com/pyScratch/en/',
     nextTutoringUrl: 'https://sivochka.com/tutoring/scratch/',
     nextTitle: 'What after WeDo 2.0?',
     nextLead: 'Once the core models are built, here are three next steps:',
@@ -226,6 +228,7 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/ru/',
+    pyScratchUrl: 'https://sivochka.com/pyScratch/ru/',
     nextTutoringUrl: 'https://sivochka.com/ru/tutoring/scratch/',
     nextTitle: 'Что дальше после WeDo 2.0?',
     nextLead: 'Когда базовые модели собраны, вот три следующих шага:',
@@ -278,6 +281,7 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
+    pyScratchUrl: 'https://sivochka.com/pyScratch/pl/',
     nextTutoringUrl: 'https://sivochka.com/pl/tutoring/scratch/',
     nextTitle: 'Co dalej po WeDo 2.0?',
     nextLead: 'Gdy podstawowe modele są gotowe, oto trzy kolejne kroki:',
@@ -330,6 +334,7 @@ const LOCALES = {
       ]
     },
     hub: 'https://sivochka.com/',
+    pyScratchUrl: 'https://sivochka.com/pyScratch/ko/',
     nextTutoringUrl: 'https://sivochka.com/ko/tutoring/scratch/',
     nextTitle: 'WeDo 2.0 다음 단계는 무엇인가요?',
     nextLead: '기본 모델 조립을 마쳤다면 다음 세 가지 단계를 살펴보세요:',
@@ -1088,8 +1093,8 @@ const MODEL_LOCALE = {
     relatedTitle: catName => `Схожі моделі з категорії «${catName}»`,
     allCatLink: catName => `Усі моделі категорії «${catName}» →`,
     programTitle: 'Приклад програми (Scratch 3.0 / WeDo 2.0)',
-    copyBtn: 'Копіювати блоки',
-    copiedBtn: '✓ Скопійовано',
+    openPyScratchBtn: 'Відкрити в pyScratch',
+    dlSb3Btn: 'Завантажити .sb3',
     mechLabel: 'Механізм:',
     sensorLabel: 'Електроніка:',
     diffLabel: 'Складність і час:',
@@ -1111,8 +1116,8 @@ const MODEL_LOCALE = {
     relatedTitle: catName => `More "${catName}" models`,
     allCatLink: catName => `View all ${catName} models →`,
     programTitle: 'Sample Program (Scratch 3.0 / WeDo 2.0)',
-    copyBtn: 'Copy blocks',
-    copiedBtn: '✓ Copied',
+    openPyScratchBtn: 'Open in pyScratch',
+    dlSb3Btn: 'Download .sb3',
     mechLabel: 'Mechanism:',
     sensorLabel: 'Electronics:',
     diffLabel: 'Difficulty & time:',
@@ -1134,8 +1139,8 @@ const MODEL_LOCALE = {
     relatedTitle: catName => `Похожие модели из категории «${catName}»`,
     allCatLink: catName => `Все модели категории «${catName}» →`,
     programTitle: 'Пример программы (Scratch 3.0 / WeDo 2.0)',
-    copyBtn: 'Копировать блоки',
-    copiedBtn: '✓ Скопировано',
+    openPyScratchBtn: 'Открыть в pyScratch',
+    dlSb3Btn: 'Скачать .sb3',
     mechLabel: 'Механизм:',
     sensorLabel: 'Электроника:',
     diffLabel: 'Сложность и время:',
@@ -1157,8 +1162,8 @@ const MODEL_LOCALE = {
     relatedTitle: catName => `Podobne modele z kategorii „${catName}”`,
     allCatLink: catName => `Wszystkie modele: ${catName} →`,
     programTitle: 'Przykładowy program (Scratch 3.0 / WeDo 2.0)',
-    copyBtn: 'Kopiuj bloki',
-    copiedBtn: '✓ Skopiowano',
+    openPyScratchBtn: 'Otwórz w pyScratch',
+    dlSb3Btn: 'Pobierz .sb3',
     mechLabel: 'Mechanizm:',
     sensorLabel: 'Elektronika:',
     diffLabel: 'Trudność i czas:',
@@ -1180,8 +1185,8 @@ const MODEL_LOCALE = {
     relatedTitle: catName => `「${catName}」 관련 모델`,
     allCatLink: catName => `${catName} 전체 보기 →`,
     programTitle: '예제 프로그램 (Scratch 3.0 / WeDo 2.0)',
-    copyBtn: '블록 복사',
-    copiedBtn: '✓ 복사됨',
+    openPyScratchBtn: 'pyScratch에서 열기',
+    dlSb3Btn: '.sb3 다운로드',
     mechLabel: '메커니즘:',
     sensorLabel: '전자 부품:',
     diffLabel: '난이도 및 시간:',
@@ -1293,13 +1298,13 @@ function renderModelPage(item, ctx, lang) {
   const blogSlug = CATEGORY_BLOG_SLUGS[primaryCat.key] || (item.ac || []).map(k => CATEGORY_BLOG_SLUGS[k]).find(Boolean) || '';
   const blogHref = blogSlug ? `https://sivochka.com/${lang === 'en' ? '' : `${lang}/`}blog/${blogSlug}/` : '';
   const blogLi = blogHref ? `\n                    <li><strong>${esc(ML.blogLabel)}</strong> <a href="${esc(blogHref)}">${esc(ML.blogBtn)}</a></li>` : '';
-  const programHtml = prog ? `        <section class="wedo-program-box" data-wedo-blocks data-lang="${lang}" aria-labelledby="wedoProgramTitle">
+  const programHtml = prog ? `        <section class="wedo-program-box" data-wedo-blocks data-lang="${lang}" data-editor="${esc(L.pyScratchUrl)}" data-slug="${esc(item.slug)}" data-open-label="${esc(ML.openPyScratchBtn)}" data-dl-label="${esc(ML.dlSb3Btn)}" aria-labelledby="wedoProgramTitle">
             <div class="wedo-program-head">
                 <div>
                     <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
                     <h2 id="wedoProgramTitle" class="lp-section-title">${esc(ML.programTitle)}</h2>
                 </div>
-                <button type="button" class="wedo-copy-btn" data-copied="${esc(ML.copiedBtn)}">${esc(ML.copyBtn)}</button>
+                <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">${esc(prog.code)}</pre>
         </section>\n\n` : '';
@@ -1417,7 +1422,7 @@ function renderNextAsides(L, refTag) {
             <p class="lp-next-lead">${esc(L.nextLead)}</p>
             <ol class="lp-next-list">
                 <li>${esc(L.nextOpt1)}</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=${esc(refTag)}">${esc(L.nextOpt2Link)}</a> — ${esc(L.nextOpt2Desc)}</li>
+                <li><a href="${L.pyScratchUrl}?ref=${esc(refTag)}">${esc(L.nextOpt2Link)}</a> — ${esc(L.nextOpt2Desc)}</li>
                 <li><a href="${L.nextTutoringUrl}?ref=${esc(refTag)}" data-goatcounter-click="lego-tutoring-scratch">${esc(L.nextOpt3Link)}</a> — ${esc(L.nextOpt3Desc)}</li>
             </ol>
         </aside>

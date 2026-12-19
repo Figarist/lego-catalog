@@ -2964,13 +2964,28 @@ body{
 
 /* WeDo 2.0 / Scratch 3.0 sample program block */
 .wedo-program-box{margin:0 0 32px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--surface2)}
-.wedo-program-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.wedo-program-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:var(--r-pill);background:rgba(15,189,140,.16);border:1px solid rgba(15,189,140,.45);color:#34d399;font-size:.82rem;font-weight:800}
-.wedo-copy-btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:var(--r-pill);border:1px solid var(--surface2);background:rgba(255,255,255,.06);color:var(--text);font-weight:700;font-size:.85rem;cursor:pointer;transition:background .15s,border-color .15s}
-.wedo-copy-btn:hover{border-color:var(--green);background:rgba(255,255,255,.12)}
-.wedo-blocks-svg{overflow-x:auto;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.94);border:1px solid var(--surface2)}
-.wedo-blocks-svg svg{display:block;max-width:100%;height:auto}
+.wedo-program-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.wedo-program-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:var(--r-pill);background:rgba(15,189,140,.14);border:1px solid rgba(15,189,140,.42);color:#34d399;font-size:.8rem;font-weight:800;margin-bottom:6px}
+[data-theme="light"] .wedo-program-badge{background:rgba(15,189,140,.12);border-color:rgba(11,122,92,.35);color:#0b7a5c}
+.wedo-program-head .lp-section-title{margin:0}
+.wedo-program-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wedo-program-actions[hidden]{display:none}
+.wedo-action-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:var(--r-pill);border:1px solid var(--surface2);background:rgba(255,255,255,.06);color:var(--text);font-weight:800;font-size:.86rem;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.wedo-action-btn:hover{border-color:var(--green);background:rgba(255,255,255,.12);transform:translateY(-1px)}
+.wedo-action-btn--primary{background:#0b7a5c;border-color:#0b7a5c;color:#fff}
+.wedo-action-btn--primary:hover{background:#09634b;border-color:#09634b;color:#fff}
+[data-theme="light"] .wedo-action-btn:not(.wedo-action-btn--primary){background:rgba(15,23,42,.04);border-color:rgba(15,23,42,.18);color:var(--text)}
+[data-theme="light"] .wedo-action-btn:not(.wedo-action-btn--primary):hover{background:rgba(15,23,42,.08);border-color:#0b7a5c}
+.wedo-blocks-svg{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:16px 18px;border-radius:12px;background-color:#151821;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:16px 16px;border:1px solid rgba(255,255,255,.12)}
+[data-theme="light"] .wedo-blocks-svg{background-color:#f8fafc;background-image:radial-gradient(rgba(15,23,42,.08) 1px,transparent 1px);border-color:rgba(15,23,42,.12)}
+.wedo-blocks-svg svg{display:block;max-width:none;height:auto}
 .wedo-blocks-raw{margin:0;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.35);font-size:.88rem;line-height:1.5;overflow-x:auto}
+@media (max-width:600px){
+  .wedo-program-box{padding:14px}
+  .wedo-program-actions{width:100%}
+  .wedo-action-btn{flex:1 1 auto}
+  .wedo-blocks-svg{padding:12px}
+}
 
 /* Engineering filter dropdown chips (Option A) */
 .filter-select{appearance:auto;min-height:38px;padding:6px 12px;font-family:inherit;font-size:.84rem;font-weight:700;cursor:pointer}

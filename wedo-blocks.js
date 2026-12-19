@@ -1,7 +1,8 @@
 /*
  * LEGO WeDo 2.0 / Scratch 3.0 block renderer for model pages.
- * Lazy-loads vendored scratchblocks + locale when near the viewport, translates standard
- * Scratch 3.0 and WeDo 2.0 extension blocks into uk / en / ru / pl / ko, and renders SVG.
+ * Lazy-loads vendored scratchblocks + locale when near the viewport, renders native
+ * Scratch 3.0 WeDo 2.0 blocks in uk / en / ru / pl / ko (with localized dropdown menus),
+ * and wires direct "Open in pyScratch" (?tab=blocks) + "Download .sb3" (?dl=1) links.
  */
 (function () {
   'use strict';
@@ -11,73 +12,6 @@
   var script = document.currentScript;
   var vendor = (script && script.getAttribute('data-vendor')) || '/lego-catalog/vendor/scratchblocks/';
   var loading = null;
-
-  var WEDO_DICT = {
-    uk: [
-      ['set light color to \\(([^)]+)\\)', 'встановити колір індикатора ($1)'],
-      ['set motor power to \\(([^)]+)\\)', 'встановити потужність мотора ($1)'],
-      ['set motor direction to \\[this way v\\]', 'встановити напрям мотора [сюди v]'],
-      ['set motor direction to \\[that way v\\]', 'встановити напрям мотора [туди v]'],
-      ['turn motor on for \\(([^)]+)\\) seconds', 'увімкнути мотор на ($1) секунд'],
-      ['turn motor on', 'увімкнути мотор'],
-      ['turn motor off', 'вимкнути мотор'],
-      ['when distance < \\(([^)]+)\\)', 'коли відстань < ($1)'],
-      ['when tilted \\[up v\\]', 'коли нахилено [вгору v]'],
-      ['when tilted \\[down v\\]', 'коли нахилено [вниз v]'],
-      ['when tilted \\[left v\\]', 'коли нахилено [ліворуч v]'],
-      ['when tilted \\[right v\\]', 'коли нахилено [праворуч v]'],
-      ['\\(distance :: wedo\\)', '(відстань :: wedo)'],
-      ['play note \\(([^)]+)\\) for \\(([^)]+)\\) beats', 'програти ноту ($1) ($2) тактів']
-    ],
-    ru: [
-      ['set light color to \\(([^)]+)\\)', 'установить цвет индикатора ($1)'],
-      ['set motor power to \\(([^)]+)\\)', 'установить мощность мотора ($1)'],
-      ['set motor direction to \\[this way v\\]', 'установить направление мотора [сюда v]'],
-      ['set motor direction to \\[that way v\\]', 'установить направление мотора [туда v]'],
-      ['turn motor on for \\(([^)]+)\\) seconds', 'включить мотор на ($1) секунд'],
-      ['turn motor on', 'включить мотор'],
-      ['turn motor off', 'выключить мотор'],
-      ['when distance < \\(([^)]+)\\)', 'когда расстояние < ($1)'],
-      ['when tilted \\[up v\\]', 'когда наклонен [вверх v]'],
-      ['when tilted \\[down v\\]', 'когда наклонен [вниз v]'],
-      ['when tilted \\[left v\\]', 'когда наклонен [налево v]'],
-      ['when tilted \\[right v\\]', 'когда наклонен [направо v]'],
-      ['\\(distance :: wedo\\)', '(расстояние :: wedo)'],
-      ['play note \\(([^)]+)\\) for \\(([^)]+)\\) beats', 'играть ноту ($1) ($2) тактов']
-    ],
-    pl: [
-      ['set light color to \\(([^)]+)\\)', 'ustaw kolor światła na ($1)'],
-      ['set motor power to \\(([^)]+)\\)', 'ustaw moc silnika na ($1)'],
-      ['set motor direction to \\[this way v\\]', 'ustaw kierunek silnika na [w tę stronę v]'],
-      ['set motor direction to \\[that way v\\]', 'ustaw kierunek silnika na [w tamtą stronę v]'],
-      ['turn motor on for \\(([^)]+)\\) seconds', 'włącz silnik na ($1) s'],
-      ['turn motor on', 'włącz silnik'],
-      ['turn motor off', 'wyłącz silnik'],
-      ['when distance < \\(([^)]+)\\)', 'kiedy dystans < ($1)'],
-      ['when tilted \\[up v\\]', 'kiedy przechylony [w górę v]'],
-      ['when tilted \\[down v\\]', 'kiedy przechylony [w dół v]'],
-      ['when tilted \\[left v\\]', 'kiedy przechylony [w lewo v]'],
-      ['when tilted \\[right v\\]', 'kiedy przechylony [w prawo v]'],
-      ['\\(distance :: wedo\\)', '(dystans :: wedo)'],
-      ['play note \\(([^)]+)\\) for \\(([^)]+)\\) beats', 'zagraj nutę ($1) przez ($2) taktów']
-    ],
-    ko: [
-      ['set light color to \\(([^)]+)\\)', '불빛 색을 ($1)번으로 정하기'],
-      ['set motor power to \\(([^)]+)\\)', '모터 파워를 ($1)로 정하기'],
-      ['set motor direction to \\[this way v\\]', '모터 방향을 [이쪽 v]으로 정하기'],
-      ['set motor direction to \\[that way v\\]', '모터 방향을 [저쪽 v]으로 정하기'],
-      ['turn motor on for \\(([^)]+)\\) seconds', '모터를 ($1)초 동안 켜기'],
-      ['turn motor on', '모터 켜기'],
-      ['turn motor off', '모터 끄기'],
-      ['when distance < \\(([^)]+)\\)', '거리가 ($1)보다 작을 때'],
-      ['when tilted \\[up v\\]', '[위쪽 v]으로 기울어졌을 때'],
-      ['when tilted \\[down v\\]', '[아래쪽 v]으로 기울어졌을 때'],
-      ['when tilted \\[left v\\]', '[왼쪽 v]으로 기울어졌을 때'],
-      ['when tilted \\[right v\\]', '[오른쪽 v]으로 기울어졌을 때'],
-      ['\\(distance :: wedo\\)', '(거리 :: wedo)'],
-      ['play note \\(([^)]+)\\) for \\(([^)]+)\\) beats', '($1)번 음을 ($2)박자 연주하기']
-    ]
-  };
 
   function loadScript(src) {
     return new Promise(function (resolve, reject) {
@@ -98,14 +32,201 @@
     return loading;
   }
 
-  function translateWedo(text, lang) {
-    var pairs = WEDO_DICT[lang];
-    if (!pairs) return text;
-    var out = text;
-    for (var i = 0; i < pairs.length; i++) {
-      out = out.replace(new RegExp(pairs[i][0], 'g'), pairs[i][1]);
+  // Document.translate() keeps menu values in English: swap "[motor v]" / "[this way v]" ourselves.
+  function translateMenus(text, lang) {
+    var map = (window.pysbDropdowns || {})[lang];
+    if (!map) return text;
+    var swap = function (open, close) {
+      return function (m, value) {
+        return Object.prototype.hasOwnProperty.call(map, value) ? open + map[value] + ' v' + close : m;
+      };
+    };
+    return text.replace(/\[([^\[\]\n]+?) v\]/g, swap('[', ']')).replace(/\(([^()\n]+?) v\)/g, swap('(', ')'));
+  }
+
+  function b64url(str) {
+    var bytes = new TextEncoder().encode(str), bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function convertCondition(expr) {
+    var s = String(expr || '').trim();
+    var m;
+    if ((m = s.match(/^\(\s*distance\s*\)\s*([<>])\s*\((-?\d+(?:\.\d+)?)\)$/i))) {
+      return 'wedo_distance() ' + m[1] + ' ' + m[2];
     }
-    return out;
+    if ((m = s.match(/^tilted\s+\[([^\]]+?)\s+v\]\??$/i))) {
+      return 'wedo_tilted(' + JSON.stringify(m[1].trim()) + ')';
+    }
+    if ((m = s.match(/^not\s+<(.+)>$/i))) {
+      var inner = convertCondition(m[1]);
+      return inner ? 'not (' + inner + ')' : null;
+    }
+    return null;
+  }
+
+  // Deterministic Scratch 3.0 (WeDo 2.0 + core) -> pyScratch Python DSL converter
+  function scratchblocksToPython(raw) {
+    var lines = String(raw || '').split('\n');
+    var out = [];
+    var indent = 0;
+    var inScript = false;
+    var fnIdx = 0;
+    var pad = function (n) { return new Array(n + 1).join('    '); };
+    var push = function (line) { out.push(pad(indent) + line); };
+
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].replace(/\s*::\s*[a-zA-Z0-9_-]+\s*$/, '').trim();
+      if (!line) {
+        if (inScript && indent === 1) {
+          out.push('');
+          indent = 0;
+          inScript = false;
+        }
+        continue;
+      }
+
+      var m;
+      // Hat blocks
+      if (/^when\s+(?:green\s+)?flag\s+clicked$/i.test(line)) {
+        if (inScript) out.push('');
+        indent = 0;
+        fnIdx++;
+        out.push('@when_flag_clicked');
+        out.push('def script_' + fnIdx + '():');
+        indent = 1;
+        inScript = true;
+        continue;
+      }
+      if ((m = line.match(/^when\s+\[([^\]]+?)\s+v\]\s+key\s+pressed$/i))) {
+        if (inScript) out.push('');
+        indent = 0;
+        fnIdx++;
+        out.push('@when_key_pressed(' + JSON.stringify(m[1].trim()) + ')');
+        out.push('def script_' + fnIdx + '():');
+        indent = 1;
+        inScript = true;
+        continue;
+      }
+      if ((m = line.match(/^when\s+distance\s+\[([<>])\s+v\]\s+\((-?\d+(?:\.\d+)?)\)$/i))) {
+        if (inScript) out.push('');
+        indent = 0;
+        fnIdx++;
+        out.push('@when_wedo_distance(' + JSON.stringify(m[1]) + ', ' + m[2] + ')');
+        out.push('def script_' + fnIdx + '():');
+        indent = 1;
+        inScript = true;
+        continue;
+      }
+      if ((m = line.match(/^when\s+tilted\s+\[([^\]]+?)\s+v\]$/i))) {
+        if (inScript) out.push('');
+        indent = 0;
+        fnIdx++;
+        out.push('@when_wedo_tilted(' + JSON.stringify(m[1].trim()) + ')');
+        out.push('def script_' + fnIdx + '():');
+        indent = 1;
+        inScript = true;
+        continue;
+      }
+
+      if (!inScript) return null;
+
+      // Control C-blocks
+      if (/^forever$/i.test(line)) {
+        push('while True:');
+        indent++;
+        continue;
+      }
+      if ((m = line.match(/^repeat\s+\((\d+)\)$/i))) {
+        push('for _ in range(' + m[1] + '):');
+        indent++;
+        continue;
+      }
+      if ((m = line.match(/^if\s+<(.+)>\s+then$/i))) {
+        var cond = convertCondition(m[1]);
+        if (!cond) return null;
+        push('if ' + cond + ':');
+        indent++;
+        continue;
+      }
+      if (/^else$/i.test(line)) {
+        if (indent <= 1) return null;
+        indent--;
+        push('else:');
+        indent++;
+        continue;
+      }
+      if (/^end$/i.test(line)) {
+        if (indent <= 1) return null;
+        indent--;
+        continue;
+      }
+      if ((m = line.match(/^wait\s+\((-?\d+(?:\.\d+)?)\)\s+seconds?$/i))) {
+        push('wait(' + m[1] + ')');
+        continue;
+      }
+      if ((m = line.match(/^wait\s+until\s+<(.+)>$/i))) {
+        var wcond = convertCondition(m[1]);
+        if (!wcond) return null;
+        push('wait_until(' + wcond + ')');
+        continue;
+      }
+      if ((m = line.match(/^stop\s+\[([^\]]+?)\s+v\]$/i))) {
+        push('stop(' + JSON.stringify(m[1].trim()) + ')');
+        continue;
+      }
+
+      // WeDo 2.0 stack blocks
+      if ((m = line.match(/^turn\s+\[([^\]]+?)\s+v\]\s+on\s+for\s+\((-?\d+(?:\.\d+)?)\)\s+seconds?$/i))) {
+        push('wedo_motor_on_for(' + JSON.stringify(m[1].trim()) + ', ' + m[2] + ')');
+        continue;
+      }
+      if ((m = line.match(/^turn\s+\[([^\]]+?)\s+v\]\s+on$/i))) {
+        push('wedo_motor_on(' + JSON.stringify(m[1].trim()) + ')');
+        continue;
+      }
+      if ((m = line.match(/^turn\s+\[([^\]]+?)\s+v\]\s+off$/i))) {
+        push('wedo_motor_off(' + JSON.stringify(m[1].trim()) + ')');
+        continue;
+      }
+      if ((m = line.match(/^set\s+\[([^\]]+?)\s+v\]\s+power\s+to\s+\((-?\d+(?:\.\d+)?)\)$/i))) {
+        push('wedo_set_motor_power(' + JSON.stringify(m[1].trim()) + ', ' + m[2] + ')');
+        continue;
+      }
+      if ((m = line.match(/^set\s+\[([^\]]+?)\s+v\]\s+direction\s+to\s+\[([^\]]+?)\s+v\]$/i))) {
+        push('wedo_set_motor_direction(' + JSON.stringify(m[1].trim()) + ', ' + JSON.stringify(m[2].trim()) + ')');
+        continue;
+      }
+      if ((m = line.match(/^set\s+light\s+color\s+to\s+\((-?\d+(?:\.\d+)?)\)$/i))) {
+        push('wedo_set_light_color(' + m[1] + ')');
+        continue;
+      }
+
+      // Sound / Music / Looks blocks commonly used alongside WeDo
+      if ((m = line.match(/^(?:play\s+sound\s+\[([^\]]+?)\s+v\]\s+until\s+done|start\s+sound\s+\[([^\]]+?)\s+v\])$/i))) {
+        var snd = (m[1] || m[2]).trim();
+        push((m[1] ? 'play_sound_until_done(' : 'play_sound(') + JSON.stringify(snd) + ')');
+        continue;
+      }
+      if ((m = line.match(/^play\s+note\s+\((\d+)\)\s+for\s+\((-?\d+(?:\.\d+)?)\)\s+beats?$/i))) {
+        push('play_note(' + m[1] + ', ' + m[2] + ')');
+        continue;
+      }
+      if ((m = line.match(/^say\s+\[([^\]]*)\]\s+for\s+\((-?\d+(?:\.\d+)?)\)\s+seconds?$/i))) {
+        push('say(' + JSON.stringify(m[1]) + ', ' + m[2] + ')');
+        continue;
+      }
+      if ((m = line.match(/^say\s+\[([^\]]*)\]$/i))) {
+        push('say(' + JSON.stringify(m[1]) + ')');
+        continue;
+      }
+
+      return null;
+    }
+
+    if (!fnIdx || indent > 1) return null;
+    return out.join('\n').replace(/\n+$/, '') + '\n';
   }
 
   function renderBox(box) {
@@ -117,17 +238,11 @@
     var doc = sb.parse(rawText, { languages: ['en'] });
     if (lang !== 'en' && sb.allLanguages[lang]) {
       doc.translate(sb.allLanguages[lang]);
-      var translated = translateWedo(doc.stringify(), lang);
+      var translated = translateMenus(doc.stringify(), lang);
       doc = sb.parse(translated, { languages: [lang, 'en'] });
-    } else if (lang !== 'en') {
-      var fallback = translateWedo(rawText, lang);
-      doc = sb.parse(fallback, { languages: ['en'] });
     }
-    // Style WeDo 2.0 extension blocks in Scratch 3.0 extension green (#0FBD8C)
-    var textForSvg = doc.stringify().replace(/:: wedo/g, ':: #0FBD8C');
-    doc = sb.parse(textForSvg, { languages: lang === 'en' ? ['en'] : [lang, 'en'] });
 
-    var scale = box.clientWidth >= 600 ? 0.85 : 0.7;
+    var scale = box.clientWidth >= 600 ? 0.85 : 0.78;
     var svg = sb.newView(doc, { style: 'scratch3', scale: scale }).render();
     svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', rawText);
@@ -140,25 +255,35 @@
     pre.parentNode.insertBefore(target, pre.nextSibling);
   }
 
-  function wireCopy(box) {
-    var btn = box.querySelector('.wedo-copy-btn');
+  function makeLink(href, label, cls, gcEvent) {
+    var a = document.createElement('a');
+    a.className = cls;
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = label;
+    if (gcEvent) a.setAttribute('data-goatcounter-click', gcEvent);
+    return a;
+  }
+
+  function wireActions(box) {
+    var bar = box.querySelector('.wedo-program-actions');
     var pre = box.querySelector('.wedo-blocks-raw');
-    if (!btn || !pre) return;
-    btn.addEventListener('click', function () {
-      var text = pre.textContent.replace(/\s*::\s*wedo\b/g, '').trim();
-      var doneLabel = btn.getAttribute('data-copied') || '✓';
-      var origLabel = btn.textContent;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = doneLabel;
-          setTimeout(function () { btn.textContent = origLabel; }, 1600);
-        }).catch(function () {});
-      }
-    });
+    if (!bar || !pre) return;
+    var py = scratchblocksToPython(pre.textContent);
+    if (!py) return;
+    var editor = box.getAttribute('data-editor') || 'https://sivochka.com/pyScratch/';
+    var slug = box.getAttribute('data-slug') || 'wedo-program';
+    var openLabel = box.getAttribute('data-open-label') || 'Open in pyScratch';
+    var dlLabel = box.getAttribute('data-dl-label') || 'Download .sb3';
+    var q = 'code=' + b64url(py) + '&tab=blocks&name=' + encodeURIComponent(slug);
+    bar.appendChild(makeLink(editor + '?' + q, openLabel + ' ↗', 'wedo-action-btn wedo-action-btn--primary', 'lego-open-pyscratch'));
+    bar.appendChild(makeLink(editor + '?' + q + '&dl=1', dlLabel, 'wedo-action-btn', 'lego-dl-sb3'));
+    bar.hidden = false;
   }
 
   function initBox(box) {
-    wireCopy(box);
+    wireActions(box);
     var lang = box.getAttribute('data-lang') || 'en';
     var go = function () {
       loadBlocks(lang).then(function () { renderBox(box); }).catch(function (e) {

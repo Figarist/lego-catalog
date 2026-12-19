@@ -1,49 +1,51 @@
-// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (top 50 models: Holiday, Robots, Dinosaurs).
-// Written in canonical English scratchblocks syntax; wedo-blocks.js translates blocks into uk/en/ru/pl/ko.
+// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (122 models: Holiday, Robots, Dinosaurs, Official LEGO 39/39, Animals 18, Cars 15).
+// Written in native Scratch 3.0 WeDo 2.0 syntax (Scratch Hue 0-100, [motor v], [< v], no :: wedo overrides).
+// wedo-blocks.js renders localized SVGs (uk/en/ru/pl/ko) and generates direct pyScratch + .sb3 links.
 const WEDO_PROGRAMS = {
+  // ===== HOLIDAY (13) =====
   "vizok-santy": {
     code: `when green flag clicked
-set light color to (0) :: wedo
-set motor power to (60) :: wedo
+set light color to (0)
+set [motor v] power to (60)
 forever
-  turn motor on for (1.5) seconds :: wedo
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1.5) seconds :: wedo
-  set motor direction to [this way v] :: wedo
+  turn [motor v] on for (1.5) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.5) seconds
+  set [motor v] direction to [this way v]
 end`
   },
   "lyzhnyk-santa": {
     code: `when green flag clicked
-set motor power to (70) :: wedo
+set [motor v] power to (70)
 forever
-  turn motor on for (1) seconds :: wedo
-  set light color to (3) :: wedo
+  turn [motor v] on for (1) seconds
+  set light color to (66)
   wait (0.3) seconds
-  set light color to (9) :: wedo
+  set light color to (0)
 end`
   },
   "litaiuchyi-santa": {
     code: `when green flag clicked
-set motor power to (55) :: wedo
-turn motor on :: wedo
+set [motor v] power to (55)
+turn [motor v] on
 forever
-  set light color to (9) :: wedo
+  set light color to (0)
   wait (0.5) seconds
-  set light color to (5) :: wedo
+  set light color to (33)
   wait (0.5) seconds
 end`
   },
   "novorichna-yalynka": {
     code: `when green flag clicked
-set motor power to (35) :: wedo
-turn motor on :: wedo
+set [motor v] power to (45)
+turn [motor v] on
 forever
   repeat (6)
-    set light color to (3) :: wedo
+    set light color to (66)
     wait (0.4) seconds
-    set light color to (5) :: wedo
+    set light color to (33)
     wait (0.4) seconds
-    set light color to (9) :: wedo
+    set light color to (0)
     wait (0.4) seconds
   end
   play note (60) for (0.4) beats
@@ -53,57 +55,57 @@ end`
   },
   "novorichnyi-ekspres": {
     code: `when green flag clicked
-set motor power to (75) :: wedo
-set light color to (5) :: wedo
-turn motor on :: wedo
+set [motor v] power to (75)
+set light color to (33)
+turn [motor v] on
 
-when distance < (20) :: wedo
-turn motor off :: wedo
-set light color to (9) :: wedo
+when distance [< v] (20)
+turn [motor v] off
+set light color to (0)
 play note (72) for (0.5) beats
 wait (2) seconds
-set light color to (5) :: wedo
-turn motor on :: wedo`
+set light color to (33)
+turn [motor v] on`
   },
   "novorichnyi-parovoz": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
-turn motor on :: wedo
+set [motor v] power to (65)
+turn [motor v] on
 forever
-  set light color to (9) :: wedo
+  set light color to (0)
   wait (0.6) seconds
-  set light color to (7) :: wedo
+  set light color to (18)
   wait (0.6) seconds
 end`
   },
   "olen-rudolf": {
     code: `when green flag clicked
-set light color to (9) :: wedo
-set motor power to (50) :: wedo
+set light color to (0)
+set [motor v] power to (50)
 forever
-  if <(distance :: wedo) < (25)> then
-    turn motor on for (2) seconds :: wedo
+  if <(distance) < (25)> then
+    turn [motor v] on for (2) seconds
     play note (67) for (0.3) beats
   end
 end`
   },
   "olen-sven": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
+set [motor v] power to (60)
 forever
-  set motor direction to [this way v] :: wedo
-  turn motor on for (1.2) seconds :: wedo
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.2) seconds
   wait (0.3) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1.2) seconds :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.2) seconds
 end`
   },
   "santa-klaus": {
     code: `when green flag clicked
-set light color to (9) :: wedo
-set motor power to (45) :: wedo
+set light color to (0)
+set [motor v] power to (45)
 forever
-  turn motor on for (1) seconds :: wedo
+  turn [motor v] on for (1) seconds
   play note (60) for (0.3) beats
   play note (67) for (0.5) beats
   wait (0.5) seconds
@@ -111,175 +113,183 @@ end`
   },
   "fabryka-santy": {
     code: `when green flag clicked
-set motor power to (50) :: wedo
-turn motor on :: wedo
+set [motor v] power to (50)
+turn [motor v] on
 forever
-  if <(distance :: wedo) < (15)> then
-    turn motor off :: wedo
-    set light color to (5) :: wedo
+  if <(distance) < (15)> then
+    turn [motor v] off
+    set light color to (33)
     wait (1) seconds
-    set light color to (3) :: wedo
-    turn motor on :: wedo
+    set light color to (66)
+    turn [motor v] on
   end
 end`
   },
   "olen-rudolf-2": {
     code: `when green flag clicked
-set light color to (9) :: wedo
-set motor power to (55) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set light color to (0)
+set [motor v] power to (55)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "novorichna-yalynka-2": {
     code: `when green flag clicked
-set motor power to (30) :: wedo
-turn motor on :: wedo
+set [motor v] power to (45)
+turn [motor v] on
 forever
-  set light color to (5) :: wedo
+  set light color to (33)
   wait (0.5) seconds
-  set light color to (9) :: wedo
+  set light color to (0)
   wait (0.5) seconds
 end`
   },
   "novorichna-yalynka-3": {
     code: `when green flag clicked
-set motor power to (40) :: wedo
+set [motor v] power to (45)
 forever
-  turn motor on for (2) seconds :: wedo
-  set light color to (3) :: wedo
+  turn [motor v] on for (2) seconds
+  set light color to (66)
   wait (0.4) seconds
-  set light color to (7) :: wedo
+  set light color to (18)
 end`
   },
+
+  // ===== ROBOTS (30) =====
   "at-at": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
-set light color to (3) :: wedo
+set [motor v] power to (60)
+set light color to (66)
 forever
-  turn motor on for (2) seconds :: wedo
-  if <(distance :: wedo) < (20)> then
-    turn motor off :: wedo
-    set light color to (9) :: wedo
+  turn [motor v] on for (2) seconds
+  if <(distance) < (20)> then
+    turn [motor v] off
+    set light color to (0)
     wait (1) seconds
-    set light color to (3) :: wedo
+    set light color to (66)
   end
 end`
   },
   "at-st-na-shyrokykh-lapakh": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
-turn motor on :: wedo
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on
 forever
-  if <(distance :: wedo) < (18)> then
-    set motor direction to [that way v] :: wedo
-    turn motor on for (1.5) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+  if <(distance) < (18)> then
+    set light color to (0)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1.5) seconds
+    set [motor v] direction to [this way v]
+    set light color to (33)
+    turn [motor v] on
   end
 end`
   },
   "r2d2-z-kupolom": {
     code: `when green flag clicked
-set light color to (3) :: wedo
-set motor power to (50) :: wedo
+set light color to (66)
+set [motor v] power to (50)
 forever
-  turn motor on for (1) seconds :: wedo
+  turn [motor v] on for (1) seconds
   play note (76) for (0.2) beats
   play note (80) for (0.2) beats
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1) seconds :: wedo
-  set motor direction to [this way v] :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+  set [motor v] direction to [this way v]
 end`
   },
   "anihiliator": {
     code: `when green flag clicked
-set light color to (9) :: wedo
-set motor power to (100) :: wedo
+set light color to (0)
+set [motor v] power to (100)
 forever
-  if <(distance :: wedo) < (25)> then
-    turn motor on for (2) seconds :: wedo
+  if <(distance) < (25)> then
+    turn [motor v] on for (2) seconds
   else
-    turn motor off :: wedo
+    turn [motor v] off
   end
 end`
   },
   "bozhevilnyi-smitnyk": {
     code: `when green flag clicked
-set motor power to (70) :: wedo
+set [motor v] power to (70)
 forever
-  if <(distance :: wedo) < (15)> then
-    set light color to (5) :: wedo
-    turn motor on for (0.8) seconds :: wedo
+  if <(distance) < (15)> then
+    set light color to (33)
+    turn [motor v] on for (0.8) seconds
     wait (2) seconds
-    set motor direction to [that way v] :: wedo
-    turn motor on for (0.8) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.8) seconds
+    set [motor v] direction to [this way v]
   end
 end`
   },
   "droideka": {
     code: `when green flag clicked
-set motor power to (85) :: wedo
-set light color to (9) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (85)
+set light color to (0)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "zalizna-liudyna": {
     code: `when green flag clicked
-set light color to (3) :: wedo
-set motor power to (55) :: wedo
+set light color to (66)
+set [motor v] power to (55)
 forever
-  if <(distance :: wedo) < (20)> then
-    set light color to (9) :: wedo
-    turn motor on for (1) seconds :: wedo
+  if <(distance) < (20)> then
+    set light color to (0)
+    turn [motor v] on for (1) seconds
   else
-    set light color to (3) :: wedo
+    set light color to (66)
   end
 end`
   },
   "poverny": {
     code: `when green flag clicked
-set motor power to (50) :: wedo
+set [motor v] power to (50)
 forever
-  set motor direction to [this way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
   wait (0.5) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
   wait (0.5) seconds
 end`
   },
   "robot-atlas": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
-set light color to (3) :: wedo
-turn motor on :: wedo
-when distance < (20) :: wedo
-turn motor off :: wedo
-set light color to (9) :: wedo`
+set [motor v] power to (60)
+set light color to (66)
+turn [motor v] on
+
+when distance [< v] (20)
+turn [motor v] off
+set light color to (0)`
   },
   "robot-spot": {
     code: `when green flag clicked
-set motor power to (70) :: wedo
+set [motor v] power to (70)
 forever
-  turn motor on for (2) seconds :: wedo
+  turn [motor v] on for (2) seconds
   wait (0.5) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1) seconds :: wedo
-  set motor direction to [this way v] :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+  set [motor v] direction to [this way v]
 end`
   },
   "robot-na-vizku": {
     code: `when green flag clicked
-set motor power to (75) :: wedo
-turn motor on :: wedo
-when distance < (15) :: wedo
-turn motor off :: wedo
+set [motor v] power to (75)
+turn [motor v] on
+
+when distance [< v] (15)
+turn [motor v] off
 play note (55) for (0.4) beats`
   },
   "robot-hitaryst": {
     code: `when green flag clicked
-set motor power to (45) :: wedo
-turn motor on :: wedo
+set [motor v] power to (45)
+turn [motor v] on
 forever
   play note (60) for (0.3) beats
   play note (64) for (0.3) beats
@@ -289,241 +299,1127 @@ end`
   },
   "tankbot": {
     code: `when green flag clicked
-set motor power to (80) :: wedo
-set light color to (5) :: wedo
-turn motor on :: wedo
+set [motor v] power to (80)
+set light color to (33)
+set [motor v] direction to [this way v]
+turn [motor v] on
 forever
-  if <(distance :: wedo) < (20)> then
-    set motor direction to [that way v] :: wedo
-    turn motor on for (1.5) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+  if <(distance) < (20)> then
+    set light color to (0)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1.5) seconds
+    set [motor v] direction to [this way v]
+    set light color to (33)
+    turn [motor v] on
   end
 end`
   },
   "krokuiuchyi-robot-z-antenamy": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
-turn motor on for (4) seconds :: wedo
-set light color to (7) :: wedo
-turn motor off :: wedo`
+set [motor v] power to (65)
+turn [motor v] on for (4) seconds
+set light color to (18)
+turn [motor v] off`
   },
   "robo-ruka-z-shesterniamy": {
-    code: `when tilted [up v] :: wedo
-set motor direction to [this way v] :: wedo
-set motor power to (45) :: wedo
-turn motor on for (0.6) seconds :: wedo
+    code: `when tilted [up v]
+set [motor v] direction to [this way v]
+set [motor v] power to (45)
+turn [motor v] on for (0.6) seconds
 
-when tilted [down v] :: wedo
-set motor direction to [that way v] :: wedo
-set motor power to (45) :: wedo
-turn motor on for (0.6) seconds :: wedo`
+when tilted [down v]
+set [motor v] direction to [that way v]
+set [motor v] power to (45)
+turn [motor v] on for (0.6) seconds`
   },
   "kvadratnyi-krokuiuchyi-robot": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
+set [motor v] power to (60)
 forever
-  turn motor on for (2) seconds :: wedo
+  turn [motor v] on for (2) seconds
   wait (0.4) seconds
 end`
   },
   "plaska-robo-ruka": {
     code: `when green flag clicked
-set motor power to (40) :: wedo
+set [motor v] power to (45)
 forever
-  set motor direction to [this way v] :: wedo
-  turn motor on for (0.8) seconds :: wedo
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.8) seconds
   wait (0.5) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (0.8) seconds :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.8) seconds
 end`
   },
   "robo-ruka-z-knopkoiu": {
     code: `when green flag clicked
-set motor power to (50) :: wedo
+set [motor v] power to (50)
 forever
-  if <(distance :: wedo) < (12)> then
-    turn motor on for (0.7) seconds :: wedo
-    set motor direction to [that way v] :: wedo
+  if <(distance) < (12)> then
+    turn [motor v] on for (0.7) seconds
+    set [motor v] direction to [that way v]
     wait (1) seconds
-    turn motor on for (0.7) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+    turn [motor v] on for (0.7) seconds
+    set [motor v] direction to [this way v]
   end
 end`
   },
   "krokuiuchyi-robot-iz-synimy-nohamy": {
     code: `when green flag clicked
-set light color to (3) :: wedo
-set motor power to (65) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set light color to (66)
+set [motor v] power to (65)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "krokuiuchyi-robot-z-velykymy-stupniamy": {
     code: `when green flag clicked
-set motor power to (55) :: wedo
+set [motor v] power to (55)
 forever
-  turn motor on for (2) seconds :: wedo
-  if <(distance :: wedo) < (20)> then
-    turn motor off :: wedo
+  turn [motor v] on for (2) seconds
+  if <(distance) < (20)> then
+    turn [motor v] off
     wait (1.5) seconds
   end
 end`
   },
   "krokuiuchyi-robot-z-pomaranchevymy-rukamy": {
     code: `when green flag clicked
-set light color to (8) :: wedo
-set motor power to (60) :: wedo
-turn motor on for (4) seconds :: wedo`
+set light color to (10)
+set [motor v] power to (60)
+turn [motor v] on for (4) seconds`
   },
   "android-na-kolesakh": {
     code: `when green flag clicked
-set motor power to (70) :: wedo
-turn motor on :: wedo
-when distance < (20) :: wedo
-turn motor off :: wedo
-set light color to (9) :: wedo`
+set [motor v] power to (70)
+turn [motor v] on
+
+when distance [< v] (20)
+turn [motor v] off
+set light color to (0)`
   },
   "khudyi-krokuiuchyi-robot": {
     code: `when green flag clicked
-set motor power to (55) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (55)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "yaitsebot-na-rami": {
     code: `when green flag clicked
-set motor power to (35) :: wedo
-turn motor on for (5) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (45)
+turn [motor v] on for (5) seconds
+turn [motor v] off`
   },
   "velyka-robo-ruka": {
-    code: `when tilted [left v] :: wedo
-set motor direction to [this way v] :: wedo
-set motor power to (50) :: wedo
-turn motor on for (0.8) seconds :: wedo
+    code: `when tilted [left v]
+set [motor v] direction to [this way v]
+set [motor v] power to (50)
+turn [motor v] on for (0.8) seconds
 
-when tilted [right v] :: wedo
-set motor direction to [that way v] :: wedo
-set motor power to (50) :: wedo
-turn motor on for (0.8) seconds :: wedo`
+when tilted [right v]
+set [motor v] direction to [that way v]
+set [motor v] power to (50)
+turn [motor v] on for (0.8) seconds`
   },
   "manipuliator-sortuvalnyk": {
     code: `when green flag clicked
-set motor power to (45) :: wedo
+set [motor v] power to (45)
 forever
-  if <(distance :: wedo) < (10)> then
-    set light color to (5) :: wedo
-    turn motor on for (1) seconds :: wedo
-    set motor direction to [that way v] :: wedo
-    turn motor on for (1) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+  if <(distance) < (10)> then
+    set light color to (33)
+    turn [motor v] on for (1) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1) seconds
+    set [motor v] direction to [this way v]
   end
 end`
   },
   "plaskyi-robot-sumoist": {
     code: `when green flag clicked
-set motor power to (100) :: wedo
-set light color to (9) :: wedo
+set [motor v] power to (100)
+set light color to (0)
 forever
-  if <(distance :: wedo) < (30)> then
-    turn motor on for (1.5) seconds :: wedo
+  if <(distance) < (30)> then
+    turn [motor v] on for (1.5) seconds
   else
-    turn motor off :: wedo
+    turn [motor v] off
   end
 end`
   },
   "vysokyi-krokuiuchyi-robot": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
-turn motor on for (4) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (60)
+turn [motor v] on for (4) seconds
+turn [motor v] off`
   },
   "krokuiuchyi-robot-z-vukhamy": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
-set light color to (6) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (60)
+set light color to (18)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "valli-na-kolesakh": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
-turn motor on :: wedo
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on
 forever
-  if <(distance :: wedo) < (18)> then
-    turn motor off :: wedo
+  if <(distance) < (18)> then
+    turn [motor v] off
     play note (69) for (0.2) beats
     play note (72) for (0.3) beats
-    set motor direction to [that way v] :: wedo
-    turn motor on for (1) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1) seconds
+    set [motor v] direction to [this way v]
+    turn [motor v] on
   end
 end`
   },
+
+  // ===== DINOSAURS (7) =====
   "ankilozavr": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
+set [motor v] power to (65)
 forever
-  if <(distance :: wedo) < (25)> then
-    set light color to (9) :: wedo
-    turn motor on for (1.5) seconds :: wedo
+  if <(distance) < (25)> then
+    set light color to (0)
+    turn [motor v] on for (1.5) seconds
   else
-    set light color to (5) :: wedo
-    turn motor off :: wedo
+    set light color to (33)
+    turn [motor v] off
   end
 end`
   },
   "artroplevra": {
     code: `when green flag clicked
-set motor power to (70) :: wedo
-set light color to (5) :: wedo
-turn motor on for (4) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (70)
+set light color to (33)
+turn [motor v] on for (4) seconds
+turn [motor v] off`
   },
   "hodzilla": {
     code: `when green flag clicked
-set light color to (9) :: wedo
-set motor power to (75) :: wedo
+set light color to (0)
+set [motor v] power to (75)
 forever
-  turn motor on for (1.5) seconds :: wedo
+  turn [motor v] on for (1.5) seconds
   play note (48) for (0.5) beats
   wait (0.4) seconds
 end`
   },
   "holova-dynozavra": {
     code: `when green flag clicked
-set motor power to (50) :: wedo
+set [motor v] power to (50)
 forever
-  if <(distance :: wedo) < (15)> then
-    set light color to (9) :: wedo
-    turn motor on for (0.6) seconds :: wedo
-    set motor direction to [that way v] :: wedo
-    turn motor on for (0.6) seconds :: wedo
-    set motor direction to [this way v] :: wedo
+  if <(distance) < (15)> then
+    set light color to (0)
+    turn [motor v] on for (0.6) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.6) seconds
+    set [motor v] direction to [this way v]
   end
 end`
   },
   "dynozavr": {
     code: `when green flag clicked
-set motor power to (60) :: wedo
-turn motor on for (3) seconds :: wedo
+set [motor v] power to (60)
+turn [motor v] on for (3) seconds
 play note (50) for (0.4) beats
-turn motor off :: wedo`
+turn [motor v] off`
   },
   "dimetrodon": {
     code: `when green flag clicked
-set motor power to (65) :: wedo
-set light color to (5) :: wedo
-turn motor on for (3) seconds :: wedo
-turn motor off :: wedo`
+set [motor v] power to (65)
+set light color to (33)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
   },
   "zauropod-z-dovhoiu-shyieiu": {
     code: `when green flag clicked
-set motor power to (45) :: wedo
+set [motor v] power to (45)
 forever
-  set motor direction to [this way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
   wait (0.5) seconds
-  set motor direction to [that way v] :: wedo
-  turn motor on for (1) seconds :: wedo
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+end`
+  },
+
+  // ===== OFFICIAL LEGO WEDO 2.0 MODELS (39/39) =====
+  "mailo-naukovyi-vsiudykhid": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+set [motor v] power to (85)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "mailo-z-datchykom-peremishchennia-speredu": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+turn [motor v] on
+
+when distance [< v] (20)
+turn [motor v] off
+set light color to (0)
+play note (72) for (0.4) beats`
+  },
+  "mailo-z-datchykom-peremishchennia-znyzu": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (55)
+turn [motor v] on
+wait until <(distance) < (15)>
+turn [motor v] off
+set light color to (18)
+play note (64) for (0.3) beats
+play note (72) for (0.4) beats`
+  },
+  "mailo-z-datchykom-nakhylu": {
+    code: `when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (65)
+turn [motor v] on
+
+when tilted [down v]
+set light color to (0)
+turn [motor v] off`
+  },
+  "mailo-spilna-robota": {
+    code: `when green flag clicked
+set light color to (18)
+play note (60) for (0.3) beats
+wait (0.5) seconds
+set light color to (33)
+set [motor v] power to (75)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
+  },
+  "puholovok": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (55)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.7) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.7) seconds
+end`
+  },
+  "ravlyk-likhtaryk": {
+    code: `when green flag clicked
+forever
+  set light color to (18)
+  wait (0.8) seconds
+  set light color to (33)
+  wait (0.8) seconds
+  set light color to (50)
+  wait (0.8) seconds
+  set light color to (80)
+  wait (0.8) seconds
+end`
+  },
+  "ventyliator-na-khrestovyni": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set [motor v] power to (75)
+turn [motor v] on for (2) seconds
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "suputnyk": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (45)
+forever
+  turn [motor v] on for (3) seconds
+  set [motor v] direction to [reverse v]
+  wait (0.5) seconds
+end`
+  },
+  "robot-shpyhun": {
+    code: `when green flag clicked
+set light color to (33)
+forever
+  if <(distance) < (25)> then
+    set light color to (0)
+    play note (79) for (0.2) beats
+    play note (72) for (0.2) beats
+    wait (0.3) seconds
+  else
+    set light color to (33)
+  end
+end`
+  },
+  "robot-shcho-tiahne": {
+    code: `when green flag clicked
+set light color to (10)
+set [motor v] power to (60)
+turn [motor v] on for (1.5) seconds
+set [motor v] power to (85)
+turn [motor v] on for (1.5) seconds
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "honochnyi-avtomobil-z-bilym-kuzovom": {
+    code: `when green flag clicked
+set light color to (0)
+wait (0.6) seconds
+set light color to (18)
+wait (0.6) seconds
+set light color to (33)
+set [motor v] power to (95)
+turn [motor v] on
+wait until <(distance) < (18)>
+turn [motor v] off
+set light color to (66)`
+  },
+  "zemletrus": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set light color to (10)
+set [motor v] power to (75)
+turn [motor v] on for (2) seconds
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "kvitka-ta-bdzhola": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (50)
+turn [motor v] on
+forever
+  if <(distance) < (15)> then
+    turn [motor v] off
+    set light color to (33)
+    play note (67) for (0.3) beats
+    wait (2) seconds
+    set light color to (18)
+    turn [motor v] on
+  end
+end`
+  },
+  "shliuz": {
+    code: `when tilted [up v]
+set light color to (50)
+set [motor v] direction to [this way v]
+set [motor v] power to (55)
+turn [motor v] on for (1.2) seconds
+
+when tilted [down v]
+set light color to (0)
+set [motor v] direction to [that way v]
+set [motor v] power to (55)
+turn [motor v] on for (1.2) seconds`
+  },
+  "vertolit-z-bilymy-lopatiamy": {
+    code: `when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (85)
+turn [motor v] on for (2.5) seconds
+
+when tilted [down v]
+set light color to (18)
+set [motor v] direction to [that way v]
+set [motor v] power to (55)
+turn [motor v] on for (1.5) seconds`
+  },
+  "samoskyd-z-vantazhem": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on for (1.5) seconds
+wait (1) seconds
+set [motor v] direction to [that way v]
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "misiatsekhid": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on
+forever
+  if <(distance) < (20)> then
+    set light color to (0)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1.2) seconds
+    set [motor v] direction to [this way v]
+    set light color to (50)
+    turn [motor v] on
+  end
+end`
+  },
+  "robo-ruka-z-oblychchiam": {
+    code: `when tilted [left v]
+set light color to (66)
+set [motor v] direction to [this way v]
+set [motor v] power to (50)
+turn [motor v] on for (0.8) seconds
+
+when tilted [right v]
+set light color to (80)
+set [motor v] direction to [that way v]
+set [motor v] power to (50)
+turn [motor v] on for (0.8) seconds`
+  },
+  "syhnalizatsiia": {
+    code: `when green flag clicked
+set light color to (33)
+
+when distance [< v] (25)
+repeat (5)
+  set light color to (0)
+  play note (84) for (0.2) beats
+  set light color to (66)
+  play note (72) for (0.2) beats
+end
+set light color to (33)`
+  },
+  "konveier": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (55)
+turn [motor v] on
+forever
+  if <(distance) < (12)> then
+    turn [motor v] off
+    set light color to (18)
+    play note (64) for (0.3) beats
+    wait (1.5) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end`
+  },
+  "lift-na-trosi": {
+    code: `when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (60)
+turn [motor v] on for (1.5) seconds
+
+when tilted [down v]
+set light color to (10)
+set [motor v] direction to [that way v]
+set [motor v] power to (50)
+turn [motor v] on for (1.5) seconds`
+  },
+  "dzhoistyk": {
+    code: `when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (75)
+turn [motor v] on
+
+when tilted [down v]
+set light color to (10)
+set [motor v] direction to [that way v]
+set [motor v] power to (75)
+turn [motor v] on
+
+when tilted [left v]
+set light color to (0)
+turn [motor v] off`
+  },
+  "vazhil": {
+    code: `when green flag clicked
+set [motor v] power to (55)
+repeat (4)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.8) seconds
+  wait (0.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.8) seconds
+  wait (0.4) seconds
+end`
+  },
+  "vyhyn": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (50)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+end`
+  },
+  "zakhoplennia": {
+    code: `when green flag clicked
+set [motor v] power to (55)
+forever
+  if <(distance) < (14)> then
+    set light color to (0)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.7) seconds
+    wait (1.5) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.7) seconds
+    set light color to (33)
+  end
+end`
+  },
+  "kolyvannia": {
+    code: `when green flag clicked
+set light color to (80)
+set [motor v] power to (55)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.6) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.6) seconds
+end`
+  },
+  "kotushka": {
+    code: `when green flag clicked
+set [motor v] power to (60)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+wait (0.8) seconds
+set [motor v] direction to [that way v]
+turn [motor v] on for (2.5) seconds
+turn [motor v] off`
+  },
+  "nakhyl": {
+    code: `when tilted [any v]
+set light color to (18)
+set [motor v] power to (60)
+turn [motor v] on for (1) seconds
+set light color to (33)`
+  },
+  "obertannia-dryl": {
+    code: `when green flag clicked
+set light color to (10)
+set [motor v] power to (90)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2) seconds
+wait (0.5) seconds
+set [motor v] direction to [that way v]
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "povorot-mashyna": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (70)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2) seconds
+set [motor v] direction to [that way v]
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "poshtovkh": {
+    code: `when green flag clicked
+set [motor v] power to (75)
+forever
+  if <(distance) < (16)> then
+    set light color to (0)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.8) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.8) seconds
+    set light color to (33)
+  end
+end`
+  },
+  "rukh": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (60)
+turn [motor v] on for (2) seconds
+wait (0.6) seconds
+set [motor v] direction to [reverse v]
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "tral": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (55)
+turn [motor v] on for (4) seconds
+set [motor v] direction to [reverse v]
+turn [motor v] on for (4) seconds
+turn [motor v] off`
+  },
+  "khodba": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+forever
+  turn [motor v] on for (2) seconds
+  wait (0.4) seconds
+end`
+  },
+  "yizda": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (75)
+turn [motor v] on
+wait until <(distance) < (20)>
+turn [motor v] off
+set light color to (0)`
+  },
+  "kodi": {
+    code: `when green flag clicked
+set light color to (50)
+play note (60) for (0.2) beats
+play note (64) for (0.2) beats
+play note (67) for (0.3) beats
+set [motor v] power to (55)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "kody-z-datchykom-nakhylu": {
+    code: `when tilted [left v]
+set light color to (80)
+set [motor v] direction to [this way v]
+set [motor v] power to (60)
+turn [motor v] on for (1) seconds
+
+when tilted [right v]
+set light color to (50)
+set [motor v] direction to [that way v]
+set [motor v] power to (60)
+turn [motor v] on for (1) seconds`
+  },
+  "kody-z-datchykom-rukhu": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (60)
+forever
+  if <(distance) < (22)> then
+    set light color to (18)
+    play note (72) for (0.2) beats
+    turn [motor v] on for (1.2) seconds
+    set light color to (33)
+  end
+end`
+  },
+
+  // ===== ANIMALS (18 mechanically distinct models) =====
+  "krokodyl-z-biloiu-pashcheiu": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+forever
+  if <(distance) < (15)> then
+    set light color to (0)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.5) seconds
+    play note (48) for (0.3) beats
+    wait (0.6) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.5) seconds
+    set light color to (33)
+  end
+end`
+  },
+  "zhaba-z-velykymy-lapamy": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (80)
+forever
+  turn [motor v] on for (0.7) seconds
+  play note (62) for (0.2) beats
+  wait (0.8) seconds
+end`
+  },
+  "kenhuru": {
+    code: `when green flag clicked
+set light color to (10)
+set [motor v] power to (85)
+repeat (5)
+  turn [motor v] on for (0.6) seconds
+  wait (0.5) seconds
+end
+turn [motor v] off`
+  },
+  "krab": {
+    code: `when green flag clicked
+set light color to (0)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on
+forever
+  if <(distance) < (18)> then
+    set [motor v] direction to [reverse v]
+    wait (1) seconds
+  end
+end`
+  },
+  "akula": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (55)
+turn [motor v] on
+forever
+  if <(distance) < (25)> then
+    set light color to (0)
+    set [motor v] power to (95)
+    wait (1.2) seconds
+    set [motor v] power to (55)
+    set light color to (66)
+  end
+end`
+  },
+  "slon-z-velykymy-vukhamy": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (55)
+forever
+  turn [motor v] on for (2) seconds
+  play note (55) for (0.4) beats
+  play note (62) for (0.5) beats
+  wait (0.6) seconds
+end`
+  },
+  "zmiia-z-dovhym-khvostom": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (80)
+forever
+  if <(distance) < (20)> then
+    set light color to (0)
+    turn [motor v] on for (0.8) seconds
+    set [motor v] direction to [reverse v]
+    turn [motor v] on for (0.8) seconds
+    set [motor v] direction to [reverse v]
+    set light color to (33)
+  end
+end`
+  },
+  "khameleon": {
+    code: `when green flag clicked
+set [motor v] power to (45)
+turn [motor v] on
+forever
+  set light color to (33)
+  wait (1) seconds
+  set light color to (18)
+  wait (1) seconds
+  set light color to (80)
+  wait (1) seconds
+  set light color to (50)
+  wait (1) seconds
+end`
+  },
+  "kit-shcho-makhaie-lapoiu": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (50)
+forever
+  if <(distance) < (20)> then
+    repeat (3)
+      set [motor v] direction to [this way v]
+      turn [motor v] on for (0.4) seconds
+      set [motor v] direction to [that way v]
+      turn [motor v] on for (0.4) seconds
+    end
+  end
+end`
+  },
+  "sobaka-shcho-krokuie": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+turn [motor v] on
+forever
+  if <(distance) < (20)> then
+    turn [motor v] off
+    set light color to (18)
+    play note (67) for (0.2) beats
+    play note (67) for (0.2) beats
+    wait (1.5) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end`
+  },
+  "horyla-z-dovhymy-rukamy": {
+    code: `when green flag clicked
+set light color to (80)
+set [motor v] power to (75)
+forever
+  turn [motor v] on for (2.5) seconds
+  wait (0.5) seconds
+  play note (45) for (0.4) beats
+end`
+  },
+  "cherepakha-na-kolesakh": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (45)
+set [motor v] direction to [this way v]
+turn [motor v] on
+forever
+  if <(distance) < (15)> then
+    turn [motor v] off
+    set light color to (10)
+    wait (2) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end`
+  },
+  "kazhan": {
+    code: `when green flag clicked
+set light color to (80)
+set [motor v] power to (75)
+forever
+  turn [motor v] on for (1.2) seconds
+  wait (0.4) seconds
+end`
+  },
+  "lev": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (65)
+forever
+  if <(distance) < (22)> then
+    set light color to (0)
+    play note (48) for (0.4) beats
+    play note (43) for (0.5) beats
+    turn [motor v] on for (1.5) seconds
+    set light color to (18)
+  end
+end`
+  },
+  "zaiets-shcho-strybaie": {
+    code: `when green flag clicked
+set light color to (92)
+set [motor v] power to (80)
+forever
+  repeat (2)
+    turn [motor v] on for (0.5) seconds
+    wait (0.2) seconds
+  end
+  wait (1) seconds
+end`
+  },
+  "mavpa-na-liani": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (60)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.4) seconds
+end`
+  },
+  "drakon-z-naiznykom": {
+    code: `when green flag clicked
+set [motor v] power to (70)
+turn [motor v] on
+forever
+  set light color to (0)
+  wait (0.3) seconds
+  set light color to (10)
+  wait (0.3) seconds
+end`
+  },
+  "morska-cherepakha": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (50)
+forever
+  turn [motor v] on for (1.5) seconds
+  wait (0.6) seconds
+end`
+  },
+
+  // ===== CARS & MOTORCYCLES (15 mechanically distinct models) =====
+  "formula-1": {
+    code: `when green flag clicked
+set light color to (0)
+play note (60) for (0.2) beats
+wait (0.7) seconds
+set light color to (18)
+play note (60) for (0.2) beats
+wait (0.7) seconds
+set light color to (33)
+play note (72) for (0.4) beats
+set [motor v] power to (100)
+turn [motor v] on for (3.5) seconds
+turn [motor v] off`
+  },
+  "drahster": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (60)
+turn [motor v] on for (0.8) seconds
+set [motor v] power to (85)
+turn [motor v] on for (0.8) seconds
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "monstrtrak": {
+    code: `when green flag clicked
+set light color to (10)
+set [motor v] power to (90)
+turn [motor v] on
+
+when tilted [up v]
+set light color to (0)
+turn [motor v] off`
+  },
+  "evakuator": {
+    code: `when green flag clicked
+set [motor v] power to (65)
+turn [motor v] on
+repeat (6)
+  set light color to (10)
+  wait (0.3) seconds
+  set light color to (18)
+  wait (0.3) seconds
+end
+turn [motor v] off`
+  },
+  "avtomobil-tesla": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (75)
+turn [motor v] on
+forever
+  if <(distance) < (22)> then
+    turn [motor v] off
+    set light color to (0)
+    wait (1.5) seconds
+    set light color to (50)
+    turn [motor v] on
+  end
+end`
+  },
+  "mashynka-z-dvoma-shvydkostiamy": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set light color to (10)
+set [motor v] power to (95)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "bahhi-z-tramplinom": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (95)
+turn [motor v] on for (2.5) seconds
+set light color to (0)
+turn [motor v] off`
+  },
+  "mototsykl-choper": {
+    code: `when green flag clicked
+set light color to (0)
+play note (48) for (0.2) beats
+play note (52) for (0.3) beats
+set [motor v] power to (80)
+turn [motor v] on for (3.5) seconds
+turn [motor v] off`
+  },
+  "superkar": {
+    code: `when green flag clicked
+set light color to (66)
+wait until <(distance) < (15)>
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
+  },
+  "vantazhivka-pikap": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (70)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+wait (0.5) seconds
+set light color to (18)
+set [motor v] direction to [that way v]
+play note (76) for (0.2) beats
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "limuzyn": {
+    code: `when green flag clicked
+set light color to (80)
+set [motor v] power to (55)
+turn [motor v] on
+wait until <(distance) < (18)>
+turn [motor v] off
+set light color to (18)`
+  },
+  "khot-rid": {
+    code: `when green flag clicked
+set light color to (0)
+repeat (2)
+  play note (50) for (0.2) beats
+  wait (0.2) seconds
+end
+set [motor v] power to (95)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
+  },
+  "trytsykl": {
+    code: `when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (70)
+turn [motor v] on
+
+when tilted [down v]
+set light color to (10)
+set [motor v] direction to [that way v]
+set [motor v] power to (60)
+turn [motor v] on
+
+when tilted [right v]
+set light color to (0)
+turn [motor v] off`
+  },
+  "betmobil-z-krylamy": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (60)
+turn [motor v] on
+forever
+  if <(distance) < (25)> then
+    set light color to (0)
+    set [motor v] power to (100)
+    wait (1.5) seconds
+    set [motor v] power to (60)
+    set light color to (66)
+  end
+end`
+  },
+  "khammer-z-velykymy-kolesamy": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (85)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (2.5) seconds
+  wait (0.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.5) seconds
 end`
   }
 };
