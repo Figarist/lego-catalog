@@ -18,10 +18,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "AT-ST",
-   "en": "AT-ST",
-   "ru": "AT-ST",
-   "pl": "AT-ST"
+   "uk": "AT-ST на широких лапах",
+   "en": "AT-ST with Wide Feet",
+   "ru": "AT-ST на широких лапах",
+   "pl": "AT-ST na szerokich stopach"
   },
   "c": "Роботи",
   "ac": [
@@ -34,10 +34,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "R2D2",
-   "en": "R2D2",
-   "ru": "R2D2",
-   "pl": "R2D2"
+   "uk": "R2D2 з куполом",
+   "en": "R2D2 with Dome",
+   "ru": "R2D2 с куполом",
+   "pl": "R2D2 z kopułą"
   },
   "c": "Роботи",
   "ac": [
@@ -49,10 +49,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "X-wing",
-   "en": "X-wing",
-   "ru": "X-wing",
-   "pl": "X-wing"
+   "uk": "X-wing на підставці",
+   "en": "X-wing on a Stand",
+   "ru": "X-wing на подставке",
+   "pl": "X-wing na podstawce"
   },
   "c": "Космос",
   "ac": [
@@ -79,10 +79,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автобус",
-   "en": "Bus",
-   "ru": "Автобус",
-   "pl": "Autobus"
+   "uk": "Автобус з пасажиром",
+   "en": "Bus with Passenger",
+   "ru": "Автобус с пассажиром",
+   "pl": "Autobus z pasażerem"
   },
   "c": "Транспорт",
   "ac": [
@@ -108,10 +108,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автоматичні ворота",
-   "en": "Automatic Gate",
-   "ru": "Автоматические ворота",
-   "pl": "Brama automatyczna"
+   "uk": "Автоматичні ворота з машинкою",
+   "en": "Automatic Gate with Car",
+   "ru": "Автоматические ворота с машинкой",
+   "pl": "Brama automatyczna z autkiem"
   },
   "c": "Механізми",
   "ac": [
@@ -122,10 +122,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автомобіль",
-   "en": "Car",
-   "ru": "Автомобиль",
-   "pl": "Samochód"
+   "uk": "Автомобіль з фігуркою",
+   "en": "Car with Minifigure",
+   "ru": "Автомобиль с фигуркой",
+   "pl": "Samochód z figurką"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -164,10 +164,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Аероплан",
-   "en": "Aeroplane",
-   "ru": "Аэроплан",
-   "pl": "Aeroplan"
+   "uk": "Аероплан на підставці",
+   "en": "Aeroplane on a Stand",
+   "ru": "Аэроплан на подставке",
+   "pl": "Aeroplan na podstawce"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -206,10 +206,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Андроїд",
-   "en": "Android",
-   "ru": "Андроид",
-   "pl": "Android"
+   "uk": "Андроїд з екраном",
+   "en": "Android with Screen",
+   "ru": "Андроид с экраном",
+   "pl": "Android z ekranem"
   },
   "c": "Механізми",
   "ac": [
@@ -267,10 +267,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бабка",
-   "en": "Dragonfly",
-   "ru": "Стрекоза",
-   "pl": "Ważka"
+   "uk": "Маленька бабка",
+   "en": "Small Dragonfly",
+   "ru": "Маленькая стрекоза",
+   "pl": "Mała ważka"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -282,10 +282,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баггі",
-   "en": "Buggy",
-   "ru": "Багги",
-   "pl": "Buggy"
+   "uk": "Баггі з очима",
+   "en": "Buggy with Eyes",
+   "ru": "Багги с глазами",
+   "pl": "Buggy z oczami"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -297,10 +297,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Банкомат",
-   "en": "ATM",
-   "ru": "Банкомат",
-   "pl": "Bankomat"
+   "uk": "Плаский банкомат",
+   "en": "Flat ATM",
+   "ru": "Плоский банкомат",
+   "pl": "Płaski bankomat"
   },
   "c": "Механізми",
   "ac": [
@@ -325,10 +325,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Батискаф",
-   "en": "Bathyscaphe",
-   "ru": "Батискаф",
-   "pl": "Batyskaf"
+   "uk": "Батискаф на тросі",
+   "en": "Bathyscaphe on a Cable",
+   "ru": "Батискаф на тросе",
+   "pl": "Batyskaf na linie"
   },
   "c": "Кораблі",
   "ac": [
@@ -339,10 +339,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баштовий кран",
-   "en": "Tower Crane",
-   "ru": "Башенный кран",
-   "pl": "Żuraw wieżowy"
+   "uk": "Баштовий кран з вантажем",
+   "en": "Tower Crane with Load",
+   "ru": "Башенный кран с грузом",
+   "pl": "Żuraw wieżowy z ładunkiem"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -367,10 +367,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Високий бетмобіль",
+   "en": "Tall Batmobile",
+   "ru": "Высокий бэтмобиль",
+   "pl": "Wysoki Batmobil"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -382,10 +382,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бик",
-   "en": "Bull",
-   "ru": "Бык",
-   "pl": "Byk"
+   "uk": "Бик з кубиків",
+   "en": "Brick Bull",
+   "ru": "Бык из кубиков",
+   "pl": "Byk z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -397,10 +397,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Богомол",
-   "en": "Praying Mantis",
-   "ru": "Богомол",
-   "pl": "Modliszka"
+   "uk": "Богомол на колесах",
+   "en": "Praying Mantis on Wheels",
+   "ru": "Богомол на колёсах",
+   "pl": "Modliszka na kołach"
   },
   "c": "Комахи",
   "ac": [
@@ -568,10 +568,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Валлі",
-   "en": "WALL-E",
-   "ru": "ВАЛЛ-И",
-   "pl": "WALL-E"
+   "uk": "Валлі з довгими руками",
+   "en": "WALL-E with Long Arms",
+   "ru": "ВАЛЛ-И с длинными руками",
+   "pl": "WALL-E z długimi ramionami"
   },
   "c": "Моделі без смартхаба",
   "ac": [
@@ -613,10 +613,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вантажівка",
-   "en": "Truck",
-   "ru": "Грузовик",
-   "pl": "Ciężarówka"
+   "uk": "Вантажівка-пікап",
+   "en": "Pickup Truck",
+   "ru": "Грузовик-пикап",
+   "pl": "Ciężarówka pickup"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -657,10 +657,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Велосипедист",
-   "en": "Cyclist",
-   "ru": "Велосипедист",
-   "pl": "Rowerzysta"
+   "uk": "Велосипедист на триколісному",
+   "en": "Cyclist on a Tricycle",
+   "ru": "Велосипедист на трёхколёсном",
+   "pl": "Rowerzysta na trójkołowcu"
   },
   "c": "Люди",
   "ac": [
@@ -715,10 +715,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вентилятор",
-   "en": "Fan",
-   "ru": "Вентилятор",
-   "pl": "Wentylator"
+   "uk": "Вентилятор на хрестовині",
+   "en": "Fan on a Cross Stand",
+   "ru": "Вентилятор на крестовине",
+   "pl": "Wentylator na krzyżaku"
   },
   "c": "Механізми",
   "ac": [
@@ -730,10 +730,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з білими лопатями",
+   "en": "Helicopter with White Blades",
+   "ru": "Вертолёт с белыми лопастями",
+   "pl": "Śmigłowiec z białymi łopatami"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -821,10 +821,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Воротар",
-   "en": "Goalkeeper",
-   "ru": "Вратарь",
-   "pl": "Bramkarz"
+   "uk": "Воротар з м'ячем",
+   "en": "Goalkeeper with Ball",
+   "ru": "Вратарь с мячом",
+   "pl": "Bramkarz z piłką"
   },
   "c": "Спорт",
   "ac": [
@@ -864,10 +864,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вудка",
-   "en": "Fishing Rod",
-   "ru": "Удочка",
-   "pl": "Wędka"
+   "uk": "Вудка з котушкою",
+   "en": "Fishing Rod with Reel",
+   "ru": "Удочка с катушкой",
+   "pl": "Wędka z kołowrotkiem"
   },
   "c": "Механізми",
   "ac": [
@@ -1021,10 +1021,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль з білим кузовом",
+   "en": "Race Car with White Body",
+   "ru": "Гоночный автомобиль с белым кузовом",
+   "pl": "Samochód wyścigowy z białą karoserią"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1036,10 +1036,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Горила",
-   "en": "Gorilla",
-   "ru": "Горилла",
-   "pl": "Goryl"
+   "uk": "Горила на колесах",
+   "en": "Gorilla on Wheels",
+   "ru": "Горилла на колёсах",
+   "pl": "Goryl na kołach"
   },
   "c": "Тварини",
   "ac": [
@@ -1064,10 +1064,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гусениця",
-   "en": "Caterpillar",
-   "ru": "Гусеница",
-   "pl": "Gąsienica"
+   "uk": "Гусениця на колесах",
+   "en": "Caterpillar on Wheels",
+   "ru": "Гусеница на колёсах",
+   "pl": "Gąsienica na kołach"
   },
   "c": "Комахи",
   "ac": [
@@ -1079,10 +1079,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гідроплан",
-   "en": "Seaplane",
-   "ru": "Гидроплан",
-   "pl": "Wodnosamolot"
+   "uk": "Гідроплан з довгими крилами",
+   "en": "Seaplane with Long Wings",
+   "ru": "Гидроплан с длинными крыльями",
+   "pl": "Wodnosamolot z długimi skrzydłami"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -1177,10 +1177,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Джип",
-   "en": "Jeep",
-   "ru": "Джип",
-   "pl": "Jeep"
+   "uk": "Закритий джип",
+   "en": "Closed Jeep",
+   "ru": "Закрытый джип",
+   "pl": "Zamknięty jeep"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1295,10 +1295,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Дракон",
-   "en": "Dragon",
-   "ru": "Дракон",
-   "pl": "Smok"
+   "uk": "Дракон на підставці",
+   "en": "Dragon on a Stand",
+   "ru": "Дракон на подставке",
+   "pl": "Smok na podstawce"
   },
   "c": "Тварини",
   "ac": [
@@ -1381,10 +1381,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Жаба",
-   "en": "Frog",
-   "ru": "Жаба",
-   "pl": "Żaba"
+   "uk": "Пласка жаба",
+   "en": "Flat Frog",
+   "ru": "Плоская жаба",
+   "pl": "Płaska żaba"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -1413,7 +1413,7 @@ const LEGO_DATA = [
   "t": {
    "uk": "Жабенятко",
    "en": "Little Frog",
-   "ru": "Лягушонок",
+   "ru": "Маленький лягушонок",
    "pl": "Mała żabka"
   },
   "c": "Офіційні інструкції LEGO",
@@ -1509,10 +1509,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Зауропод",
-   "en": "Sauropod",
-   "ru": "Завропод",
-   "pl": "Zauropod"
+   "uk": "Зауропод з довгою шиєю",
+   "en": "Sauropod with Long Neck",
+   "ru": "Завропод с длинной шеей",
+   "pl": "Zauropod z długą szyją"
   },
   "c": "Динозаври",
   "ac": [
@@ -1551,10 +1551,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Заєць",
-   "en": "Hare",
-   "ru": "Заяц",
-   "pl": "Zając"
+   "uk": "Заєць з помаранчевими вухами",
+   "en": "Hare with Orange Ears",
+   "ru": "Заяц с оранжевыми ушами",
+   "pl": "Zając z pomarańczowymi uszami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -1580,10 +1580,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Збиральна машина",
-   "en": "Street Sweeper",
-   "ru": "Уборочная машина",
-   "pl": "Zamiatarka uliczna"
+   "uk": "Збиральна машина зі щіткою",
+   "en": "Street Sweeper with Brush",
+   "ru": "Уборочная машина со щёткой",
+   "pl": "Zamiatarka uliczna ze szczotką"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -1666,10 +1666,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Змія",
-   "en": "Snake",
-   "ru": "Змея",
-   "pl": "Wąż"
+   "uk": "Змія з довгим хвостом",
+   "en": "Snake with Long Tail",
+   "ru": "Змея с длинным хвостом",
+   "pl": "Wąż z długim ogonem"
   },
   "c": "Тварини",
   "ac": [
@@ -1709,10 +1709,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Канатна дорога",
-   "en": "Cable Car",
-   "ru": "Канатная дорога",
-   "pl": "Kolejka linowa"
+   "uk": "Канатна дорога зі станцією",
+   "en": "Cable Car with Station",
+   "ru": "Канатная дорога со станцией",
+   "pl": "Kolejka linowa ze stacją"
   },
   "c": "Механізми",
   "ac": [
@@ -1738,10 +1738,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Карусель",
-   "en": "Carousel",
-   "ru": "Карусель",
-   "pl": "Karuzela"
+   "uk": "Карусель з кабінками",
+   "en": "Carousel with Seats",
+   "ru": "Карусель с кабинками",
+   "pl": "Karuzela z wagonikami"
   },
   "c": "Механізми",
   "ac": [
@@ -1768,10 +1768,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Каса",
-   "en": "Cash Register",
-   "ru": "Касса",
-   "pl": "Kasa fiskalna"
+   "uk": "Пласка каса",
+   "en": "Flat Cash Register",
+   "ru": "Плоская касса",
+   "pl": "Płaska kasa fiskalna"
   },
   "c": "Механізми",
   "ac": [
@@ -1797,10 +1797,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катапульта",
-   "en": "Catapult",
-   "ru": "Катапульта",
-   "pl": "Katapulta"
+   "uk": "Катапульта на рейці",
+   "en": "Catapult on a Rail",
+   "ru": "Катапульта на рейке",
+   "pl": "Katapulta na szynie"
   },
   "c": "Механізми",
   "ac": [
@@ -1827,10 +1827,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катер",
-   "en": "Motorboat",
-   "ru": "Катер",
-   "pl": "Motorówka"
+   "uk": "Катер з кабіною",
+   "en": "Motorboat with Cabin",
+   "ru": "Катер с кабиной",
+   "pl": "Motorówka z kabiną"
   },
   "c": "Кораблі",
   "ac": [
@@ -1855,10 +1855,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Качка",
-   "en": "Duck",
-   "ru": "Утка",
-   "pl": "Kaczka"
+   "uk": "Качка з кубиків",
+   "en": "Brick Duck",
+   "ru": "Утка из кубиков",
+   "pl": "Kaczka z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -2098,10 +2098,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Комбайн",
-   "en": "Combine Harvester",
-   "ru": "Комбайн",
-   "pl": "Kombajn"
+   "uk": "Комбайн з бункером",
+   "en": "Combine Harvester with Hopper",
+   "ru": "Комбайн с бункером",
+   "pl": "Kombajn ze zbiornikiem"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -2112,10 +2112,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Конвертоплан",
-   "en": "Tiltrotor",
-   "ru": "Конвертоплан",
-   "pl": "Przemiennopłat"
+   "uk": "Маленький конвертоплан",
+   "en": "Small Tiltrotor",
+   "ru": "Маленький конвертоплан",
+   "pl": "Mały przemiennopłat"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -2198,10 +2198,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Корабель",
-   "en": "Ship",
-   "ru": "Корабль",
-   "pl": "Statek"
+   "uk": "Корабель із щоглами",
+   "en": "Ship with Masts",
+   "ru": "Корабль с мачтами",
+   "pl": "Statek z masztami"
   },
   "c": "Кораблі",
   "ac": [
@@ -2386,10 +2386,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокодил",
-   "en": "Crocodile",
-   "ru": "Крокодил",
-   "pl": "Krokodyl"
+   "uk": "Крокодил з кубиків",
+   "en": "Brick Crocodile",
+   "ru": "Крокодил из кубиков",
+   "pl": "Krokodyl z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -2430,10 +2430,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот з очима на стеблинах",
+   "en": "Walking Robot with Stalk Eyes",
+   "ru": "Шагающий робот с глазами на стебельках",
+   "pl": "Kroczący robot z oczami na szypułkach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -2502,10 +2502,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кінь",
-   "en": "Horse",
-   "ru": "Конь",
-   "pl": "Koń"
+   "uk": "Кінь на платформі",
+   "en": "Horse on a Platform",
+   "ru": "Конь на платформе",
+   "pl": "Koń na platformie"
   },
   "c": "Тварини",
   "ac": [
@@ -2516,10 +2516,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кіт",
-   "en": "Cat",
-   "ru": "Кот",
-   "pl": "Kot"
+   "uk": "Кіт, що грається",
+   "en": "Playing Cat",
+   "ru": "Играющий кот",
+   "pl": "Bawiący się kot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -2532,10 +2532,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кіт на велосипеді",
-   "en": "Cat on a Bicycle",
-   "ru": "Кот на велосипеде",
-   "pl": "Kot na rowerze"
+   "uk": "Кіт на високому велосипеді",
+   "en": "Cat on a Tall Bicycle",
+   "ru": "Кот на высоком велосипеде",
+   "pl": "Kot na wysokim rowerze"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -2604,10 +2604,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Лижник",
-   "en": "Skier",
-   "ru": "Лыжник",
-   "pl": "Narciarz"
+   "uk": "Лижник на підставці",
+   "en": "Skier on a Stand",
+   "ru": "Лыжник на подставке",
+   "pl": "Narciarz na podstawce"
   },
   "c": "Люди",
   "ac": [
@@ -2749,10 +2749,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Помаранчевий літак",
+   "en": "Orange Airplane",
+   "ru": "Оранжевый самолёт",
+   "pl": "Pomarańczowy samolot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -2793,10 +2793,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ліфт",
-   "en": "Lift",
-   "ru": "Лифт",
-   "pl": "Winda"
+   "uk": "Ліфт на тросі",
+   "en": "Lift on a Cable",
+   "ru": "Лифт на тросе",
+   "pl": "Winda na linie"
   },
   "c": "Механізми",
   "ac": [
@@ -2808,10 +2808,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мавпа",
-   "en": "Monkey",
-   "ru": "Обезьяна",
-   "pl": "Małpa"
+   "uk": "Велика мавпа",
+   "en": "Big Monkey",
+   "ru": "Большая обезьяна",
+   "pl": "Duża małpa"
   },
   "c": "Тварини",
   "ac": [
@@ -2850,10 +2850,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Майло з датчиком переміщення",
-   "en": "Milo with Motion Sensor",
-   "ru": "Майло с датчиком перемещения",
-   "pl": "Milo z czujnikiem ruchu"
+   "uk": "Майло з датчиком переміщення спереду",
+   "en": "Milo with Motion Sensor in Front",
+   "ru": "Майло с датчиком перемещения спереди",
+   "pl": "Milo z czujnikiem ruchu z przodu"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2935,10 +2935,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Малювання",
-   "en": "Drawing",
-   "ru": "Рисование",
-   "pl": "Rysowanie"
+   "uk": "Малювання: мала машина",
+   "en": "Drawing: Small Machine",
+   "ru": "Рисование: маленькая машина",
+   "pl": "Rysowanie: mała maszyna"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -2963,10 +2963,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Маніпулятор",
-   "en": "Robotic Manipulator",
-   "ru": "Манипулятор",
-   "pl": "Manipulator"
+   "uk": "Маніпулятор із захватом",
+   "en": "Robotic Manipulator with Grabber",
+   "ru": "Манипулятор с захватом",
+   "pl": "Manipulator z chwytakiem"
   },
   "c": "Механізми",
   "ac": [
@@ -2991,10 +2991,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Марсохід",
-   "en": "Mars Rover",
-   "ru": "Марсоход",
-   "pl": "Łazik marsjański"
+   "uk": "Марсохід з маніпулятором",
+   "en": "Mars Rover with Arm",
+   "ru": "Марсоход с манипулятором",
+   "pl": "Łazik marsjański z ramieniem"
   },
   "c": "Космос",
   "ac": [
@@ -3078,10 +3078,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Модель сонячної системи",
-   "en": "Solar System Model",
-   "ru": "Модель Солнечной системы",
-   "pl": "Model Układu Słonecznego"
+   "uk": "Модель сонячної системи з мотором",
+   "en": "Solar System Model with Motor",
+   "ru": "Модель Солнечной системы с мотором",
+   "pl": "Model Układu Słonecznego z silnikiem"
   },
   "c": "Космос",
   "ac": [
@@ -3094,10 +3094,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Монорельс",
-   "en": "Monorail",
-   "ru": "Монорельс",
-   "pl": "Kolej jednoszynowa"
+   "uk": "Довгий монорельс",
+   "en": "Long Monorail",
+   "ru": "Длинный монорельс",
+   "pl": "Długa kolej jednoszynowa"
   },
   "c": "Транспорт",
   "ac": [
@@ -3122,10 +3122,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Моторолер",
-   "en": "Scooter",
-   "ru": "Мотороллер",
-   "pl": "Skuter"
+   "uk": "Моторолер з кубиків",
+   "en": "Brick Scooter",
+   "ru": "Мотороллер из кубиков",
+   "pl": "Skuter z klocków"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3138,10 +3138,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мотоцикл",
-   "en": "Motorcycle",
-   "ru": "Мотоцикл",
-   "pl": "Motocykl"
+   "uk": "Мотоцикл-чопер",
+   "en": "Chopper Motorcycle",
+   "ru": "Мотоцикл-чоппер",
+   "pl": "Motocykl chopper"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3196,10 +3196,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Муха",
-   "en": "Fly",
-   "ru": "Муха",
-   "pl": "Mucha"
+   "uk": "Муха з кубиків",
+   "en": "Brick Fly",
+   "ru": "Муха из кубиков",
+   "pl": "Mucha z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -3285,10 +3285,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Навантажувач вилковий",
-   "en": "Forklift",
-   "ru": "Вилочный погрузчик",
-   "pl": "Wózek widłowy"
+   "uk": "Навантажувач вилковий з високою щоглою",
+   "en": "Forklift with Tall Mast",
+   "ru": "Вилочный погрузчик с высокой мачтой",
+   "pl": "Wózek widłowy z wysokim masztem"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3299,10 +3299,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Нафтовий насос",
-   "en": "Oil Pump",
-   "ru": "Нефтяной насос",
-   "pl": "Kiwon naftowy"
+   "uk": "Маленький нафтовий насос",
+   "en": "Small Oil Pump",
+   "ru": "Маленький нефтяной насос",
+   "pl": "Mały kiwon naftowy"
   },
   "c": "Механізми",
   "ac": [
@@ -3444,10 +3444,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Павук на павутинці",
+   "en": "Spider on a Thread",
+   "ru": "Паук на паутинке",
+   "pl": "Pająk na nitce"
   },
   "c": "Комахи",
   "ac": [
@@ -3473,10 +3473,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Папуга",
-   "en": "Parrot",
-   "ru": "Попугай",
-   "pl": "Papuga"
+   "uk": "Папуга на жердинці",
+   "en": "Parrot on a Perch",
+   "ru": "Попугай на жёрдочке",
+   "pl": "Papuga na grzędzie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -3516,10 +3516,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Пелікан",
-   "en": "Pelican",
-   "ru": "Пеликан",
-   "pl": "Pelikan"
+   "uk": "Пелікан, що летить",
+   "en": "Flying Pelican",
+   "ru": "Летящий пеликан",
+   "pl": "Lecący pelikan"
   },
   "c": "Птахи",
   "ac": [
@@ -3545,10 +3545,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Планетохід",
-   "en": "Planetary Rover",
-   "ru": "Планетоход",
-   "pl": "Łazik planetarny"
+   "uk": "Планетохід з антеною",
+   "en": "Planetary Rover with Antenna",
+   "ru": "Планетоход с антенной",
+   "pl": "Łazik planetarny z anteną"
   },
   "c": "Космос",
   "ac": [
@@ -3587,10 +3587,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Поворот",
-   "en": "Turning",
-   "ru": "Поворот",
-   "pl": "Skręt"
+   "uk": "Поворот: машина",
+   "en": "Turning: Car",
+   "ru": "Поворот: машина",
+   "pl": "Skręt: samochód"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3615,10 +3615,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Пожежна машина",
-   "en": "Fire Truck",
-   "ru": "Пожарная машина",
-   "pl": "Wóz strażacki"
+   "uk": "Пожежна машина з драбиною",
+   "en": "Fire Truck with Ladder",
+   "ru": "Пожарная машина с лестницей",
+   "pl": "Wóz strażacki z drabiną"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3629,10 +3629,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Позашляховик",
-   "en": "Off-Road Vehicle",
-   "ru": "Внедорожник",
-   "pl": "Samochód terenowy"
+   "uk": "Позашляховик з жовтим дахом",
+   "en": "Off-Road Vehicle with Yellow Roof",
+   "ru": "Внедорожник с жёлтой крышей",
+   "pl": "Samochód terenowy z żółtym dachem"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3744,10 +3744,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Птах",
-   "en": "Bird",
-   "ru": "Птица",
-   "pl": "Ptak"
+   "uk": "Птах на ніжках",
+   "en": "Bird on Legs",
+   "ru": "Птица на ножках",
+   "pl": "Ptak na nóżkach"
   },
   "c": "Птахи",
   "ac": [
@@ -3828,10 +3828,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Птеродактиль",
-   "en": "Pterodactyl",
-   "ru": "Птеродактиль",
-   "pl": "Pterodaktyl"
+   "uk": "Птеродактиль на підставці",
+   "en": "Pterodactyl on a Stand",
+   "ru": "Птеродактиль на подставке",
+   "pl": "Pterodaktyl na podstawce"
   },
   "c": "Динозаври",
   "ac": [
@@ -3914,10 +3914,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомний кран",
-   "en": "Crane",
-   "ru": "Подъемный кран",
-   "pl": "Dźwig"
+   "uk": "Підйомний кран на опорах",
+   "en": "Crane on Outriggers",
+   "ru": "Подъёмный кран на опорах",
+   "pl": "Dźwig na podporach"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3928,10 +3928,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомник",
-   "en": "Hoist",
-   "ru": "Подъемник",
-   "pl": "Podnośnik"
+   "uk": "Низький підйомник",
+   "en": "Low Hoist",
+   "ru": "Низкий подъёмник",
+   "pl": "Niski podnośnik"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3971,10 +3971,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Піратський корабель",
-   "en": "Pirate Ship",
-   "ru": "Пиратский корабль",
-   "pl": "Statek piracki"
+   "uk": "Піратський корабель зі щоглою",
+   "en": "Pirate Ship with Mast",
+   "ru": "Пиратский корабль с мачтой",
+   "pl": "Statek piracki z masztem"
   },
   "c": "Кораблі",
   "ac": [
@@ -3985,10 +3985,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Равлик",
-   "en": "Snail",
-   "ru": "Улитка",
-   "pl": "Ślimak"
+   "uk": "Равлик з кубиків",
+   "en": "Brick Snail",
+   "ru": "Улитка из кубиков",
+   "pl": "Ślimak z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4015,10 +4015,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Радар",
-   "en": "Radar",
-   "ru": "Радар",
-   "pl": "Radar"
+   "uk": "Радар з панеллю",
+   "en": "Radar with Panel",
+   "ru": "Радар с панелью",
+   "pl": "Radar z panelem"
   },
   "c": "Космос",
   "ac": [
@@ -4105,10 +4105,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робо-рука",
-   "en": "Robot Arm",
-   "ru": "Робо-рука",
-   "pl": "Ramię robota"
+   "uk": "Робо-рука з обличчям",
+   "en": "Robot Arm with Face",
+   "ru": "Робо-рука с лицом",
+   "pl": "Ramię robota z twarzą"
   },
   "c": "Механізми",
   "ac": [
@@ -4273,10 +4273,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робот-сумоїст",
-   "en": "Sumo Robot",
-   "ru": "Робот-сумоист",
-   "pl": "Robot sumo"
+   "uk": "Робот-сумоїст з руками",
+   "en": "Sumo Robot with Arms",
+   "ru": "Робот-сумоист с руками",
+   "pl": "Robot sumo z ramionami"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4319,10 +4319,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ровер",
-   "en": "Rover",
-   "ru": "Ровер",
-   "pl": "Łazik"
+   "uk": "Ровер з антенами",
+   "en": "Rover with Antennas",
+   "ru": "Ровер с антеннами",
+   "pl": "Łazik z antenami"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -4376,10 +4376,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Рух по лінії",
-   "en": "Line Following",
-   "ru": "Движение по линии",
-   "pl": "Jazda po linii"
+   "uk": "Рух по лінії: робот з кошиком",
+   "en": "Line Following: Robot with Basket",
+   "ru": "Движение по линии: робот с корзинкой",
+   "pl": "Jazda po linii: robot z koszykiem"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4404,10 +4404,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Самоскид",
-   "en": "Dump Truck",
-   "ru": "Самосвал",
-   "pl": "Wywrotka"
+   "uk": "Самоскид з вантажем",
+   "en": "Dump Truck with Load",
+   "ru": "Самосвал с грузом",
+   "pl": "Wywrotka z ładunkiem"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4490,10 +4490,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Скорпіон",
-   "en": "Scorpion",
-   "ru": "Скорпион",
-   "pl": "Skorpion"
+   "uk": "Скорпіон на колесах",
+   "en": "Scorpion on Wheels",
+   "ru": "Скорпион на колёсах",
+   "pl": "Skorpion na kołach"
   },
   "c": "Комахи",
   "ac": [
@@ -4504,10 +4504,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Слон",
-   "en": "Elephant",
-   "ru": "Слон",
-   "pl": "Słoń"
+   "uk": "Слон з великими вухами",
+   "en": "Elephant with Big Ears",
+   "ru": "Слон с большими ушами",
+   "pl": "Słoń z dużymi uszami"
   },
   "c": "Тварини",
   "ac": [
@@ -4547,10 +4547,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Снігохід",
-   "en": "Snowmobile",
-   "ru": "Снегоход",
-   "pl": "Skuter śnieżny"
+   "uk": "Довгий снігохід",
+   "en": "Long Snowmobile",
+   "ru": "Длинный снегоход",
+   "pl": "Długi skuter śnieżny"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -4561,10 +4561,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Собака",
-   "en": "Dog",
-   "ru": "Собака",
-   "pl": "Pies"
+   "uk": "Собака на колесах",
+   "en": "Dog on Wheels",
+   "ru": "Собака на колёсах",
+   "pl": "Pies na kołach"
   },
   "c": "Тварини",
   "ac": [
@@ -4575,10 +4575,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Сова",
-   "en": "Owl",
-   "ru": "Сова",
-   "pl": "Sowa"
+   "uk": "Сова з кубиків",
+   "en": "Brick Owl",
+   "ru": "Сова из кубиков",
+   "pl": "Sowa z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4618,10 +4618,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Спірограф",
-   "en": "Spirograph",
-   "ru": "Спирограф",
-   "pl": "Spirograf"
+   "uk": "Спірограф на плиті",
+   "en": "Spirograph on a Baseplate",
+   "ru": "Спирограф на плите",
+   "pl": "Spirograf na płycie"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -4759,10 +4759,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Танк",
-   "en": "Tank",
-   "ru": "Танк",
-   "pl": "Czołg"
+   "uk": "Високий танк",
+   "en": "Tall Tank",
+   "ru": "Высокий танк",
+   "pl": "Wysoki czołg"
   },
   "c": "Військова техніка",
   "ac": [
@@ -4787,10 +4787,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Танцюрист",
-   "en": "Dancer",
-   "ru": "Танцор",
-   "pl": "Tancerz"
+   "uk": "Танцюрист на платформі",
+   "en": "Dancer on a Platform",
+   "ru": "Танцор на платформе",
+   "pl": "Tancerz na platformie"
   },
   "c": "Люди",
   "ac": [
@@ -4901,10 +4901,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тиранозавр",
-   "en": "Tyrannosaurus",
-   "ru": "Тираннозавр",
-   "pl": "Tyranozaur"
+   "uk": "Тиранозавр з блакитною головою",
+   "en": "Tyrannosaurus with Blue Head",
+   "ru": "Тираннозавр с голубой головой",
+   "pl": "Tyranozaur z niebieską głową"
   },
   "c": "Динозаври",
   "ac": [
@@ -4943,10 +4943,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з кубиків",
+   "en": "Brick Tractor",
+   "ru": "Трактор из кубиков",
+   "pl": "Ciągnik z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -5001,10 +5001,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тролейбус",
-   "en": "Trolleybus",
-   "ru": "Троллейбус",
-   "pl": "Trolejbus"
+   "uk": "Короткий тролейбус",
+   "en": "Short Trolleybus",
+   "ru": "Короткий троллейбус",
+   "pl": "Krótki trolejbus"
   },
   "c": "Транспорт",
   "ac": [
@@ -5075,10 +5075,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тягач",
-   "en": "Semi Truck",
-   "ru": "Тягач",
-   "pl": "Ciągnik siodłowy"
+   "uk": "Тягач з кубиків",
+   "en": "Brick Semi Truck",
+   "ru": "Тягач из кубиков",
+   "pl": "Ciągnik siodłowy z klocków"
   },
   "c": "Моделі без смартхаба",
   "ac": [
@@ -5206,10 +5206,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Хаммер",
-   "en": "Hummer",
-   "ru": "Хаммер",
-   "pl": "Hummer"
+   "uk": "Хаммер з турелью",
+   "en": "Hummer with Turret",
+   "ru": "Хаммер с турелью",
+   "pl": "Hummer z wieżyczką"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5337,10 +5337,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Черепаха",
-   "en": "Turtle",
-   "ru": "Черепаха",
-   "pl": "Żółw"
+   "uk": "Черепаха з кубиків",
+   "en": "Brick Turtle",
+   "ru": "Черепаха из кубиков",
+   "pl": "Żółw z klocków"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -5381,10 +5381,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Шалені фанати",
-   "en": "Crazy Fans",
-   "ru": "Безумные фанаты",
-   "pl": "Szaleni kibice"
+   "uk": "Шалені фанати на трибуні",
+   "en": "Crazy Fans in the Stands",
+   "ru": "Безумные фанаты на трибуне",
+   "pl": "Szaleni kibice na trybunie"
   },
   "c": "Механізми",
   "ac": [
@@ -5423,10 +5423,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Швидкісний поїзд",
-   "en": "High-Speed Train",
-   "ru": "Скоростной поезд",
-   "pl": "Szybki pociąg"
+   "uk": "Довгий швидкісний поїзд",
+   "en": "Long High-Speed Train",
+   "ru": "Длинный скоростной поезд",
+   "pl": "Długi szybki pociąg"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5468,10 +5468,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Яйцебот",
-   "en": "Eggbot",
-   "ru": "Яйцебот",
-   "pl": "Jajkobot"
+   "uk": "Яйцебот з колесами",
+   "en": "Eggbot with Wheels",
+   "ru": "Яйцебот с колёсами",
+   "pl": "Jajkobot z kołami"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -5482,10 +5482,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Яхта",
-   "en": "Yacht",
-   "ru": "Яхта",
-   "pl": "Jacht"
+   "uk": "Яхта з червоним вітрилом",
+   "en": "Yacht with Red Sail",
+   "ru": "Яхта с красным парусом",
+   "pl": "Jacht z czerwonym żaglem"
   },
   "c": "Кораблі",
   "ac": [
@@ -5497,10 +5497,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ящик",
-   "en": "Box",
-   "ru": "Ящик",
-   "pl": "Skrzynia"
+   "uk": "Ящик з важелем",
+   "en": "Box with Lever",
+   "ru": "Ящик с рычагом",
+   "pl": "Skrzynia z dźwignią"
   },
   "c": "Механізми",
   "ac": [
@@ -5525,10 +5525,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ілистий стрибун",
-   "en": "Mudskipper",
-   "ru": "Илистый прыгун",
-   "pl": "Skoczek mułowy"
+   "uk": "Довгий ілистий стрибун",
+   "en": "Long Mudskipper",
+   "ru": "Длинный илистый прыгун",
+   "pl": "Długi skoczek mułowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5557,7 +5557,7 @@ const LEGO_DATA = [
    "uk": "Інопланетянин",
    "en": "Extraterrestrial",
    "ru": "Инопланетянин",
-   "pl": "Kosmita"
+   "pl": "Istota pozaziemska"
   },
   "c": "Космос",
   "ac": [
@@ -5582,10 +5582,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автоматичні ворота",
-   "en": "Automatic Gate",
-   "ru": "Автоматические ворота",
-   "pl": "Brama automatyczna"
+   "uk": "Автоматичні ворота-шлагбаум",
+   "en": "Automatic Barrier Gate",
+   "ru": "Автоматические ворота-шлагбаум",
+   "pl": "Brama automatyczna – szlaban"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5597,10 +5597,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Планетохід",
-   "en": "Planetary Rover",
-   "ru": "Планетоход",
-   "pl": "Łazik planetarny"
+   "uk": "Планетохід із сонячними панелями",
+   "en": "Planetary Rover with Solar Panels",
+   "ru": "Планетоход с солнечными панелями",
+   "pl": "Łazik planetarny z panelami słonecznymi"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5612,10 +5612,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вудка",
-   "en": "Fishing Rod",
-   "ru": "Удочка",
-   "pl": "Wędka"
+   "uk": "Вудка з магнітом",
+   "en": "Fishing Rod with Magnet",
+   "ru": "Удочка с магнитом",
+   "pl": "Wędka z magnesem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5627,10 +5627,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомник",
-   "en": "Hoist",
-   "ru": "Подъемник",
-   "pl": "Podnośnik"
+   "uk": "Високий підйомник",
+   "en": "Tall Hoist",
+   "ru": "Высокий подъёмник",
+   "pl": "Wysoki podnośnik"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5642,10 +5642,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Заєць",
-   "en": "Hare",
-   "ru": "Заяц",
-   "pl": "Zając"
+   "uk": "Заєць і морква",
+   "en": "Hare and Carrot",
+   "ru": "Заяц и морковка",
+   "pl": "Zając i marchewka"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5657,10 +5657,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з критим причепом",
+   "en": "Tractor with Covered Trailer",
+   "ru": "Трактор с крытым прицепом",
+   "pl": "Ciągnik z krytą przyczepą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5672,10 +5672,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль з очима",
+   "en": "Race Car with Eyes",
+   "ru": "Гоночный автомобиль с глазами",
+   "pl": "Samochód wyścigowy z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5687,10 +5687,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль з відкритою кабіною",
+   "en": "Open-Cockpit Race Car",
+   "ru": "Гоночный автомобиль с открытой кабиной",
+   "pl": "Samochód wyścigowy z otwartym kokpitem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5702,10 +5702,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баггі",
-   "en": "Buggy",
-   "ru": "Багги",
-   "pl": "Buggy"
+   "uk": "Баггі з трампліном",
+   "en": "Buggy with Ramp",
+   "ru": "Багги с трамплином",
+   "pl": "Buggy z rampą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5717,10 +5717,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бик",
-   "en": "Bull",
-   "ru": "Бык",
-   "pl": "Byk"
+   "uk": "Бик з мотором",
+   "en": "Bull with Motor",
+   "ru": "Бык с мотором",
+   "pl": "Byk z silnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5732,10 +5732,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Навантажувач вилковий",
-   "en": "Forklift",
-   "ru": "Вилочный погрузчик",
-   "pl": "Wózek widłowy"
+   "uk": "Навантажувач вилковий зі стрілою",
+   "en": "Forklift with Boom",
+   "ru": "Вилочный погрузчик со стрелой",
+   "pl": "Wózek widłowy z wysięgnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5747,10 +5747,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з відкритим причепом",
+   "en": "Tractor with Open Trailer",
+   "ru": "Трактор с открытым прицепом",
+   "pl": "Ciągnik z otwartą przyczepą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5762,10 +5762,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак з довгим крилом",
+   "en": "Airplane with Long Wing",
+   "ru": "Самолёт с длинным крылом",
+   "pl": "Samolot z długim skrzydłem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5777,10 +5777,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Жаба",
-   "en": "Frog",
-   "ru": "Жаба",
-   "pl": "Żaba"
+   "uk": "Жаба з великими лапами",
+   "en": "Frog with Big Legs",
+   "ru": "Жаба с большими лапами",
+   "pl": "Żaba z dużymi łapami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5792,10 +5792,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот з антенами",
+   "en": "Walking Robot with Antennas",
+   "ru": "Шагающий робот с антеннами",
+   "pl": "Kroczący robot z antenkami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5807,10 +5807,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Позашляховик",
-   "en": "Off-Road Vehicle",
-   "ru": "Внедорожник",
-   "pl": "Samochód terenowy"
+   "uk": "Позашляховик з багажником",
+   "en": "Off-Road Vehicle with Roof Rack",
+   "ru": "Внедорожник с багажником",
+   "pl": "Samochód terenowy z bagażnikiem dachowym"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5822,10 +5822,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Великий вертоліт",
+   "en": "Big Helicopter",
+   "ru": "Большой вертолёт",
+   "pl": "Duży śmigłowiec"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5837,10 +5837,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робо-рука",
-   "en": "Robot Arm",
-   "ru": "Робо-рука",
-   "pl": "Ramię robota"
+   "uk": "Робо-рука з шестернями",
+   "en": "Robot Arm with Gears",
+   "ru": "Робо-рука с шестерёнками",
+   "pl": "Ramię robota z zębatkami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5852,10 +5852,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Конвертоплан",
-   "en": "Tiltrotor",
-   "ru": "Конвертоплан",
-   "pl": "Przemiennopłat"
+   "uk": "Конвертоплан з довгими гвинтами",
+   "en": "Tiltrotor with Long Rotors",
+   "ru": "Конвертоплан с длинными винтами",
+   "pl": "Przemiennopłat z długimi wirnikami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5867,10 +5867,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт на колесах",
+   "en": "Helicopter on Wheels",
+   "ru": "Вертолёт на колёсах",
+   "pl": "Śmigłowiec na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5882,10 +5882,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баштовий кран",
-   "en": "Tower Crane",
-   "ru": "Башенный кран",
-   "pl": "Żuraw wieżowy"
+   "uk": "Баштовий кран з довгою стрілою",
+   "en": "Tower Crane with Long Jib",
+   "ru": "Башенный кран с длинной стрелой",
+   "pl": "Żuraw wieżowy z długim wysięgnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5897,10 +5897,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Квадратний крокуючий робот",
+   "en": "Square Walking Robot",
+   "ru": "Квадратный шагающий робот",
+   "pl": "Kwadratowy kroczący robot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5912,10 +5912,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катапульта",
-   "en": "Catapult",
-   "ru": "Катапульта",
-   "pl": "Katapulta"
+   "uk": "Катапульта з довгим важелем",
+   "en": "Catapult with Long Arm",
+   "ru": "Катапульта с длинным рычагом",
+   "pl": "Katapulta z długim ramieniem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5927,10 +5927,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Монорельс",
-   "en": "Monorail",
-   "ru": "Монорельс",
-   "pl": "Kolej jednoszynowa"
+   "uk": "Монорельс з вагоном",
+   "en": "Monorail with Car",
+   "ru": "Монорельс с вагоном",
+   "pl": "Kolej jednoszynowa z wagonem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5942,10 +5942,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомний кран",
-   "en": "Crane",
-   "ru": "Подъемный кран",
-   "pl": "Dźwig"
+   "uk": "Підйомний кран на великій машині",
+   "en": "Crane on a Big Truck",
+   "ru": "Подъёмный кран на большой машине",
+   "pl": "Dźwig na dużej ciężarówce"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5957,10 +5957,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гусениця",
-   "en": "Caterpillar",
-   "ru": "Гусеница",
-   "pl": "Gąsienica"
+   "uk": "Довга гусениця",
+   "en": "Long Caterpillar",
+   "ru": "Длинная гусеница",
+   "pl": "Długa gąsienica"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5972,10 +5972,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Муха",
-   "en": "Fly",
-   "ru": "Муха",
-   "pl": "Mucha"
+   "uk": "Муха на стрижні",
+   "en": "Fly on a Rod",
+   "ru": "Муха на стержне",
+   "pl": "Mucha na pręcie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -5987,10 +5987,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Велосипедист",
-   "en": "Cyclist",
-   "ru": "Велосипедист",
-   "pl": "Rowerzysta"
+   "uk": "Велосипедист на тренажері",
+   "en": "Cyclist on a Trainer",
+   "ru": "Велосипедист на тренажёре",
+   "pl": "Rowerzysta na trenażerze"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6002,10 +6002,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Малювання",
-   "en": "Drawing",
-   "ru": "Рисование",
-   "pl": "Rysowanie"
+   "uk": "Малювання: велика машина",
+   "en": "Drawing: Big Machine",
+   "ru": "Рисование: большая машина",
+   "pl": "Rysowanie: duża maszyna"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6017,10 +6017,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Богомол",
-   "en": "Praying Mantis",
-   "ru": "Богомол",
-   "pl": "Modliszka"
+   "uk": "Богомол з клешнями",
+   "en": "Praying Mantis with Claws",
+   "ru": "Богомол с клешнями",
+   "pl": "Modliszka ze szczypcami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6032,10 +6032,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Планетохід",
-   "en": "Planetary Rover",
-   "ru": "Планетоход",
-   "pl": "Łazik planetarny"
+   "uk": "Планетохід з радаром",
+   "en": "Planetary Rover with Radar Dish",
+   "ru": "Планетоход с радаром",
+   "pl": "Łazik planetarny z radarem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6047,10 +6047,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мотоцикл",
-   "en": "Motorcycle",
-   "ru": "Мотоцикл",
-   "pl": "Motocykl"
+   "uk": "Мотоцикл з блакитними колесами",
+   "en": "Motorcycle with Blue Wheels",
+   "ru": "Мотоцикл с голубыми колёсами",
+   "pl": "Motocykl z niebieskimi kołami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6062,10 +6062,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з вантажем на тросі",
+   "en": "Helicopter with Cargo on a Cable",
+   "ru": "Вертолёт с грузом на тросе",
+   "pl": "Śmigłowiec z ładunkiem na linie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6077,10 +6077,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Аероплан",
-   "en": "Aeroplane",
-   "ru": "Аэроплан",
-   "pl": "Aeroplan"
+   "uk": "Аероплан з антеною",
+   "en": "Aeroplane with Antenna",
+   "ru": "Аэроплан с антенной",
+   "pl": "Aeroplan z anteną"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6092,10 +6092,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мотоцикл",
-   "en": "Motorcycle",
-   "ru": "Мотоцикл",
-   "pl": "Motocykl"
+   "uk": "Низький мотоцикл",
+   "en": "Low Motorcycle",
+   "ru": "Низкий мотоцикл",
+   "pl": "Niski motocykl"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6107,10 +6107,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Джип",
-   "en": "Jeep",
-   "ru": "Джип",
-   "pl": "Jeep"
+   "uk": "Джип на великих колесах",
+   "en": "Jeep on Big Wheels",
+   "ru": "Джип на больших колёсах",
+   "pl": "Jeep na dużych kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6122,10 +6122,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Змія",
-   "en": "Snake",
-   "ru": "Змея",
-   "pl": "Wąż"
+   "uk": "Змія з кольоровою головою",
+   "en": "Snake with Colourful Head",
+   "ru": "Змея с цветной головой",
+   "pl": "Wąż z kolorową głową"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6137,10 +6137,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тиранозавр",
-   "en": "Tyrannosaurus",
-   "ru": "Тираннозавр",
-   "pl": "Tyranozaur"
+   "uk": "Крокуючий тиранозавр",
+   "en": "Walking Tyrannosaurus",
+   "ru": "Шагающий тираннозавр",
+   "pl": "Kroczący tyranozaur"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6152,10 +6152,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ліфт",
-   "en": "Lift",
-   "ru": "Лифт",
-   "pl": "Winda"
+   "uk": "Ліфт-лебідка",
+   "en": "Winch Lift",
+   "ru": "Лифт-лебёдка",
+   "pl": "Winda z wciągarką"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6167,10 +6167,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Заєць",
-   "en": "Hare",
-   "ru": "Заяц",
-   "pl": "Zając"
+   "uk": "Заєць, що стрибає",
+   "en": "Jumping Hare",
+   "ru": "Прыгающий заяц",
+   "pl": "Skaczący zając"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6182,10 +6182,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кіт",
-   "en": "Cat",
-   "ru": "Кот",
-   "pl": "Kot"
+   "uk": "Кіт, що махає лапою",
+   "en": "Waving Cat",
+   "ru": "Кот, машущий лапой",
+   "pl": "Kot machający łapką"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6197,10 +6197,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Лижник",
-   "en": "Skier",
-   "ru": "Лыжник",
-   "pl": "Narciarz"
+   "uk": "Лижник з палицями",
+   "en": "Skier with Poles",
+   "ru": "Лыжник с палками",
+   "pl": "Narciarz z kijkami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6212,10 +6212,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Плаский вертоліт",
+   "en": "Flat Helicopter",
+   "ru": "Плоский вертолёт",
+   "pl": "Płaski śmigłowiec"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6227,10 +6227,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Карусель",
-   "en": "Carousel",
-   "ru": "Карусель",
-   "pl": "Karuzela"
+   "uk": "Похила карусель",
+   "en": "Tilted Carousel",
+   "ru": "Наклонная карусель",
+   "pl": "Przechylona karuzela"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6242,10 +6242,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Скорпіон",
-   "en": "Scorpion",
-   "ru": "Скорпион",
-   "pl": "Skorpion"
+   "uk": "Плаский скорпіон",
+   "en": "Flat Scorpion",
+   "ru": "Плоский скорпион",
+   "pl": "Płaski skorpion"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6257,10 +6257,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Горила",
-   "en": "Gorilla",
-   "ru": "Горилла",
-   "pl": "Goryl"
+   "uk": "Горила з довгими руками",
+   "en": "Gorilla with Long Arms",
+   "ru": "Горилла с длинными руками",
+   "pl": "Goryl z długimi rękami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6272,10 +6272,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Пелікан",
-   "en": "Pelican",
-   "ru": "Пеликан",
-   "pl": "Pelikan"
+   "uk": "Пелікан з довгим дзьобом",
+   "en": "Pelican with Long Beak",
+   "ru": "Пеликан с длинным клювом",
+   "pl": "Pelikan z długim dziobem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6287,10 +6287,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Самоскид",
-   "en": "Dump Truck",
-   "ru": "Самосвал",
-   "pl": "Wywrotka"
+   "uk": "Самоскид з великим кузовом",
+   "en": "Dump Truck with Big Bed",
+   "ru": "Самосвал с большим кузовом",
+   "pl": "Wywrotka z dużą skrzynią"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6302,10 +6302,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катер",
-   "en": "Motorboat",
-   "ru": "Катер",
-   "pl": "Motorówka"
+   "uk": "Катер на колесах",
+   "en": "Motorboat on Wheels",
+   "ru": "Катер на колёсах",
+   "pl": "Motorówka na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6317,10 +6317,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Воротар",
-   "en": "Goalkeeper",
-   "ru": "Вратарь",
-   "pl": "Bramkarz"
+   "uk": "Воротар на рейці",
+   "en": "Goalkeeper on a Rail",
+   "ru": "Вратарь на рейке",
+   "pl": "Bramkarz na szynie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6332,10 +6332,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робо-рука",
-   "en": "Robot Arm",
-   "ru": "Робо-рука",
-   "pl": "Ramię robota"
+   "uk": "Пласка робо-рука",
+   "en": "Flat Robot Arm",
+   "ru": "Плоская робо-рука",
+   "pl": "Płaskie ramię robota"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6347,10 +6347,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Швидкісний поїзд",
-   "en": "High-Speed Train",
-   "ru": "Скоростной поезд",
-   "pl": "Szybki pociąg"
+   "uk": "Великий швидкісний поїзд",
+   "en": "Big High-Speed Train",
+   "ru": "Большой скоростной поезд",
+   "pl": "Duży szybki pociąg"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6362,10 +6362,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вентилятор",
-   "en": "Fan",
-   "ru": "Вентилятор",
-   "pl": "Wentylator"
+   "uk": "Вентилятор-колона",
+   "en": "Tower Fan",
+   "ru": "Вентилятор-колонна",
+   "pl": "Wentylator kolumnowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6377,10 +6377,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робо-рука",
-   "en": "Robot Arm",
-   "ru": "Робо-рука",
-   "pl": "Ramię robota"
+   "uk": "Робо-рука з кнопкою",
+   "en": "Robot Arm with Button",
+   "ru": "Робо-рука с кнопкой",
+   "pl": "Ramię robota z przyciskiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6392,10 +6392,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Равлик",
-   "en": "Snail",
-   "ru": "Улитка",
-   "pl": "Ślimak"
+   "uk": "Великий равлик",
+   "en": "Big Snail",
+   "ru": "Большая улитка",
+   "pl": "Duży ślimak"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6407,10 +6407,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тягач",
-   "en": "Semi Truck",
-   "ru": "Тягач",
-   "pl": "Ciągnik siodłowy"
+   "uk": "Тягач із причепом",
+   "en": "Semi Truck with Trailer",
+   "ru": "Тягач с прицепом",
+   "pl": "Ciągnik siodłowy z naczepą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6422,10 +6422,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ліфт",
-   "en": "Lift",
-   "ru": "Лифт",
-   "pl": "Winda"
+   "uk": "Ліфт у шахті",
+   "en": "Lift in a Shaft",
+   "ru": "Лифт в шахте",
+   "pl": "Winda w szybie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6437,10 +6437,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Хаммер",
-   "en": "Hummer",
-   "ru": "Хаммер",
-   "pl": "Hummer"
+   "uk": "Хаммер з великими колесами",
+   "en": "Hummer with Big Wheels",
+   "ru": "Хаммер с большими колёсами",
+   "pl": "Hummer z dużymi kołami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6452,10 +6452,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Бетмобіль з антенами",
+   "en": "Batmobile with Antennas",
+   "ru": "Бэтмобиль с антеннами",
+   "pl": "Batmobil z antenami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6467,10 +6467,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль з високим антикрилом",
+   "en": "Race Car with High Rear Wing",
+   "ru": "Гоночный автомобиль с высоким антикрылом",
+   "pl": "Samochód wyścigowy z wysokim spojlerem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6482,10 +6482,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Корабель",
-   "en": "Ship",
-   "ru": "Корабль",
-   "pl": "Statek"
+   "uk": "Корабель із прапорцем",
+   "en": "Ship with Flag",
+   "ru": "Корабль с флажком",
+   "pl": "Statek z flagą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6497,10 +6497,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гідроплан",
-   "en": "Seaplane",
-   "ru": "Гидроплан",
-   "pl": "Wodnosamolot"
+   "uk": "Гідроплан на поплавках",
+   "en": "Seaplane on Floats",
+   "ru": "Гидроплан на поплавках",
+   "pl": "Wodnosamolot na pływakach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6512,10 +6512,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мавпа",
-   "en": "Monkey",
-   "ru": "Обезьяна",
-   "pl": "Małpa"
+   "uk": "Мавпа на ліані",
+   "en": "Monkey on a Vine",
+   "ru": "Обезьяна на лиане",
+   "pl": "Małpa na lianie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6527,10 +6527,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Качка",
-   "en": "Duck",
-   "ru": "Утка",
-   "pl": "Kaczka"
+   "uk": "Качка з великим оком",
+   "en": "Duck with Big Eye",
+   "ru": "Утка с большим глазом",
+   "pl": "Kaczka z dużym okiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6542,10 +6542,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль із зеленим антикрилом",
+   "en": "Race Car with Green Rear Wing",
+   "ru": "Гоночный автомобиль с зелёным антикрылом",
+   "pl": "Samochód wyścigowy z zielonym spojlerem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6557,10 +6557,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Жаба",
-   "en": "Frog",
-   "ru": "Жаба",
-   "pl": "Żaba"
+   "uk": "Жаба-робот",
+   "en": "Robot Frog",
+   "ru": "Жаба-робот",
+   "pl": "Żaba-robot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6572,10 +6572,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Зауропод",
-   "en": "Sauropod",
-   "ru": "Завропод",
-   "pl": "Zauropod"
+   "uk": "Крокуючий зауропод",
+   "en": "Walking Sauropod",
+   "ru": "Шагающий завропод",
+   "pl": "Kroczący zauropod"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6587,10 +6587,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот із синіми ногами",
+   "en": "Walking Robot with Blue Legs",
+   "ru": "Шагающий робот с синими ногами",
+   "pl": "Kroczący robot z niebieskimi nogami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6602,10 +6602,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Каса",
-   "en": "Cash Register",
-   "ru": "Касса",
-   "pl": "Kasa fiskalna"
+   "uk": "Каса з датчиком",
+   "en": "Cash Register with Sensor",
+   "ru": "Касса с датчиком",
+   "pl": "Kasa fiskalna z czujnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6617,10 +6617,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Збиральна машина",
-   "en": "Street Sweeper",
-   "ru": "Уборочная машина",
-   "pl": "Zamiatarka uliczna"
+   "uk": "Збиральна машина з контейнером",
+   "en": "Street Sweeper with Container",
+   "ru": "Уборочная машина с контейнером",
+   "pl": "Zamiatarka uliczna z pojemnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6649,10 +6649,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вентилятор",
-   "en": "Fan",
-   "ru": "Вентилятор",
-   "pl": "Wentylator"
+   "uk": "Низький вентилятор",
+   "en": "Low Fan",
+   "ru": "Низкий вентилятор",
+   "pl": "Niski wentylator"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6664,10 +6664,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Позашляховик",
-   "en": "Off-Road Vehicle",
-   "ru": "Внедорожник",
-   "pl": "Samochód terenowy"
+   "uk": "Позашляховик з очима",
+   "en": "Off-Road Vehicle with Eyes",
+   "ru": "Внедорожник с глазами",
+   "pl": "Samochód terenowy z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6679,10 +6679,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Лижник",
-   "en": "Skier",
-   "ru": "Лыжник",
-   "pl": "Narciarz"
+   "uk": "Лижник у присіді",
+   "en": "Crouching Skier",
+   "ru": "Лыжник в приседе",
+   "pl": "Narciarz w przysiadzie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6694,10 +6694,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Сова",
-   "en": "Owl",
-   "ru": "Сова",
-   "pl": "Sowa"
+   "uk": "Сова з крилами",
+   "en": "Owl with Wings",
+   "ru": "Сова с крыльями",
+   "pl": "Sowa ze skrzydłami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6709,10 +6709,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ілистий стрибун",
-   "en": "Mudskipper",
-   "ru": "Илистый прыгун",
-   "pl": "Skoczek mułowy"
+   "uk": "Ілистий стрибун з великими колесами",
+   "en": "Mudskipper with Big Wheels",
+   "ru": "Илистый прыгун с большими колёсами",
+   "pl": "Skoczek mułowy z dużymi kołami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6724,10 +6724,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор зі штангою",
+   "en": "Tractor with Boom Bar",
+   "ru": "Трактор со штангой",
+   "pl": "Ciągnik z belką"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6739,10 +6739,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Слон",
-   "en": "Elephant",
-   "ru": "Слон",
-   "pl": "Słoń"
+   "uk": "Слон з помаранчевою головою",
+   "en": "Elephant with Orange Head",
+   "ru": "Слон с оранжевой головой",
+   "pl": "Słoń z pomarańczową głową"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6754,10 +6754,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бик",
-   "en": "Bull",
-   "ru": "Бык",
-   "pl": "Byk"
+   "uk": "Бик з очима",
+   "en": "Bull with Eyes",
+   "ru": "Бык с глазами",
+   "pl": "Byk z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6769,10 +6769,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль на старті",
+   "en": "Race Car at the Start Gate",
+   "ru": "Гоночный автомобиль на старте",
+   "pl": "Samochód wyścigowy na starcie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6784,10 +6784,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Комбайн",
-   "en": "Combine Harvester",
-   "ru": "Комбайн",
-   "pl": "Kombajn"
+   "uk": "Комбайн з очима",
+   "en": "Combine Harvester with Eyes",
+   "ru": "Комбайн с глазами",
+   "pl": "Kombajn z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6799,10 +6799,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак-біплан на поплавках",
+   "en": "Biplane on Floats",
+   "ru": "Самолёт-биплан на поплавках",
+   "pl": "Dwupłatowiec na pływakach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6814,10 +6814,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Бетмобіль з крилами",
+   "en": "Batmobile with Wings",
+   "ru": "Бэтмобиль с крыльями",
+   "pl": "Batmobil ze skrzydłami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6829,10 +6829,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Танк",
-   "en": "Tank",
-   "ru": "Танк",
-   "pl": "Czołg"
+   "uk": "Низький танк",
+   "en": "Low Tank",
+   "ru": "Низкий танк",
+   "pl": "Niski czołg"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6844,10 +6844,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автомобіль",
-   "en": "Car",
-   "ru": "Автомобиль",
-   "pl": "Samochód"
+   "uk": "Довгий автомобіль",
+   "en": "Long Car",
+   "ru": "Длинный автомобиль",
+   "pl": "Długi samochód"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6859,10 +6859,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Воротар",
-   "en": "Goalkeeper",
-   "ru": "Вратарь",
-   "pl": "Bramkarz"
+   "uk": "Воротар і нападник",
+   "en": "Goalkeeper and Striker",
+   "ru": "Вратарь и нападающий",
+   "pl": "Bramkarz i napastnik"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6874,10 +6874,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак із шасі",
+   "en": "Airplane with Landing Gear",
+   "ru": "Самолёт с шасси",
+   "pl": "Samolot z podwoziem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6889,10 +6889,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Корабель",
-   "en": "Ship",
-   "ru": "Корабль",
-   "pl": "Statek"
+   "uk": "Корабель з гвинтом",
+   "en": "Ship with Propeller",
+   "ru": "Корабль с винтом",
+   "pl": "Statek ze śrubą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6904,10 +6904,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак на підставці",
+   "en": "Airplane on a Stand",
+   "ru": "Самолёт на подставке",
+   "pl": "Samolot na podstawce"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6919,10 +6919,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Радар",
-   "en": "Radar",
-   "ru": "Радар",
-   "pl": "Radar"
+   "uk": "Радар з тарілкою",
+   "en": "Radar Dish on a Base",
+   "ru": "Радар с тарелкой",
+   "pl": "Radar z talerzem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6934,10 +6934,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Бойовий вертоліт",
+   "en": "Attack Helicopter",
+   "ru": "Боевой вертолёт",
+   "pl": "Śmigłowiec bojowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6949,10 +6949,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Дракон",
-   "en": "Dragon",
-   "ru": "Дракон",
-   "pl": "Smok"
+   "uk": "Дракон на рамі",
+   "en": "Dragon on a Frame",
+   "ru": "Дракон на раме",
+   "pl": "Smok na ramie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6980,10 +6980,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вантажівка",
-   "en": "Truck",
-   "ru": "Грузовик",
-   "pl": "Ciężarówka"
+   "uk": "Вантажівка з краном",
+   "en": "Truck with Crane",
+   "ru": "Грузовик с краном",
+   "pl": "Ciężarówka z dźwigiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -6995,10 +6995,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Низький бетмобіль",
+   "en": "Low Batmobile",
+   "ru": "Низкий бэтмобиль",
+   "pl": "Niski Batmobil"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7010,10 +7010,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак на стовпі",
+   "en": "Airplane on a Pole",
+   "ru": "Самолёт на столбе",
+   "pl": "Samolot na słupie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7025,10 +7025,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Аероплан",
-   "en": "Aeroplane",
-   "ru": "Аэроплан",
-   "pl": "Aeroplan"
+   "uk": "Аероплан на щоглі",
+   "en": "Aeroplane on a Mast",
+   "ru": "Аэроплан на мачте",
+   "pl": "Aeroplan na maszcie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7040,10 +7040,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Комбайн",
-   "en": "Combine Harvester",
-   "ru": "Комбайн",
-   "pl": "Kombajn"
+   "uk": "Маленький комбайн",
+   "en": "Small Combine Harvester",
+   "ru": "Маленький комбайн",
+   "pl": "Mały kombajn"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7055,10 +7055,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з великими колесами",
+   "en": "Tractor with Big Wheels",
+   "ru": "Трактор с большими колёсами",
+   "pl": "Ciągnik z dużymi kołami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7070,10 +7070,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "X-wing",
-   "en": "X-wing",
-   "ru": "X-wing",
-   "pl": "X-wing"
+   "uk": "X-wing з опорою",
+   "en": "X-wing with Landing Leg",
+   "ru": "X-wing с опорой",
+   "pl": "X-wing z podporą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7085,10 +7085,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "X-wing",
-   "en": "X-wing",
-   "ru": "X-wing",
-   "pl": "X-wing"
+   "uk": "X-wing з кабіною",
+   "en": "X-wing with Cockpit",
+   "ru": "X-wing с кабиной",
+   "pl": "X-wing z kabiną"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7100,10 +7100,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот з великими ступнями",
+   "en": "Walking Robot with Big Feet",
+   "ru": "Шагающий робот с большими ступнями",
+   "pl": "Kroczący robot z dużymi stopami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7115,10 +7115,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Павук на важелі",
+   "en": "Spider on a Lever",
+   "ru": "Паук на рычаге",
+   "pl": "Pająk na dźwigni"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7130,10 +7130,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Дракон",
-   "en": "Dragon",
-   "ru": "Дракон",
-   "pl": "Smok"
+   "uk": "Крокуючий дракон",
+   "en": "Walking Dragon",
+   "ru": "Шагающий дракон",
+   "pl": "Kroczący smok"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7145,10 +7145,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Павук з довгими лапами",
+   "en": "Spider with Long Legs",
+   "ru": "Паук с длинными лапами",
+   "pl": "Pająk z długimi nogami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7160,10 +7160,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомний кран",
-   "en": "Crane",
-   "ru": "Подъемный кран",
-   "pl": "Dźwig"
+   "uk": "Високий підйомний кран з гаком",
+   "en": "Tall Crane with Hook",
+   "ru": "Высокий подъёмный кран с крюком",
+   "pl": "Wysoki dźwig z hakiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7175,10 +7175,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Слон",
-   "en": "Elephant",
-   "ru": "Слон",
-   "pl": "Słoń"
+   "uk": "Слон з блакитним хоботом",
+   "en": "Elephant with Blue Trunk",
+   "ru": "Слон с голубым хоботом",
+   "pl": "Słoń z niebieską trąbą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7190,10 +7190,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тягач",
-   "en": "Semi Truck",
-   "ru": "Тягач",
-   "pl": "Ciągnik siodłowy"
+   "uk": "Тягач з очима",
+   "en": "Semi Truck with Eyes",
+   "ru": "Тягач с глазами",
+   "pl": "Ciągnik siodłowy z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7205,10 +7205,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот з помаранчевими руками",
+   "en": "Walking Robot with Orange Hands",
+   "ru": "Шагающий робот с оранжевыми руками",
+   "pl": "Kroczący robot z pomarańczowymi rękami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7220,10 +7220,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автобус",
-   "en": "Bus",
-   "ru": "Автобус",
-   "pl": "Autobus"
+   "uk": "Маленький автобус",
+   "en": "Small Bus",
+   "ru": "Маленький автобус",
+   "pl": "Mały autobus"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7235,10 +7235,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Яхта",
-   "en": "Yacht",
-   "ru": "Яхта",
-   "pl": "Jacht"
+   "uk": "Яхта із зеленим вітрилом",
+   "en": "Yacht with Green Sail",
+   "ru": "Яхта с зелёным парусом",
+   "pl": "Jacht z zielonym żaglem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7250,10 +7250,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Спірограф",
-   "en": "Spirograph",
-   "ru": "Спирограф",
-   "pl": "Spirograf"
+   "uk": "Вертикальний спірограф",
+   "en": "Upright Spirograph",
+   "ru": "Вертикальный спирограф",
+   "pl": "Pionowy spirograf"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7265,10 +7265,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вантажівка",
-   "en": "Truck",
-   "ru": "Грузовик",
-   "pl": "Ciężarówka"
+   "uk": "Вантажівка з платформою",
+   "en": "Flatbed Truck",
+   "ru": "Грузовик с платформой",
+   "pl": "Ciężarówka z platformą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7280,10 +7280,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Фенек з помаранчевою мордою",
+   "en": "Fennec Fox with Orange Snout",
+   "ru": "Фенек с оранжевой мордой",
+   "pl": "Fenek z pomarańczowym pyskiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7295,10 +7295,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баггі",
-   "en": "Buggy",
-   "ru": "Багги",
-   "pl": "Buggy"
+   "uk": "Шестиколісний баггі",
+   "en": "Six-Wheel Buggy",
+   "ru": "Шестиколёсный багги",
+   "pl": "Sześciokołowy buggy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7310,10 +7310,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Скорпіон",
-   "en": "Scorpion",
-   "ru": "Скорпион",
-   "pl": "Skorpion"
+   "uk": "Скорпіон з очима",
+   "en": "Scorpion with Eyes",
+   "ru": "Скорпион с глазами",
+   "pl": "Skorpion z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7325,10 +7325,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бабка",
-   "en": "Dragonfly",
-   "ru": "Стрекоза",
-   "pl": "Ważka"
+   "uk": "Бабка з мотором",
+   "en": "Dragonfly with Motor",
+   "ru": "Стрекоза с мотором",
+   "pl": "Ważka z silnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7356,10 +7356,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Бетмобіль з решіткою",
+   "en": "Batmobile with Grille",
+   "ru": "Бэтмобиль с решёткой",
+   "pl": "Batmobil z kratką"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7371,10 +7371,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з кабіною",
+   "en": "Tractor with Cabin",
+   "ru": "Трактор с кабиной",
+   "pl": "Ciągnik z kabiną"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7386,10 +7386,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Равлик",
-   "en": "Snail",
-   "ru": "Улитка",
-   "pl": "Ślimak"
+   "uk": "Равлик на колесах",
+   "en": "Snail on Wheels",
+   "ru": "Улитка на колёсах",
+   "pl": "Ślimak na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7401,10 +7401,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак, що злітає",
+   "en": "Plane Taking Off",
+   "ru": "Взлетающий самолёт",
+   "pl": "Startujący samolot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7416,10 +7416,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Позашляховик",
-   "en": "Off-Road Vehicle",
-   "ru": "Внедорожник",
-   "pl": "Samochód terenowy"
+   "uk": "Відкритий позашляховик",
+   "en": "Open Off-Road Vehicle",
+   "ru": "Открытый внедорожник",
+   "pl": "Otwarty samochód terenowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7431,10 +7431,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Папуга",
-   "en": "Parrot",
-   "ru": "Попугай",
-   "pl": "Papuga"
+   "uk": "Папуга на катапульті",
+   "en": "Parrot on a Catapult",
+   "ru": "Попугай на катапульте",
+   "pl": "Papuga na katapulcie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7446,10 +7446,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ящик",
-   "en": "Box",
-   "ru": "Ящик",
-   "pl": "Skrzynia"
+   "uk": "Ящик з кришкою",
+   "en": "Box with Lid",
+   "ru": "Ящик с крышкой",
+   "pl": "Skrzynia z pokrywą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7461,10 +7461,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Воротар",
-   "en": "Goalkeeper",
-   "ru": "Вратарь",
-   "pl": "Bramkarz"
+   "uk": "Воротар на платформі",
+   "en": "Goalkeeper on a Platform",
+   "ru": "Вратарь на платформе",
+   "pl": "Bramkarz na platformie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7476,10 +7476,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Танцюрист",
-   "en": "Dancer",
-   "ru": "Танцор",
-   "pl": "Tancerz"
+   "uk": "Танцюрист на підставці",
+   "en": "Dancer on a Stand",
+   "ru": "Танцор на подставке",
+   "pl": "Tancerz na podstawce"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7491,10 +7491,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Лижник",
-   "en": "Skier",
-   "ru": "Лыжник",
-   "pl": "Narciarz"
+   "uk": "Лижник на колесах",
+   "en": "Skier on Wheels",
+   "ru": "Лыжник на колёсах",
+   "pl": "Narciarz na kółkach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7506,10 +7506,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Великий павук",
+   "en": "Big Spider",
+   "ru": "Большой паук",
+   "pl": "Duży pająk"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7521,10 +7521,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бик",
-   "en": "Bull",
-   "ru": "Бык",
-   "pl": "Byk"
+   "uk": "Бик на колесах",
+   "en": "Bull on Wheels",
+   "ru": "Бык на колёсах",
+   "pl": "Byk na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7536,10 +7536,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кіт на велосипеді",
-   "en": "Cat on a Bicycle",
-   "ru": "Кот на велосипеде",
-   "pl": "Kot na rowerze"
+   "uk": "Кіт на довгому велосипеді",
+   "en": "Cat on a Long Bicycle",
+   "ru": "Кот на длинном велосипеде",
+   "pl": "Kot na długim rowerze"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7551,10 +7551,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Поворот",
-   "en": "Turning",
-   "ru": "Поворот",
-   "pl": "Skręt"
+   "uk": "Поворот: механізм",
+   "en": "Turning: Mechanism",
+   "ru": "Поворот: механизм",
+   "pl": "Skręt: mechanizm"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7566,10 +7566,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баггі",
-   "en": "Buggy",
-   "ru": "Багги",
-   "pl": "Buggy"
+   "uk": "Баггі-монстр",
+   "en": "Monster Buggy",
+   "ru": "Багги-монстр",
+   "pl": "Buggy monster"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7581,10 +7581,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з ракетами",
+   "en": "Helicopter with Missiles",
+   "ru": "Вертолёт с ракетами",
+   "pl": "Śmigłowiec z rakietami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7596,10 +7596,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Собака",
-   "en": "Dog",
-   "ru": "Собака",
-   "pl": "Pies"
+   "uk": "Собака, що крокує",
+   "en": "Walking Dog",
+   "ru": "Шагающая собака",
+   "pl": "Kroczący pies"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7611,10 +7611,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Рух по лінії",
-   "en": "Line Following",
-   "ru": "Движение по линии",
-   "pl": "Jazda po linii"
+   "uk": "Рух по лінії: машинка",
+   "en": "Line Following: Car",
+   "ru": "Движение по линии: машинка",
+   "pl": "Jazda po linii: samochodzik"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7626,10 +7626,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Канатна дорога",
-   "en": "Cable Car",
-   "ru": "Канатная дорога",
-   "pl": "Kolejka linowa"
+   "uk": "Канатна дорога з вежею",
+   "en": "Cable Car with Tower",
+   "ru": "Канатная дорога с башней",
+   "pl": "Kolejka linowa z wieżą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7641,10 +7641,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Андроїд",
-   "en": "Android",
-   "ru": "Андроид",
-   "pl": "Android"
+   "uk": "Андроїд на колесах",
+   "en": "Android on Wheels",
+   "ru": "Андроид на колёсах",
+   "pl": "Android na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7656,10 +7656,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Літак-винищувач",
+   "en": "Fighter Plane",
+   "ru": "Самолёт-истребитель",
+   "pl": "Samolot myśliwski"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7671,10 +7671,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Нафтовий насос",
-   "en": "Oil Pump",
-   "ru": "Нефтяной насос",
-   "pl": "Kiwon naftowy"
+   "uk": "Великий нафтовий насос",
+   "en": "Big Oil Pump",
+   "ru": "Большой нефтяной насос",
+   "pl": "Duży kiwon naftowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7686,10 +7686,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Черепаха",
-   "en": "Turtle",
-   "ru": "Черепаха",
-   "pl": "Żółw"
+   "uk": "Черепаха на колесах",
+   "en": "Turtle on Wheels",
+   "ru": "Черепаха на колёсах",
+   "pl": "Żółw na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7701,10 +7701,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокодил",
-   "en": "Crocodile",
-   "ru": "Крокодил",
-   "pl": "Krokodyl"
+   "uk": "Маленький крокодил",
+   "en": "Small Crocodile",
+   "ru": "Маленький крокодил",
+   "pl": "Mały krokodyl"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7716,10 +7716,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Моторолер",
-   "en": "Scooter",
-   "ru": "Мотороллер",
-   "pl": "Skuter"
+   "uk": "Моторолер з мотором",
+   "en": "Scooter with Motor",
+   "ru": "Мотороллер с мотором",
+   "pl": "Skuter z silnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7731,10 +7731,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Транспортний вертоліт",
+   "en": "Transport Helicopter",
+   "ru": "Транспортный вертолёт",
+   "pl": "Śmigłowiec transportowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7746,10 +7746,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з жовтою кабіною",
+   "en": "Helicopter with Yellow Cabin",
+   "ru": "Вертолёт с жёлтой кабиной",
+   "pl": "Śmigłowiec z żółtą kabiną"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7761,10 +7761,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Трактор",
-   "en": "Tractor",
-   "ru": "Трактор",
-   "pl": "Ciągnik"
+   "uk": "Трактор з ковшем",
+   "en": "Tractor with Front Loader",
+   "ru": "Трактор с ковшом",
+   "pl": "Ciągnik z ładowaczem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7776,10 +7776,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катапульта",
-   "en": "Catapult",
-   "ru": "Катапульта",
-   "pl": "Katapulta"
+   "uk": "Катапульта з датчиком",
+   "en": "Catapult with Sensor",
+   "ru": "Катапульта с датчиком",
+   "pl": "Katapulta z czujnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7791,10 +7791,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Модель сонячної системи",
-   "en": "Solar System Model",
-   "ru": "Модель Солнечной системы",
-   "pl": "Model Układu Słonecznego"
+   "uk": "Модель сонячної системи із Сонцем",
+   "en": "Solar System Model with Sun",
+   "ru": "Модель Солнечной системы с Солнцем",
+   "pl": "Model Układu Słonecznego ze Słońcem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7806,10 +7806,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Павук",
-   "en": "Spider",
-   "ru": "Паук",
-   "pl": "Pająk"
+   "uk": "Павук із шестернями",
+   "en": "Spider with Gears",
+   "ru": "Паук с шестерёнками",
+   "pl": "Pająk z zębatkami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7821,10 +7821,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Собака",
-   "en": "Dog",
-   "ru": "Собака",
-   "pl": "Pies"
+   "uk": "Собака з мотором зверху",
+   "en": "Dog with Motor on Top",
+   "ru": "Собака с мотором сверху",
+   "pl": "Pies z silnikiem na górze"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7836,10 +7836,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Карусель",
-   "en": "Carousel",
-   "ru": "Карусель",
-   "pl": "Karuzela"
+   "uk": "Карусель-гойдалка",
+   "en": "Seesaw Carousel",
+   "ru": "Карусель-качели",
+   "pl": "Karuzela huśtawka"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7851,10 +7851,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Піратський корабель",
-   "en": "Pirate Ship",
-   "ru": "Пиратский корабль",
-   "pl": "Statek piracki"
+   "uk": "Піратський корабель на хвилях",
+   "en": "Pirate Ship on Waves",
+   "ru": "Пиратский корабль на волнах",
+   "pl": "Statek piracki na falach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7866,10 +7866,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Равлик",
-   "en": "Snail",
-   "ru": "Улитка",
-   "pl": "Ślimak"
+   "uk": "Равлик зі спіральною мушлею",
+   "en": "Snail with Spiral Shell",
+   "ru": "Улитка со спиральным домиком",
+   "pl": "Ślimak ze spiralną muszlą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7881,10 +7881,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тролейбус",
-   "en": "Trolleybus",
-   "ru": "Троллейбус",
-   "pl": "Trolejbus"
+   "uk": "Довгий тролейбус",
+   "en": "Long Trolleybus",
+   "ru": "Длинный троллейбус",
+   "pl": "Długi trolejbus"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7896,10 +7896,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вентилятор",
-   "en": "Fan",
-   "ru": "Вентилятор",
-   "pl": "Wentylator"
+   "uk": "Вентилятор на стійці",
+   "en": "Fan on a Pole",
+   "ru": "Вентилятор на стойке",
+   "pl": "Wentylator na stojaku"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7911,10 +7911,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Худий крокуючий робот",
+   "en": "Slim Walking Robot",
+   "ru": "Худой шагающий робот",
+   "pl": "Chudy kroczący robot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7926,10 +7926,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Марсохід",
-   "en": "Mars Rover",
-   "ru": "Марсоход",
-   "pl": "Łazik marsjański"
+   "uk": "Марсохід з камерою",
+   "en": "Mars Rover with Camera",
+   "ru": "Марсоход с камерой",
+   "pl": "Łazik marsjański z kamerą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7941,10 +7941,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Птах",
-   "en": "Bird",
-   "ru": "Птица",
-   "pl": "Ptak"
+   "uk": "Птах з великими очима",
+   "en": "Bird with Big Eyes",
+   "ru": "Птица с большими глазами",
+   "pl": "Ptak z dużymi oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7956,10 +7956,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Жаба",
-   "en": "Frog",
-   "ru": "Жаба",
-   "pl": "Żaba"
+   "uk": "Жаба на платформі",
+   "en": "Frog on a Platform",
+   "ru": "Жаба на платформе",
+   "pl": "Żaba na platformie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -7986,10 +7986,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Яйцебот",
-   "en": "Eggbot",
-   "ru": "Яйцебот",
-   "pl": "Jajkobot"
+   "uk": "Яйцебот на рамі",
+   "en": "Eggbot on a Frame",
+   "ru": "Яйцебот на раме",
+   "pl": "Jajkobot na ramie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8001,10 +8001,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Батискаф",
-   "en": "Bathyscaphe",
-   "ru": "Батискаф",
-   "pl": "Batyskaf"
+   "uk": "Батискаф з очима",
+   "en": "Bathyscaphe with Eyes",
+   "ru": "Батискаф с глазами",
+   "pl": "Batyskaf z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8016,10 +8016,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Карусель",
-   "en": "Carousel",
-   "ru": "Карусель",
-   "pl": "Karuzela"
+   "uk": "Карусель з вежею",
+   "en": "Carousel with Tower",
+   "ru": "Карусель с башней",
+   "pl": "Karuzela z wieżą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8031,10 +8031,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автобус",
-   "en": "Bus",
-   "ru": "Автобус",
-   "pl": "Autobus"
+   "uk": "Великий автобус",
+   "en": "Big Bus",
+   "ru": "Большой автобус",
+   "pl": "Duży autobus"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8046,10 +8046,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Пожежна машина",
-   "en": "Fire Truck",
-   "ru": "Пожарная машина",
-   "pl": "Wóz strażacki"
+   "uk": "Пожежна машина з мигалками",
+   "en": "Fire Truck with Lights",
+   "ru": "Пожарная машина с мигалками",
+   "pl": "Wóz strażacki z kogutami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8061,10 +8061,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з очима",
+   "en": "Helicopter with Eyes",
+   "ru": "Вертолёт с глазами",
+   "pl": "Śmigłowiec z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8076,10 +8076,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Навантажувач вилковий",
-   "en": "Forklift",
-   "ru": "Вилочный погрузчик",
-   "pl": "Wózek widłowy"
+   "uk": "Навантажувач вилковий з вантажем",
+   "en": "Forklift with Load",
+   "ru": "Вилочный погрузчик с грузом",
+   "pl": "Wózek widłowy z ładunkiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8091,10 +8091,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з крилами",
+   "en": "Helicopter with Wings",
+   "ru": "Вертолёт с крыльями",
+   "pl": "Śmigłowiec ze skrzydłami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8106,10 +8106,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Майло з датчиком переміщення",
-   "en": "Milo with Motion Sensor",
-   "ru": "Майло с датчиком перемещения",
-   "pl": "Milo z czujnikiem ruchu"
+   "uk": "Майло з датчиком переміщення знизу",
+   "en": "Milo with Motion Sensor Below",
+   "ru": "Майло с датчиком перемещения снизу",
+   "pl": "Milo z czujnikiem ruchu od dołu"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8121,10 +8121,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт на підставці",
+   "en": "Helicopter on a Stand",
+   "ru": "Вертолёт на подставке",
+   "pl": "Śmigłowiec na podstawce"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8136,10 +8136,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Горила",
-   "en": "Gorilla",
-   "ru": "Горилла",
-   "pl": "Goryl"
+   "uk": "Маленька горила",
+   "en": "Small Gorilla",
+   "ru": "Маленькая горилла",
+   "pl": "Mały goryl"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8151,10 +8151,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Тягач",
-   "en": "Semi Truck",
-   "ru": "Тягач",
-   "pl": "Ciągnik siodłowy"
+   "uk": "Довгий тягач",
+   "en": "Long Semi Truck",
+   "ru": "Длинный тягач",
+   "pl": "Długi ciągnik siodłowy"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8166,10 +8166,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокодил",
-   "en": "Crocodile",
-   "ru": "Крокодил",
-   "pl": "Krokodyl"
+   "uk": "Довгий крокодил",
+   "en": "Long Crocodile",
+   "ru": "Длинный крокодил",
+   "pl": "Długi krokodyl"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8181,10 +8181,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Навантажувач вилковий",
-   "en": "Forklift",
-   "ru": "Вилочный погрузчик",
-   "pl": "Wózek widłowy"
+   "uk": "Навантажувач вилковий з антеною",
+   "en": "Forklift with Antenna",
+   "ru": "Вилочный погрузчик с антенной",
+   "pl": "Wózek widłowy z anteną"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8196,10 +8196,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйомний кран",
-   "en": "Crane",
-   "ru": "Подъемный кран",
-   "pl": "Dźwig"
+   "uk": "Підйомний кран на маленькій машині",
+   "en": "Crane on a Small Truck",
+   "ru": "Подъёмный кран на маленькой машине",
+   "pl": "Dźwig na małym samochodzie"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8211,10 +8211,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ліфт",
-   "en": "Lift",
-   "ru": "Лифт",
-   "pl": "Winda"
+   "uk": "Ліфт із квіткою",
+   "en": "Lift with Flower",
+   "ru": "Лифт с цветком",
+   "pl": "Winda z kwiatkiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8226,10 +8226,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "AT-ST",
-   "en": "AT-ST",
-   "ru": "AT-ST",
-   "pl": "AT-ST"
+   "uk": "Високий AT-ST",
+   "en": "Tall AT-ST",
+   "ru": "Высокий AT-ST",
+   "pl": "Wysoki AT-ST"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8241,10 +8241,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Качка",
-   "en": "Duck",
-   "ru": "Утка",
-   "pl": "Kaczka"
+   "uk": "Качка на візку",
+   "en": "Duck on a Cart",
+   "ru": "Утка на тележке",
+   "pl": "Kaczka na wózku"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8256,10 +8256,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Маленький вертоліт",
+   "en": "Small Helicopter",
+   "ru": "Маленький вертолёт",
+   "pl": "Mały śmigłowiec"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8271,10 +8271,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокодил",
-   "en": "Crocodile",
-   "ru": "Крокодил",
-   "pl": "Krokodyl"
+   "uk": "Крокодил з помаранчевими лапами",
+   "en": "Crocodile with Orange Feet",
+   "ru": "Крокодил с оранжевыми лапами",
+   "pl": "Krokodyl z pomarańczowymi łapami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8286,10 +8286,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Комбайн",
-   "en": "Combine Harvester",
-   "ru": "Комбайн",
-   "pl": "Kombajn"
+   "uk": "Великий комбайн",
+   "en": "Big Combine Harvester",
+   "ru": "Большой комбайн",
+   "pl": "Duży kombajn"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8301,10 +8301,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Дракон",
-   "en": "Dragon",
-   "ru": "Дракон",
-   "pl": "Smok"
+   "uk": "Дракон з наїзником",
+   "en": "Dragon with Rider",
+   "ru": "Дракон с наездником",
+   "pl": "Smok z jeźdźcem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8316,10 +8316,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робо-рука",
-   "en": "Robot Arm",
-   "ru": "Робо-рука",
-   "pl": "Ramię robota"
+   "uk": "Велика робо-рука",
+   "en": "Big Robot Arm",
+   "ru": "Большая робо-рука",
+   "pl": "Duże ramię robota"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8331,10 +8331,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катапульта",
-   "en": "Catapult",
-   "ru": "Катапульта",
-   "pl": "Katapulta"
+   "uk": "Катапульта на колесах",
+   "en": "Catapult on Wheels",
+   "ru": "Катапульта на колёсах",
+   "pl": "Katapulta na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8346,10 +8346,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "R2D2",
-   "en": "R2D2",
-   "ru": "R2D2",
-   "pl": "R2D2"
+   "uk": "R2D2 на колесах",
+   "en": "R2D2 on Wheels",
+   "ru": "R2D2 на колёсах",
+   "pl": "R2D2 na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8361,10 +8361,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Ровер",
-   "en": "Rover",
-   "ru": "Ровер",
-   "pl": "Łazik"
+   "uk": "Ровер з камерою",
+   "en": "Rover with Camera",
+   "ru": "Ровер с камерой",
+   "pl": "Łazik z kamerą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8376,10 +8376,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вентилятор",
-   "en": "Fan",
-   "ru": "Вентилятор",
-   "pl": "Wentylator"
+   "uk": "Маленький вентилятор",
+   "en": "Small Fan",
+   "ru": "Маленький вентилятор",
+   "pl": "Mały wentylator"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8391,10 +8391,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Літак",
-   "en": "Airplane",
-   "ru": "Самолет",
-   "pl": "Samolot"
+   "uk": "Маленький літак на стійці",
+   "en": "Small Plane on a Post",
+   "ru": "Маленький самолёт на стойке",
+   "pl": "Mały samolot na słupku"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8406,10 +8406,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Кінь",
-   "en": "Horse",
-   "ru": "Конь",
-   "pl": "Koń"
+   "uk": "Кінь на колесах",
+   "en": "Horse on Wheels",
+   "ru": "Конь на колёсах",
+   "pl": "Koń na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8421,10 +8421,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Маніпулятор",
-   "en": "Robotic Manipulator",
-   "ru": "Манипулятор",
-   "pl": "Manipulator"
+   "uk": "Маніпулятор-сортувальник",
+   "en": "Sorting Robotic Manipulator",
+   "ru": "Манипулятор-сортировщик",
+   "pl": "Manipulator sortujący"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8436,10 +8436,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Птеродактиль",
-   "en": "Pterodactyl",
-   "ru": "Птеродактиль",
-   "pl": "Pterodaktyl"
+   "uk": "Птеродактиль з мотором зверху",
+   "en": "Pterodactyl with Motor on Top",
+   "ru": "Птеродактиль с мотором сверху",
+   "pl": "Pterodaktyl z silnikiem na górze"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8451,10 +8451,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Робот-сумоїст",
-   "en": "Sumo Robot",
-   "ru": "Робот-сумоист",
-   "pl": "Robot sumo"
+   "uk": "Плаский робот-сумоїст",
+   "en": "Flat Sumo Robot",
+   "ru": "Плоский робот-сумоист",
+   "pl": "Płaski robot sumo"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8466,10 +8466,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Мультяшний вертоліт",
+   "en": "Cartoon Helicopter",
+   "ru": "Мультяшный вертолёт",
+   "pl": "Bajkowy śmigłowiec"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8481,10 +8481,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Шалені фанати",
-   "en": "Crazy Fans",
-   "ru": "Безумные фанаты",
-   "pl": "Szaleni kibice"
+   "uk": "Шалені фанати з прапорцями",
+   "en": "Crazy Fans with Flags",
+   "ru": "Безумные фанаты с флажками",
+   "pl": "Szaleni kibice z flagami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8496,10 +8496,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Високий крокуючий робот",
+   "en": "Tall Walking Robot",
+   "ru": "Высокий шагающий робот",
+   "pl": "Wysoki kroczący robot"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8511,10 +8511,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Автомобіль",
-   "en": "Car",
-   "ru": "Автомобиль",
-   "pl": "Samochód"
+   "uk": "Автомобіль із зеленим капотом",
+   "en": "Car with Green Hood",
+   "ru": "Автомобиль с зелёным капотом",
+   "pl": "Samochód z zieloną maską"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8526,10 +8526,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Баштовий кран",
-   "en": "Tower Crane",
-   "ru": "Башенный кран",
-   "pl": "Żuraw wieżowy"
+   "uk": "Баштовий кран із захватом",
+   "en": "Tower Crane with Grabber",
+   "ru": "Башенный кран с захватом",
+   "pl": "Żuraw wieżowy z chwytakiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8541,10 +8541,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Карусель",
-   "en": "Carousel",
-   "ru": "Карусель",
-   "pl": "Karuzela"
+   "uk": "Велика карусель",
+   "en": "Big Carousel",
+   "ru": "Большая карусель",
+   "pl": "Duża karuzela"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8556,10 +8556,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бетмобіль",
-   "en": "Batmobile",
-   "ru": "Бэтмобиль",
-   "pl": "Batmobil"
+   "uk": "Бетмобіль на великих колесах",
+   "en": "Batmobile on Big Wheels",
+   "ru": "Бэтмобиль на больших колёсах",
+   "pl": "Batmobil na dużych kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8571,10 +8571,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокуючий робот",
-   "en": "Walking Robot",
-   "ru": "Шагающий робот",
-   "pl": "Kroczący robot"
+   "uk": "Крокуючий робот з вухами",
+   "en": "Walking Robot with Ears",
+   "ru": "Шагающий робот с ушами",
+   "pl": "Kroczący robot z uszami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8586,10 +8586,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Танцюрист",
-   "en": "Dancer",
-   "ru": "Танцор",
-   "pl": "Tancerz"
+   "uk": "Високий танцюрист",
+   "en": "Tall Dancer",
+   "ru": "Высокий танцор",
+   "pl": "Wysoki tancerz"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8601,10 +8601,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Гоночний автомобіль",
-   "en": "Race Car",
-   "ru": "Гоночный автомобиль",
-   "pl": "Samochód wyścigowy"
+   "uk": "Гоночний автомобіль-драгстер",
+   "en": "Dragster Race Car",
+   "ru": "Гоночный автомобиль-драгстер",
+   "pl": "Samochód wyścigowy dragster"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8616,10 +8616,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Вертоліт",
-   "en": "Helicopter",
-   "ru": "Вертолет",
-   "pl": "Śmigłowiec"
+   "uk": "Вертоліт з довгим гвинтом",
+   "en": "Helicopter with Long Rotor",
+   "ru": "Вертолёт с длинным винтом",
+   "pl": "Śmigłowiec z długim wirnikiem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8631,10 +8631,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Крокодил",
-   "en": "Crocodile",
-   "ru": "Крокодил",
-   "pl": "Krokodyl"
+   "uk": "Крокодил з білою пащею",
+   "en": "Crocodile with White Jaws",
+   "ru": "Крокодил с белой пастью",
+   "pl": "Krokodyl z białą paszczą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8646,10 +8646,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Валлі",
-   "en": "WALL-E",
-   "ru": "ВАЛЛ-И",
-   "pl": "WALL-E"
+   "uk": "Валлі на колесах",
+   "en": "WALL-E on Wheels",
+   "ru": "ВАЛЛ-И на колёсах",
+   "pl": "WALL-E na kołach"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8661,10 +8661,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Черепаха",
-   "en": "Turtle",
-   "ru": "Черепаха",
-   "pl": "Żółw"
+   "uk": "Морська черепаха",
+   "en": "Sea Turtle",
+   "ru": "Морская черепаха",
+   "pl": "Żółw morski"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8676,10 +8676,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Бабка",
-   "en": "Dragonfly",
-   "ru": "Стрекоза",
-   "pl": "Ważka"
+   "uk": "Бабка з пропелером",
+   "en": "Dragonfly with Propeller",
+   "ru": "Стрекоза с пропеллером",
+   "pl": "Ważka ze śmigłem"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8691,10 +8691,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Мотоцикл",
-   "en": "Motorcycle",
-   "ru": "Мотоцикл",
-   "pl": "Motocykl"
+   "uk": "Мотоцикл з очима",
+   "en": "Motorcycle with Eyes",
+   "ru": "Мотоцикл с глазами",
+   "pl": "Motocykl z oczami"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8706,10 +8706,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Катапульта",
-   "en": "Catapult",
-   "ru": "Катапульта",
-   "pl": "Katapulta"
+   "uk": "Катапульта з вежею",
+   "en": "Catapult with Tower",
+   "ru": "Катапульта с башней",
+   "pl": "Katapulta z wieżą"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8721,10 +8721,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Банкомат",
-   "en": "ATM",
-   "ru": "Банкомат",
-   "pl": "Bankomat"
+   "uk": "Високий банкомат",
+   "en": "Tall ATM",
+   "ru": "Высокий банкомат",
+   "pl": "Wysoki bankomat"
   },
   "c": "Нові інструкції",
   "ac": [
@@ -8736,10 +8736,10 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Снігохід",
-   "en": "Snowmobile",
-   "ru": "Снегоход",
-   "pl": "Skuter śnieżny"
+   "uk": "Снігохід з помаранчевими лижами",
+   "en": "Snowmobile with Orange Skis",
+   "ru": "Снегоход с оранжевыми лыжами",
+   "pl": "Skuter śnieżny z pomarańczowymi płozami"
   },
   "c": "Нові інструкції",
   "ac": [
