@@ -143,8 +143,8 @@ document.addEventListener('DOMContentLoaded', () => {
     toast.className = 'update-toast';
     toast.innerHTML = `
       <div class="toast-content">
-        <span>${t('toast_update_text')}</span>
-        <button id="updateNow">${t('toast_update_btn')}</button>
+        <span data-i18n="toast_update_text">${t('toast_update_text')}</span>
+        <button id="updateNow" data-i18n="toast_update_btn">${t('toast_update_btn')}</button>
       </div>
     `;
     document.body.appendChild(toast);
