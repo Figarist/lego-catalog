@@ -311,6 +311,25 @@
                 </div>
                 <div class="filter-bar" id="filterBar">
                     <div class="filter-chips">
+                        <select class="chip filter-select" id="filterSensor" aria-label="Sensors">
+                            <option value="" data-i18n="filter_sensor_all">📡 Датчики: усі</option>
+                            <option value="motion" data-i18n="filter_sensor_motion">📡 Датчик руху</option>
+                            <option value="tilt" data-i18n="filter_sensor_tilt">📐 Датчик нахилу</option>
+                            <option value="none" data-i18n="filter_sensor_none">🔋 Без датчиків</option>
+                        </select>
+                        <select class="chip filter-select" id="filterMech" aria-label="Mechanism">
+                            <option value="" data-i18n="filter_mech_all">⚙️ Механізм: усі</option>
+                            <option value="wheels" data-i18n="filter_mech_wheels">🛞 Колісний</option>
+                            <option value="walking" data-i18n="filter_mech_walking">🦿 Крокуючий</option>
+                            <option value="gears" data-i18n="filter_mech_gears">⚙️ Шестерні / кран</option>
+                            <option value="wings" data-i18n="filter_mech_wings">🪽 Крила / гвинт</option>
+                        </select>
+                        <select class="chip filter-select" id="filterDiff" aria-label="Difficulty">
+                            <option value="" data-i18n="filter_diff_all">📶 Складність: усі</option>
+                            <option value="1" data-i18n="filter_diff_1">🟢 Базовий</option>
+                            <option value="2" data-i18n="filter_diff_2">🟡 Середній</option>
+                            <option value="3" data-i18n="filter_diff_3">🔴 Просунутий</option>
+                        </select>
                         <button type="button" class="chip" id="filterUnbuilt" data-filter="unbuilt" data-i18n="filter_unbuilt">⏳ Ще не зібрані</button>
                         <button type="button" class="chip" id="filterRated" data-filter="rated" data-i18n="filter_rated">⭐ Мої оцінені</button>
                         <button type="button" class="chip hidden" id="filterInCat" data-filter="incat" data-i18n="filter_in_cat">📂 Лише в категорії</button>

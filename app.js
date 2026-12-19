@@ -124,6 +124,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = $('themeToggle');
 
   const filterBar = $('filterBar');
+  const filterSensorSel = $('filterSensor');
+  const filterMechSel = $('filterMech');
+  const filterDiffSel = $('filterDiff');
   const filterUnbuiltBtn = $('filterUnbuilt');
   const filterRatedBtn = $('filterRated');
   const filterInCatBtn = $('filterInCat');
@@ -132,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let activeCat = 'home';
   let query = '';
-  const activeFilters = { unbuilt: false, rated: false, inCat: false };
+  const activeFilters = { unbuilt: false, rated: false, inCat: false, sensor: '', mech: '', diff: '' };
 
   // --- SW Update Toast ---
   function showUpdateToast(reg) {
@@ -987,8 +990,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (filterUnbuiltBtn) filterUnbuiltBtn.classList.toggle('active', activeFilters.unbuilt);
     if (filterRatedBtn) filterRatedBtn.classList.toggle('active', activeFilters.rated);
+    if (filterSensorSel) {
+      filterSensorSel.value = activeFilters.sensor;
+      filterSensorSel.classList.toggle('active', Boolean(activeFilters.sensor));
+    }
+    if (filterMechSel) {
+      filterMechSel.value = activeFilters.mech;
+      filterMechSel.classList.toggle('active', Boolean(activeFilters.mech));
+    }
+    if (filterDiffSel) {
+      filterDiffSel.value = activeFilters.diff;
+      filterDiffSel.classList.toggle('active', Boolean(activeFilters.diff));
+    }
 
-    const anyActive = activeFilters.unbuilt || activeFilters.rated || (hasSpecificCat && activeFilters.inCat);
+    const anyActive = activeFilters.unbuilt || activeFilters.rated || activeFilters.sensor || activeFilters.mech || activeFilters.diff || (hasSpecificCat && activeFilters.inCat);
     if (filterResetBtn) filterResetBtn.classList.toggle('hidden', !anyActive);
     if (filterResultCount) filterResultCount.textContent = count + ' ' + t('models_count');
   }
@@ -1004,13 +1019,68 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  if (filterSensorSel) {
+    filterSensorSel.addEventListener('change', () => {
+      activeFilters.sensor = filterSensorSel.value;
+      renderGrid();
+    });
+  }
+  if (filterMechSel) {
+    filterMechSel.addEventListener('change', () => {
+      activeFilters.mech = filterMechSel.value;
+      renderGrid();
+    });
+  }
+  if (filterDiffSel) {
+    filterDiffSel.addEventListener('change', () => {
+      activeFilters.diff = filterDiffSel.value;
+      renderGrid();
+    });
+  }
+
   if (filterResetBtn) {
     filterResetBtn.addEventListener('click', () => {
       activeFilters.unbuilt = false;
       activeFilters.rated = false;
       activeFilters.inCat = false;
+      activeFilters.sensor = '';
+      activeFilters.mech = '';
+      activeFilters.diff = '';
       renderGrid();
     });
+  }
+
+  function getModelFacets(item) {
+    const name = ((item.t && item.t.uk) || '') + ' ' + ((item.t && item.t.en) || '');
+    const lower = name.toLowerCase();
+    const cats = item.ac || [item.c];
+
+    let sensor = 'motion';
+    if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
+      sensor = 'none';
+    } else if (/нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+      sensor = 'tilt';
+    } else if (cats.includes('Міні-моделі') || cats.includes('Рослини')) {
+      sensor = 'none';
+    }
+
+    let mech = 'gears';
+    if (cats.includes('Крокуючі') || /крокуюч|walking|at-at|at-st|павук|spider|кенгуру|динозавр|тиранозавр|зауропод/.test(lower)) {
+      mech = 'walking';
+    } else if (cats.includes('Літаки, вертольоти') || cats.includes('Птахи') || /вертоліт|літак|аероплан|біплан|гідроплан|квадрокоптер|конвертоплан|вентилятор|млин|бабка|муха|бджола|птах|сова|папуга|helicopter|airplane|plane|fan|dragonfly/.test(lower)) {
+      mech = 'wings';
+    } else if (cats.includes('Автомобілі, мотоцикли') || cats.includes('Транспорт') || /автомобіль|машин|баггі|джип|мотоцикл|трактор|поїзд|паровоз|експрес|тролейбус|автобус|тягач|самоскид|навантажувач|на колесах|car|buggy|truck|train|tractor|wheels/.test(lower)) {
+      mech = 'wheels';
+    }
+
+    let diff = '2';
+    if (cats.includes('Міні-моделі') || cats.includes('Моделі без смартхаба') || /маленьк|прост|пласк|міні|small|flat|little/.test(lower)) {
+      diff = '1';
+    } else if (cats.includes('Моделі для змагань') || cats.includes('Спецтехніка') || /двомоторн|сортувальник|маніпулятор|баштовий кран|сумо|високий|at-at|twin-motor|crane|sumo|sorting|tall/.test(lower)) {
+      diff = '3';
+    }
+
+    return { sensor, mech, diff };
   }
 
   // Filter
@@ -1031,6 +1101,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (activeFilters.unbuilt && LegoStore.isBuilt(item.p)) return false;
       if (activeFilters.rated && LegoStore.getRating(item.p) <= 0) return false;
+      if (activeFilters.sensor || activeFilters.mech || activeFilters.diff) {
+        const f = getModelFacets(item);
+        if (activeFilters.sensor && f.sensor !== activeFilters.sensor) return false;
+        if (activeFilters.mech && f.mech !== activeFilters.mech) return false;
+        if (activeFilters.diff && f.diff !== activeFilters.diff) return false;
+      }
       return true;
     });
   }
