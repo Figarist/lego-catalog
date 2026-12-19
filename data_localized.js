@@ -8750,3 +8750,7 @@ const LEGO_DATA = [
   "i": "Моделі/інструкції/зображення/snihokhid-298.jpg"
  }
 ];
+
+// Hidden until a PDF is published online: cards whose "p" is not an http(s) link
+// (repo-relative paths are never deployed). Entries stay above so a link can be added later.
+LEGO_DATA.splice(0, LEGO_DATA.length, ...LEGO_DATA.filter(m => /^https?:\/\//i.test(m.p || '')));
