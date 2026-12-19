@@ -5,7 +5,8 @@ const LEGO_DATA = [
    "uk": "AT-AT",
    "en": "AT-AT",
    "ru": "AT-AT",
-   "pl": "AT-AT"
+   "pl": "AT-AT",
+   "ko": "AT-AT"
   },
   "c": "Роботи",
   "ac": [
@@ -21,7 +22,8 @@ const LEGO_DATA = [
    "uk": "AT-ST на широких лапах",
    "en": "AT-ST with Wide Feet",
    "ru": "AT-ST на широких лапах",
-   "pl": "AT-ST na szerokich stopach"
+   "pl": "AT-ST na szerokich stopach",
+   "ko": "넓은 발을 가진 AT-ST"
   },
   "c": "Роботи",
   "ac": [
@@ -37,7 +39,8 @@ const LEGO_DATA = [
    "uk": "R2D2 з куполом",
    "en": "R2D2 with Dome",
    "ru": "R2D2 с куполом",
-   "pl": "R2D2 z kopułą"
+   "pl": "R2D2 z kopułą",
+   "ko": "돔이 있는 R2D2"
   },
   "c": "Роботи",
   "ac": [
@@ -52,7 +55,8 @@ const LEGO_DATA = [
    "uk": "X-wing на підставці",
    "en": "X-wing on a Stand",
    "ru": "X-wing на подставке",
-   "pl": "X-wing na podstawce"
+   "pl": "X-wing na podstawce",
+   "ko": "받침대 위의 X-wing"
   },
   "c": "Космос",
   "ac": [
@@ -67,7 +71,8 @@ const LEGO_DATA = [
    "uk": "Авто-шоу",
    "en": "Auto Show",
    "ru": "Авто-шоу",
-   "pl": "Pokaz samochodowy"
+   "pl": "Pokaz samochodowy",
+   "ko": "오토 쇼"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -82,7 +87,8 @@ const LEGO_DATA = [
    "uk": "Автобус з пасажиром",
    "en": "Bus with Passenger",
    "ru": "Автобус с пассажиром",
-   "pl": "Autobus z pasażerem"
+   "pl": "Autobus z pasażerem",
+   "ko": "승객이 탄 버스"
   },
   "c": "Транспорт",
   "ac": [
@@ -96,9 +102,10 @@ const LEGO_DATA = [
    "uk": "Автовишка",
    "en": "Cherry Picker Truck",
    "ru": "Автовышка",
-   "pl": "Podnośnik koszowy"
+   "pl": "Podnośnik koszowy",
+   "ko": "고소작업차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
    "Нові інструкції",
    "Спецтехніка"
@@ -111,7 +118,8 @@ const LEGO_DATA = [
    "uk": "Автоматичні ворота з машинкою",
    "en": "Automatic Gate with Car",
    "ru": "Автоматические ворота с машинкой",
-   "pl": "Brama automatyczna z autkiem"
+   "pl": "Brama automatyczna z autkiem",
+   "ko": "자동차가 있는 자동 차단기"
   },
   "c": "Механізми",
   "ac": [
@@ -125,7 +133,8 @@ const LEGO_DATA = [
    "uk": "Автомобіль з фігуркою",
    "en": "Car with Minifigure",
    "ru": "Автомобиль с фигуркой",
-   "pl": "Samochód z figurką"
+   "pl": "Samochód z figurką",
+   "ko": "미니피겨가 탄 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -139,7 +148,8 @@ const LEGO_DATA = [
    "uk": "Автомобіль \"Гелік\"",
    "en": "Car \"Gelik\"",
    "ru": "Автомобиль \"Гелик\"",
-   "pl": "Samochód terenowy „Gelik”"
+   "pl": "Samochód terenowy „Gelik”",
+   "ko": "겔릭 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -153,7 +163,8 @@ const LEGO_DATA = [
    "uk": "Автомобіль Тесла",
    "en": "Tesla Car",
    "ru": "Автомобиль Тесла",
-   "pl": "Samochód Tesla"
+   "pl": "Samochód Tesla",
+   "ko": "테슬라 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -167,7 +178,8 @@ const LEGO_DATA = [
    "uk": "Аероплан на підставці",
    "en": "Aeroplane on a Stand",
    "ru": "Аэроплан на подставке",
-   "pl": "Aeroplan na podstawce"
+   "pl": "Aeroplan na podstawce",
+   "ko": "받침대 위의 복엽기"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -181,7 +193,8 @@ const LEGO_DATA = [
    "uk": "Акула",
    "en": "Shark",
    "ru": "Акула",
-   "pl": "Rekin"
+   "pl": "Rekin",
+   "ko": "상어"
   },
   "c": "Тварини",
   "ac": [
@@ -195,7 +208,8 @@ const LEGO_DATA = [
    "uk": "Ангел",
    "en": "Angel",
    "ru": "Ангел",
-   "pl": "Anioł"
+   "pl": "Anioł",
+   "ko": "천사"
   },
   "c": "Механізми",
   "ac": [
@@ -209,7 +223,8 @@ const LEGO_DATA = [
    "uk": "Андроїд з екраном",
    "en": "Android with Screen",
    "ru": "Андроид с экраном",
-   "pl": "Android z ekranem"
+   "pl": "Android z ekranem",
+   "ko": "화면이 있는 안드로이드"
   },
   "c": "Механізми",
   "ac": [
@@ -225,7 +240,8 @@ const LEGO_DATA = [
    "uk": "Анкілозавр",
    "en": "Ankylosaurus",
    "ru": "Анкилозавр",
-   "pl": "Ankylozaur"
+   "pl": "Ankylozaur",
+   "ko": "안킬로사우루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -240,7 +256,8 @@ const LEGO_DATA = [
    "uk": "Анігілятор",
    "en": "Annihilator",
    "ru": "Аннигилятор",
-   "pl": "Anihilator"
+   "pl": "Anihilator",
+   "ko": "어나이얼레이터"
   },
   "c": "Роботи",
   "ac": [
@@ -255,7 +272,8 @@ const LEGO_DATA = [
    "uk": "Артроплевра",
    "en": "Arthropleura",
    "ru": "Артроплевра",
-   "pl": "Artropleura"
+   "pl": "Artropleura",
+   "ko": "아르트로플레우라"
   },
   "c": "Динозаври",
   "ac": [
@@ -270,7 +288,8 @@ const LEGO_DATA = [
    "uk": "Маленька бабка",
    "en": "Small Dragonfly",
    "ru": "Маленькая стрекоза",
-   "pl": "Mała ważka"
+   "pl": "Mała ważka",
+   "ko": "작은 잠자리"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -285,7 +304,8 @@ const LEGO_DATA = [
    "uk": "Баггі з очима",
    "en": "Buggy with Eyes",
    "ru": "Багги с глазами",
-   "pl": "Buggy z oczami"
+   "pl": "Buggy z oczami",
+   "ko": "눈이 달린 버기카"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -300,7 +320,8 @@ const LEGO_DATA = [
    "uk": "Плаский банкомат",
    "en": "Flat ATM",
    "ru": "Плоский банкомат",
-   "pl": "Płaski bankomat"
+   "pl": "Płaski bankomat",
+   "ko": "납작한 ATM"
   },
   "c": "Механізми",
   "ac": [
@@ -314,7 +335,8 @@ const LEGO_DATA = [
    "uk": "Баскет-бот",
    "en": "Basketbot",
    "ru": "Баскет-бот",
-   "pl": "Basket-bot"
+   "pl": "Basket-bot",
+   "ko": "바스켓봇"
   },
   "c": "Спорт",
   "ac": [
@@ -328,7 +350,8 @@ const LEGO_DATA = [
    "uk": "Батискаф на тросі",
    "en": "Bathyscaphe on a Cable",
    "ru": "Батискаф на тросе",
-   "pl": "Batyskaf na linie"
+   "pl": "Batyskaf na linie",
+   "ko": "케이블 잠수정"
   },
   "c": "Кораблі",
   "ac": [
@@ -342,7 +365,8 @@ const LEGO_DATA = [
    "uk": "Баштовий кран з вантажем",
    "en": "Tower Crane with Load",
    "ru": "Башенный кран с грузом",
-   "pl": "Żuraw wieżowy z ładunkiem"
+   "pl": "Żuraw wieżowy z ładunkiem",
+   "ko": "짐을 든 타워크레인"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -356,7 +380,8 @@ const LEGO_DATA = [
    "uk": "Бензопила",
    "en": "Chainsaw",
    "ru": "Бензопила",
-   "pl": "Piła łańcuchowa"
+   "pl": "Piła łańcuchowa",
+   "ko": "전기톱"
   },
   "c": "Механізми",
   "ac": [
@@ -370,7 +395,8 @@ const LEGO_DATA = [
    "uk": "Високий бетмобіль",
    "en": "Tall Batmobile",
    "ru": "Высокий бэтмобиль",
-   "pl": "Wysoki Batmobil"
+   "pl": "Wysoki Batmobil",
+   "ko": "높은 배트모빌"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -385,7 +411,8 @@ const LEGO_DATA = [
    "uk": "Бик з кубиків",
    "en": "Brick Bull",
    "ru": "Бык из кубиков",
-   "pl": "Byk z klocków"
+   "pl": "Byk z klocków",
+   "ko": "브릭 황소"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -400,7 +427,8 @@ const LEGO_DATA = [
    "uk": "Богомол на колесах",
    "en": "Praying Mantis on Wheels",
    "ru": "Богомол на колёсах",
-   "pl": "Modliszka na kołach"
+   "pl": "Modliszka na kołach",
+   "ko": "바퀴 달린 사마귀"
   },
   "c": "Комахи",
   "ac": [
@@ -414,7 +442,8 @@ const LEGO_DATA = [
    "uk": "Божевільний смітник",
    "en": "Crazy Trash Can",
    "ru": "Безумная мусорка",
-   "pl": "Szalony kosz na śmieci"
+   "pl": "Szalony kosz na śmieci",
+   "ko": "엉뚱한 쓰레기통"
   },
   "c": "Роботи",
   "ac": [
@@ -428,7 +457,8 @@ const LEGO_DATA = [
    "uk": "Боксер",
    "en": "Boxer",
    "ru": "Боксер",
-   "pl": "Bokser"
+   "pl": "Bokser",
+   "ko": "복서"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -444,7 +474,8 @@ const LEGO_DATA = [
    "uk": "Болотохід",
    "en": "Swamp Buggy",
    "ru": "Болотоход",
-   "pl": "Pojazd bagienny"
+   "pl": "Pojazd bagienny",
+   "ko": "늪지 버기카"
   },
   "c": "Крокуючі",
   "ac": [
@@ -458,7 +489,8 @@ const LEGO_DATA = [
    "uk": "Бормашина",
    "en": "Dental Drill",
    "ru": "Бормашина",
-   "pl": "Wiertarka dentystyczna"
+   "pl": "Wiertarka dentystyczna",
+   "ko": "치과용 드릴"
   },
   "c": "Механізми",
   "ac": [
@@ -472,7 +504,8 @@ const LEGO_DATA = [
    "uk": "Бульдог",
    "en": "Bulldog",
    "ru": "Бульдог",
-   "pl": "Buldog"
+   "pl": "Buldog",
+   "ko": "불독"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -487,7 +520,8 @@ const LEGO_DATA = [
    "uk": "Бій із ведмедем",
    "en": "Fight with a Bear",
    "ru": "Бой с медведем",
-   "pl": "Walka z niedźwiedziem"
+   "pl": "Walka z niedźwiedziem",
+   "ko": "곰과의 대결"
   },
   "c": "Люди",
   "ac": [
@@ -501,7 +535,8 @@ const LEGO_DATA = [
    "uk": "Білка",
    "en": "Squirrel",
    "ru": "Белка",
-   "pl": "Wiewiórka"
+   "pl": "Wiewiórka",
+   "ko": "다람쥐"
   },
   "c": "Механізми",
   "ac": [
@@ -515,7 +550,8 @@ const LEGO_DATA = [
    "uk": "Біплан",
    "en": "Biplane",
    "ru": "Биплан",
-   "pl": "Dwupłatowiec"
+   "pl": "Dwupłatowiec",
+   "ko": "복엽기"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -529,7 +565,8 @@ const LEGO_DATA = [
    "uk": "Важіль",
    "en": "Lever",
    "ru": "Рычаг",
-   "pl": "Dźwignia"
+   "pl": "Dźwignia",
+   "ko": "지레"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -543,7 +580,8 @@ const LEGO_DATA = [
    "uk": "Важільний механізм",
    "en": "Lever Mechanism",
    "ru": "Рычажный механизм",
-   "pl": "Mechanizm dźwigniowy"
+   "pl": "Mechanizm dźwigniowy",
+   "ko": "지레 메커니즘"
   },
   "c": "Механізми",
   "ac": [
@@ -557,7 +595,8 @@ const LEGO_DATA = [
    "uk": "Валентинка",
    "en": "Valentine",
    "ru": "Валентинка",
-   "pl": "Walentynka"
+   "pl": "Walentynka",
+   "ko": "발렌타인"
   },
   "c": "Люди",
   "ac": [
@@ -571,7 +610,8 @@ const LEGO_DATA = [
    "uk": "Валлі з довгими руками",
    "en": "WALL-E with Long Arms",
    "ru": "ВАЛЛ-И с длинными руками",
-   "pl": "WALL-E z długimi ramionami"
+   "pl": "WALL-E z długimi ramionami",
+   "ko": "긴 팔을 가진 월-E"
   },
   "c": "Моделі без смартхаба",
   "ac": [
@@ -586,9 +626,10 @@ const LEGO_DATA = [
    "uk": "Вантажна платформа",
    "en": "Cargo Platform",
    "ru": "Грузовая платформа",
-   "pl": "Platforma ładunkowa"
+   "pl": "Platforma ładunkowa",
+   "ko": "화물 플랫폼"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
    "Нові інструкції",
    "Спецтехніка"
@@ -601,7 +642,8 @@ const LEGO_DATA = [
    "uk": "Вантажний космічний корабель",
    "en": "Cargo Spaceship",
    "ru": "Грузовой космический корабль",
-   "pl": "Towarowy statek kosmiczny"
+   "pl": "Towarowy statek kosmiczny",
+   "ko": "화물 우주선"
   },
   "c": "Космос",
   "ac": [
@@ -616,7 +658,8 @@ const LEGO_DATA = [
    "uk": "Вантажівка-пікап",
    "en": "Pickup Truck",
    "ru": "Грузовик-пикап",
-   "pl": "Ciężarówka pickup"
+   "pl": "Ciężarówka pickup",
+   "ko": "픽업 트럭"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -631,7 +674,8 @@ const LEGO_DATA = [
    "uk": "Ведмідь",
    "en": "Bear",
    "ru": "Медведь",
-   "pl": "Niedźwiedź"
+   "pl": "Niedźwiedź",
+   "ko": "곰"
   },
   "c": "Тварини",
   "ac": [
@@ -645,7 +689,8 @@ const LEGO_DATA = [
    "uk": "Велосипед 3-х колісний",
    "en": "Tricycle",
    "ru": "Трехколесный велосипед",
-   "pl": "Rowerek trójkołowy"
+   "pl": "Rowerek trójkołowy",
+   "ko": "세발자전거"
   },
   "c": "Механізми",
   "ac": [
@@ -660,7 +705,8 @@ const LEGO_DATA = [
    "uk": "Велосипедист на триколісному",
    "en": "Cyclist on a Tricycle",
    "ru": "Велосипедист на трёхколёсном",
-   "pl": "Rowerzysta na trójkołowcu"
+   "pl": "Rowerzysta na trójkołowcu",
+   "ko": "세발자전거를 탄 자전거 선수"
   },
   "c": "Люди",
   "ac": [
@@ -675,7 +721,8 @@ const LEGO_DATA = [
    "uk": "Велосипедисти",
    "en": "Cyclists",
    "ru": "Велосипедисты",
-   "pl": "Rowerzyści"
+   "pl": "Rowerzyści",
+   "ko": "자전거 선수들"
   },
   "c": "Люди",
   "ac": [
@@ -690,7 +737,8 @@ const LEGO_DATA = [
    "uk": "Велотренажер",
    "en": "Exercise Bike",
    "ru": "Велотренажер",
-   "pl": "Rower treningowy"
+   "pl": "Rower treningowy",
+   "ko": "실내 자전거"
   },
   "c": "Спорт",
   "ac": [
@@ -704,7 +752,8 @@ const LEGO_DATA = [
    "uk": "Венерина мухолівка",
    "en": "Venus Flytrap",
    "ru": "Венерина мухоловка",
-   "pl": "Muchołówka"
+   "pl": "Muchołówka",
+   "ko": "파리지옥"
   },
   "c": "Рослини",
   "ac": [
@@ -718,7 +767,8 @@ const LEGO_DATA = [
    "uk": "Вентилятор на хрестовині",
    "en": "Fan on a Cross Stand",
    "ru": "Вентилятор на крестовине",
-   "pl": "Wentylator na krzyżaku"
+   "pl": "Wentylator na krzyżaku",
+   "ko": "십자 받침대 선풍기"
   },
   "c": "Механізми",
   "ac": [
@@ -733,7 +783,8 @@ const LEGO_DATA = [
    "uk": "Вертоліт з білими лопатями",
    "en": "Helicopter with White Blades",
    "ru": "Вертолёт с белыми лопастями",
-   "pl": "Śmigłowiec z białymi łopatami"
+   "pl": "Śmigłowiec z białymi łopatami",
+   "ko": "하얀 날개 헬리콥터"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -751,9 +802,10 @@ const LEGO_DATA = [
    "uk": "Вертоліт КА-32",
    "en": "Ka-32 Helicopter",
    "ru": "Вертолет Ка-32",
-   "pl": "Śmigłowiec Ka-32"
+   "pl": "Śmigłowiec Ka-32",
+   "ko": "Ka-32 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
    "Нові інструкції",
    "Літаки, вертольоти"
@@ -766,7 +818,8 @@ const LEGO_DATA = [
    "uk": "Веселий автопоїзд",
    "en": "Fun Road Train",
    "ru": "Веселый автопоезд",
-   "pl": "Wesoły pociąg drogowy"
+   "pl": "Wesoły pociąg drogowy",
+   "ko": "즐거운 로드 트레인"
   },
   "c": "Транспорт",
   "ac": [
@@ -780,7 +833,8 @@ const LEGO_DATA = [
    "uk": "Веселий робот",
    "en": "Happy Robot",
    "ru": "Веселый робот",
-   "pl": "Wesoły robot"
+   "pl": "Wesoły robot",
+   "ko": "행복한 로봇"
   },
   "c": "Механізми",
   "ac": [
@@ -795,7 +849,8 @@ const LEGO_DATA = [
    "uk": "Вигин",
    "en": "Bend",
    "ru": "Изгиб",
-   "pl": "Zginanie"
+   "pl": "Zginanie",
+   "ko": "구부리기"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -809,7 +864,8 @@ const LEGO_DATA = [
    "uk": "Винищувач",
    "en": "Fighter Jet",
    "ru": "Истребитель",
-   "pl": "Myśliwiec"
+   "pl": "Myśliwiec",
+   "ko": "제트 전투기"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -824,7 +880,8 @@ const LEGO_DATA = [
    "uk": "Воротар з м'ячем",
    "en": "Goalkeeper with Ball",
    "ru": "Вратарь с мячом",
-   "pl": "Bramkarz z piłką"
+   "pl": "Bramkarz z piłką",
+   "ko": "공을 가진 골키퍼"
   },
   "c": "Спорт",
   "ac": [
@@ -838,7 +895,8 @@ const LEGO_DATA = [
    "uk": "Восьминіг",
    "en": "Octopus",
    "ru": "Осьминог",
-   "pl": "Ośmiornica"
+   "pl": "Ośmiornica",
+   "ko": "문어"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -853,7 +911,8 @@ const LEGO_DATA = [
    "uk": "Воїн (сумо)",
    "en": "Sumo Warrior",
    "ru": "Воин (сумо)",
-   "pl": "Wojownik (sumo)"
+   "pl": "Wojownik (sumo)",
+   "ko": "스모 선수"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -867,7 +926,8 @@ const LEGO_DATA = [
    "uk": "Вудка з котушкою",
    "en": "Fishing Rod with Reel",
    "ru": "Удочка с катушкой",
-   "pl": "Wędka z kołowrotkiem"
+   "pl": "Wędka z kołowrotkiem",
+   "ko": "릴이 달린 낚싯대"
   },
   "c": "Механізми",
   "ac": [
@@ -881,7 +941,8 @@ const LEGO_DATA = [
    "uk": "Візок Санти",
    "en": "Santa's Cart",
    "ru": "Тележка Санты",
-   "pl": "Wózek Świętego Mikołaja"
+   "pl": "Wózek Świętego Mikołaja",
+   "ko": "산타의 수레"
   },
   "c": "Новорічні",
   "ac": [
@@ -895,7 +956,8 @@ const LEGO_DATA = [
    "uk": "Вітрильник",
    "en": "Sailboat",
    "ru": "Парусник",
-   "pl": "Żaglowiec"
+   "pl": "Żaglowiec",
+   "ko": "범선"
   },
   "c": "Кораблі",
   "ac": [
@@ -910,7 +972,8 @@ const LEGO_DATA = [
    "uk": "Вітроелектростанція",
    "en": "Wind Turbine",
    "ru": "Ветряная электростанция",
-   "pl": "Elektrownia wiatrowa"
+   "pl": "Elektrownia wiatrowa",
+   "ko": "풍력 터빈"
   },
   "c": "Механізми",
   "ac": [
@@ -925,7 +988,8 @@ const LEGO_DATA = [
    "uk": "Гармата",
    "en": "Cannon",
    "ru": "Пушка",
-   "pl": "Armata"
+   "pl": "Armata",
+   "ko": "대포"
   },
   "c": "Військова техніка",
   "ac": [
@@ -939,7 +1003,8 @@ const LEGO_DATA = [
    "uk": "Геккон",
    "en": "Gecko",
    "ru": "Геккон",
-   "pl": "Gekon"
+   "pl": "Gekon",
+   "ko": "도마뱀붙이"
   },
   "c": "Тварини",
   "ac": [
@@ -953,7 +1018,8 @@ const LEGO_DATA = [
    "uk": "Гладіатор",
    "en": "Gladiator",
    "ru": "Гладиатор",
-   "pl": "Gladiator"
+   "pl": "Gladiator",
+   "ko": "검투사"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -967,7 +1033,8 @@ const LEGO_DATA = [
    "uk": "Годзілла",
    "en": "Godzilla",
    "ru": "Годзилла",
-   "pl": "Godzilla"
+   "pl": "Godzilla",
+   "ko": "고질라"
   },
   "c": "Динозаври",
   "ac": [
@@ -981,7 +1048,8 @@ const LEGO_DATA = [
    "uk": "Голова динозавра",
    "en": "Dinosaur Head",
    "ru": "Голова динозавра",
-   "pl": "Głowa dinozaura"
+   "pl": "Głowa dinozaura",
+   "ko": "공룡 머리"
   },
   "c": "Динозаври",
   "ac": [
@@ -995,7 +1063,8 @@ const LEGO_DATA = [
    "uk": "Гольфіст",
    "en": "Golfer",
    "ru": "Гольфист",
-   "pl": "Golfista"
+   "pl": "Golfista",
+   "ko": "골퍼"
   },
   "c": "Люди",
   "ac": [
@@ -1010,7 +1079,8 @@ const LEGO_DATA = [
    "uk": "Гондола",
    "en": "Gondola",
    "ru": "Гондола",
-   "pl": "Gondola"
+   "pl": "Gondola",
+   "ko": "곤돌라"
   },
   "c": "Кораблі",
   "ac": [
@@ -1024,7 +1094,8 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль з білим кузовом",
    "en": "Race Car with White Body",
    "ru": "Гоночный автомобиль с белым кузовом",
-   "pl": "Samochód wyścigowy z białą karoserią"
+   "pl": "Samochód wyścigowy z białą karoserią",
+   "ko": "하얀 차체 레이싱카"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1039,7 +1110,8 @@ const LEGO_DATA = [
    "uk": "Горила на колесах",
    "en": "Gorilla on Wheels",
    "ru": "Горилла на колёсах",
-   "pl": "Goryl na kołach"
+   "pl": "Goryl na kołach",
+   "ko": "바퀴 달린 고릴라"
   },
   "c": "Тварини",
   "ac": [
@@ -1053,7 +1125,8 @@ const LEGO_DATA = [
    "uk": "Гулівер",
    "en": "Gulliver",
    "ru": "Гулливер",
-   "pl": "Guliwer"
+   "pl": "Guliwer",
+   "ko": "걸리버"
   },
   "c": "Люди",
   "ac": [
@@ -1067,7 +1140,8 @@ const LEGO_DATA = [
    "uk": "Гусениця на колесах",
    "en": "Caterpillar on Wheels",
    "ru": "Гусеница на колёсах",
-   "pl": "Gąsienica na kołach"
+   "pl": "Gąsienica na kołach",
+   "ko": "바퀴 달린 애벌레"
   },
   "c": "Комахи",
   "ac": [
@@ -1082,7 +1156,8 @@ const LEGO_DATA = [
    "uk": "Гідроплан з довгими крилами",
    "en": "Seaplane with Long Wings",
    "ru": "Гидроплан с длинными крыльями",
-   "pl": "Wodnosamolot z długimi skrzydłami"
+   "pl": "Wodnosamolot z długimi skrzydłami",
+   "ko": "긴 날개 수상비행기"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -1096,7 +1171,8 @@ const LEGO_DATA = [
    "uk": "Гімнаст",
    "en": "Gymnast",
    "ru": "Гимнаст",
-   "pl": "Gimnastyk"
+   "pl": "Gimnastyk",
+   "ko": "체조 선수"
   },
   "c": "Спорт",
   "ac": [
@@ -1110,7 +1186,8 @@ const LEGO_DATA = [
    "uk": "Гітара",
    "en": "Guitar",
    "ru": "Гитара",
-   "pl": "Gitara"
+   "pl": "Gitara",
+   "ko": "기타"
   },
   "c": "Механізми",
   "ac": [
@@ -1124,7 +1201,8 @@ const LEGO_DATA = [
    "uk": "Двоголовий дракон",
    "en": "Two-Headed Dragon",
    "ru": "Двуглавый дракон",
-   "pl": "Dwugłowy smok"
+   "pl": "Dwugłowy smok",
+   "ko": "쌍두 드래곤"
   },
   "c": "Тварини",
   "ac": [
@@ -1138,7 +1216,8 @@ const LEGO_DATA = [
    "uk": "Двомоторна платформа",
    "en": "Twin-Motor Platform",
    "ru": "Двухмоторная платформа",
-   "pl": "Platforma dwusilnikowa"
+   "pl": "Platforma dwusilnikowa",
+   "ko": "트윈 모터 플랫폼"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -1152,7 +1231,8 @@ const LEGO_DATA = [
    "uk": "Двомоторний робот",
    "en": "Twin-Motor Robot",
    "ru": "Двухмоторный робот",
-   "pl": "Robot dwusilnikowy"
+   "pl": "Robot dwusilnikowy",
+   "ko": "트윈 모터 로봇"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -1166,7 +1246,8 @@ const LEGO_DATA = [
    "uk": "Двохвинтовий вертоліт",
    "en": "Twin-Rotor Helicopter",
    "ru": "Двухвинтовой вертолет",
-   "pl": "Śmigłowiec dwuwirnikowy"
+   "pl": "Śmigłowiec dwuwirnikowy",
+   "ko": "쌍발 로터 헬리콥터"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -1180,7 +1261,8 @@ const LEGO_DATA = [
    "uk": "Закритий джип",
    "en": "Closed Jeep",
    "ru": "Закрытый джип",
-   "pl": "Zamknięty jeep"
+   "pl": "Zamknięty jeep",
+   "ko": "밀폐형 지프"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1196,7 +1278,8 @@ const LEGO_DATA = [
    "uk": "Джойстик",
    "en": "Joystick",
    "ru": "Джойстик",
-   "pl": "Joystick"
+   "pl": "Joystick",
+   "ko": "조이스틱"
   },
   "c": "Механізми",
   "ac": [
@@ -1211,7 +1294,8 @@ const LEGO_DATA = [
    "uk": "Джойстик управління",
    "en": "Control Joystick",
    "ru": "Джойстик управления",
-   "pl": "Joystick sterujący"
+   "pl": "Joystick sterujący",
+   "ko": "제어 조이스틱"
   },
   "c": "Космос",
   "ac": [
@@ -1227,7 +1311,8 @@ const LEGO_DATA = [
    "uk": "Дзига",
    "en": "Spinning Top",
    "ru": "Юла",
-   "pl": "Bączek"
+   "pl": "Bączek",
+   "ko": "팽이"
   },
   "c": "Механізми",
   "ac": [
@@ -1241,7 +1326,8 @@ const LEGO_DATA = [
    "uk": "Динозавр",
    "en": "Dinosaur",
    "ru": "Динозавр",
-   "pl": "Dinozaur"
+   "pl": "Dinozaur",
+   "ko": "공룡"
   },
   "c": "Динозаври",
   "ac": [
@@ -1255,7 +1341,8 @@ const LEGO_DATA = [
    "uk": "Диригент",
    "en": "Conductor",
    "ru": "Дирижер",
-   "pl": "Dyrygent"
+   "pl": "Dyrygent",
+   "ko": "지휘자"
   },
   "c": "Люди",
   "ac": [
@@ -1269,7 +1356,8 @@ const LEGO_DATA = [
    "uk": "Дослідницький супутник",
    "en": "Research Satellite",
    "ru": "Исследовательский спутник",
-   "pl": "Satelita badawczy"
+   "pl": "Satelita badawczy",
+   "ko": "탐사 위성"
   },
   "c": "Космос",
   "ac": [
@@ -1284,7 +1372,8 @@ const LEGO_DATA = [
    "uk": "Драгстер",
    "en": "Dragster",
    "ru": "Драгстер",
-   "pl": "Dragster"
+   "pl": "Dragster",
+   "ko": "드래그스터"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1298,7 +1387,8 @@ const LEGO_DATA = [
    "uk": "Дракон на підставці",
    "en": "Dragon on a Stand",
    "ru": "Дракон на подставке",
-   "pl": "Smok na podstawce"
+   "pl": "Smok na podstawce",
+   "ko": "받침대 위의 드래곤"
   },
   "c": "Тварини",
   "ac": [
@@ -1312,7 +1402,8 @@ const LEGO_DATA = [
    "uk": "Дракоша",
    "en": "Little Dragon",
    "ru": "Дракоша",
-   "pl": "Mały smok"
+   "pl": "Mały smok",
+   "ko": "작은 드래곤"
   },
   "c": "Тварини",
   "ac": [
@@ -1326,7 +1417,8 @@ const LEGO_DATA = [
    "uk": "Дройдека",
    "en": "Droideka",
    "ru": "Дроидека",
-   "pl": "Droideka"
+   "pl": "Droideka",
+   "ko": "드로이데카"
   },
   "c": "Роботи",
   "ac": [
@@ -1341,7 +1433,8 @@ const LEGO_DATA = [
    "uk": "Діметродон",
    "en": "Dimetrodon",
    "ru": "Диметродон",
-   "pl": "Dimetrodon"
+   "pl": "Dimetrodon",
+   "ko": "디메트로돈"
   },
   "c": "Динозаври",
   "ac": [
@@ -1355,7 +1448,8 @@ const LEGO_DATA = [
    "uk": "Евакуатор",
    "en": "Tow Truck",
    "ru": "Эвакуатор",
-   "pl": "Laweta"
+   "pl": "Laweta",
+   "ko": "견인차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1370,7 +1464,8 @@ const LEGO_DATA = [
    "uk": "Екскаватор",
    "en": "Excavator",
    "ru": "Экскаватор",
-   "pl": "Koparka"
+   "pl": "Koparka",
+   "ko": "굴착기"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -1384,7 +1479,8 @@ const LEGO_DATA = [
    "uk": "Пласка жаба",
    "en": "Flat Frog",
    "ru": "Плоская жаба",
-   "pl": "Płaska żaba"
+   "pl": "Płaska żaba",
+   "ko": "납작한 개구리"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -1399,9 +1495,10 @@ const LEGO_DATA = [
    "uk": "Жабеня",
    "en": "Froglet",
    "ru": "Лягушонок",
-   "pl": "Żabka"
+   "pl": "Żabka",
+   "ko": "아기 개구리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
    "Нові інструкції",
    "Тварини"
@@ -1428,7 +1525,8 @@ const LEGO_DATA = [
    "uk": "Жаби",
    "en": "Frogs",
    "ru": "Жабы",
-   "pl": "Żaby"
+   "pl": "Żaby",
+   "ko": "개구리들"
   },
   "c": "Тварини",
   "ac": [
@@ -1442,7 +1540,8 @@ const LEGO_DATA = [
    "uk": "Жираф",
    "en": "Giraffe",
    "ru": "Жираф",
-   "pl": "Żyrafa"
+   "pl": "Żyrafa",
+   "ko": "기린"
   },
   "c": "Тварини",
   "ac": [
@@ -1456,7 +1555,8 @@ const LEGO_DATA = [
    "uk": "Жук",
    "en": "Beetle",
    "ru": "Жук",
-   "pl": "Chrząszcz"
+   "pl": "Chrząszcz",
+   "ko": "딱정벌레"
   },
   "c": "Комахи",
   "ac": [
@@ -1470,7 +1570,8 @@ const LEGO_DATA = [
    "uk": "Заварник чаю",
    "en": "Teapot",
    "ru": "Заварочный чайник",
-   "pl": "Zaparzacz do herbaty"
+   "pl": "Zaparzacz do herbaty",
+   "ko": "주전자"
   },
   "c": "Механізми",
   "ac": [
@@ -1484,7 +1585,8 @@ const LEGO_DATA = [
    "uk": "Залізна людина",
    "en": "Iron Man",
    "ru": "Железный человек",
-   "pl": "Iron Man"
+   "pl": "Iron Man",
+   "ko": "아이언맨"
   },
   "c": "Роботи",
   "ac": [
@@ -1498,7 +1600,8 @@ const LEGO_DATA = [
    "uk": "Залізничний навантажувач",
    "en": "Railway Loader",
    "ru": "Железнодорожный погрузчик",
-   "pl": "Ładowarka kolejowa"
+   "pl": "Ładowarka kolejowa",
+   "ko": "철도 로더"
   },
   "c": "Механізми",
   "ac": [
@@ -1512,7 +1615,8 @@ const LEGO_DATA = [
    "uk": "Зауропод з довгою шиєю",
    "en": "Sauropod with Long Neck",
    "ru": "Завропод с длинной шеей",
-   "pl": "Zauropod z długą szyją"
+   "pl": "Zauropod z długą szyją",
+   "ko": "긴 목 용각류"
   },
   "c": "Динозаври",
   "ac": [
@@ -1540,7 +1644,8 @@ const LEGO_DATA = [
    "uk": "Захоплення",
    "en": "Capture",
    "ru": "Захват",
-   "pl": "Chwytanie"
+   "pl": "Chwytanie",
+   "ko": "포획 장치"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -1554,9 +1659,10 @@ const LEGO_DATA = [
    "uk": "Заєць з помаранчевими вухами",
    "en": "Hare with Orange Ears",
    "ru": "Заяц с оранжевыми ушами",
-   "pl": "Zając z pomarańczowymi uszami"
+   "pl": "Zając z pomarańczowymi uszami",
+   "ko": "주황색 귀를 가진 토끼"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
    "Нові інструкції",
    "Тварини"
@@ -1569,7 +1675,8 @@ const LEGO_DATA = [
    "uk": "Заєць із молотком",
    "en": "Hare with a Hammer",
    "ru": "Заяц с молотком",
-   "pl": "Zając z młotkiem"
+   "pl": "Zając z młotkiem",
+   "ko": "망치를 든 토끼"
   },
   "c": "Тварини",
   "ac": [
@@ -1583,7 +1690,8 @@ const LEGO_DATA = [
    "uk": "Збиральна машина зі щіткою",
    "en": "Street Sweeper with Brush",
    "ru": "Уборочная машина со щёткой",
-   "pl": "Zamiatarka uliczna ze szczotką"
+   "pl": "Zamiatarka uliczna ze szczotką",
+   "ko": "브러시가 달린 청소차"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -1611,7 +1719,8 @@ const LEGO_DATA = [
    "uk": "Землемірка",
    "en": "Inchworm",
    "ru": "Гусеница-землемер",
-   "pl": "Gąsienica miernikowiec"
+   "pl": "Gąsienica miernikowiec",
+   "ko": "자벌레"
   },
   "c": "Комахи",
   "ac": [
@@ -1626,7 +1735,8 @@ const LEGO_DATA = [
    "uk": "Землетрус",
    "en": "Earthquake",
    "ru": "Землетрясение",
-   "pl": "Trzęsienie ziemi"
+   "pl": "Trzęsienie ziemi",
+   "ko": "지진 시뮬레이터"
   },
   "c": "Механізми",
   "ac": [
@@ -1641,7 +1751,8 @@ const LEGO_DATA = [
    "uk": "ЗигЗаг",
    "en": "ZigZag",
    "ru": "ЗигЗаг",
-   "pl": "Zygzak"
+   "pl": "Zygzak",
+   "ko": "지그재그"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -1655,7 +1766,8 @@ const LEGO_DATA = [
    "uk": "Зимовий дослідник",
    "en": "Winter Explorer",
    "ru": "Зимний исследователь",
-   "pl": "Zimowy badacz"
+   "pl": "Zimowy badacz",
+   "ko": "겨울 탐험가"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -1669,7 +1781,8 @@ const LEGO_DATA = [
    "uk": "Змія з довгим хвостом",
    "en": "Snake with Long Tail",
    "ru": "Змея с длинным хвостом",
-   "pl": "Wąż z długim ogonem"
+   "pl": "Wąż z długim ogonem",
+   "ko": "긴 꼬리 뱀"
   },
   "c": "Тварини",
   "ac": [
@@ -1683,7 +1796,8 @@ const LEGO_DATA = [
    "uk": "Кабріолет",
    "en": "Convertible",
    "ru": "Кабриолет",
-   "pl": "Kabriolet"
+   "pl": "Kabriolet",
+   "ko": "컨버터블"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -1698,7 +1812,8 @@ const LEGO_DATA = [
    "uk": "Какаду",
    "en": "Cockatoo",
    "ru": "Какаду",
-   "pl": "Kakadu"
+   "pl": "Kakadu",
+   "ko": "코카투 앵무새"
   },
   "c": "Птахи",
   "ac": [
@@ -1712,7 +1827,8 @@ const LEGO_DATA = [
    "uk": "Канатна дорога зі станцією",
    "en": "Cable Car with Station",
    "ru": "Канатная дорога со станцией",
-   "pl": "Kolejka linowa ze stacją"
+   "pl": "Kolejka linowa ze stacją",
+   "ko": "역이 있는 케이블카"
   },
   "c": "Механізми",
   "ac": [
@@ -1727,7 +1843,8 @@ const LEGO_DATA = [
    "uk": "Карлсон",
    "en": "Karlsson",
    "ru": "Карлсон",
-   "pl": "Karlsson"
+   "pl": "Karlsson",
+   "ko": "칼슨"
   },
   "c": "Люди",
   "ac": [
@@ -1741,7 +1858,8 @@ const LEGO_DATA = [
    "uk": "Карусель з кабінками",
    "en": "Carousel with Seats",
    "ru": "Карусель с кабинками",
-   "pl": "Karuzela z wagonikami"
+   "pl": "Karuzela z wagonikami",
+   "ko": "좌석이 있는 회전목마"
   },
   "c": "Механізми",
   "ac": [
@@ -1756,7 +1874,8 @@ const LEGO_DATA = [
    "uk": "Карусель \"Вітерець\"",
    "en": "Carousel \"Breeze\"",
    "ru": "Карусель \"Ветерок\"",
-   "pl": "Karuzela „Wiaterek”"
+   "pl": "Karuzela „Wiaterek”",
+   "ko": "산들바람 회전목마"
   },
   "c": "Механізми",
   "ac": [
@@ -1771,7 +1890,8 @@ const LEGO_DATA = [
    "uk": "Пласка каса",
    "en": "Flat Cash Register",
    "ru": "Плоская касса",
-   "pl": "Płaska kasa fiskalna"
+   "pl": "Płaska kasa fiskalna",
+   "ko": "납작한 계산대"
   },
   "c": "Механізми",
   "ac": [
@@ -1785,7 +1905,8 @@ const LEGO_DATA = [
    "uk": "Катамаран-дослідник",
    "en": "Research Catamaran",
    "ru": "Катамаран-исследователь",
-   "pl": "Katamaran badawczy"
+   "pl": "Katamaran badawczy",
+   "ko": "탐사 쌍동선"
   },
   "c": "Кораблі",
   "ac": [
@@ -1800,7 +1921,8 @@ const LEGO_DATA = [
    "uk": "Катапульта на рейці",
    "en": "Catapult on a Rail",
    "ru": "Катапульта на рейке",
-   "pl": "Katapulta na szynie"
+   "pl": "Katapulta na szynie",
+   "ko": "레일 위 투석기"
   },
   "c": "Механізми",
   "ac": [
@@ -1815,7 +1937,8 @@ const LEGO_DATA = [
    "uk": "Катапульта для птахів",
    "en": "Bird Catapult",
    "ru": "Катапульта для птиц",
-   "pl": "Katapulta dla ptaków"
+   "pl": "Katapulta dla ptaków",
+   "ko": "새 투석기"
   },
   "c": "Механізми",
   "ac": [
@@ -1830,7 +1953,8 @@ const LEGO_DATA = [
    "uk": "Катер з кабіною",
    "en": "Motorboat with Cabin",
    "ru": "Катер с кабиной",
-   "pl": "Motorówka z kabiną"
+   "pl": "Motorówka z kabiną",
+   "ko": "선실이 있는 모터보트"
   },
   "c": "Кораблі",
   "ac": [
@@ -1844,7 +1968,8 @@ const LEGO_DATA = [
    "uk": "Катюша",
    "en": "Katyusha",
    "ru": "Катюша",
-   "pl": "Katiusza"
+   "pl": "Katiusza",
+   "ko": "카튜샤"
   },
   "c": "Військова техніка",
   "ac": [
@@ -1858,7 +1983,8 @@ const LEGO_DATA = [
    "uk": "Качка з кубиків",
    "en": "Brick Duck",
    "ru": "Утка из кубиков",
-   "pl": "Kaczka z klocków"
+   "pl": "Kaczka z klocków",
+   "ko": "브릭 오리"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -1873,7 +1999,8 @@ const LEGO_DATA = [
    "uk": "Качка, що повертається, качка",
    "en": "Turning Duck",
    "ru": "Поворачивающаяся утка",
-   "pl": "Obracająca się kaczka"
+   "pl": "Obracająca się kaczka",
+   "ko": "방향을 바꾸는 오리"
   },
   "c": "Птахи",
   "ac": [
@@ -1887,7 +2014,8 @@ const LEGO_DATA = [
    "uk": "Квадрокоптер",
    "en": "Quadcopter",
    "ru": "Квадрокоптер",
-   "pl": "Kwadrokopter"
+   "pl": "Kwadrokopter",
+   "ko": "쿼드콥터"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -1901,7 +2029,8 @@ const LEGO_DATA = [
    "uk": "Квітка",
    "en": "Flower",
    "ru": "Цветок",
-   "pl": "Kwiat"
+   "pl": "Kwiat",
+   "ko": "꽃"
   },
   "c": "Рослини",
   "ac": [
@@ -1915,7 +2044,8 @@ const LEGO_DATA = [
    "uk": "Квітка та бджола",
    "en": "Flower and Bee",
    "ru": "Цветок и пчела",
-   "pl": "Kwiat i pszczoła"
+   "pl": "Kwiat i pszczoła",
+   "ko": "꽃과 벌"
   },
   "c": "Комахи",
   "ac": [
@@ -1945,9 +2075,10 @@ const LEGO_DATA = [
    "uk": "Кенгуру",
    "en": "Kangaroo",
    "ru": "Кенгуру",
-   "pl": "Kangur"
+   "pl": "Kangur",
+   "ko": "캥거루"
   },
-  "c": "Нові інструкції",
+  "c": "Крокуючі",
   "ac": [
    "Нові інструкції",
    "Крокуючі",
@@ -1975,7 +2106,8 @@ const LEGO_DATA = [
    "uk": "Ковалі",
    "en": "Blacksmiths",
    "ru": "Кузнецы",
-   "pl": "Kowale"
+   "pl": "Kowale",
+   "ko": "대장장이들"
   },
   "c": "Люди",
   "ac": [
@@ -1989,7 +2121,8 @@ const LEGO_DATA = [
    "uk": "Ковзанка",
    "en": "Skating Rink",
    "ru": "Каток",
-   "pl": "Lodowisko"
+   "pl": "Lodowisko",
+   "ko": "스케이트장"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -2003,7 +2136,8 @@ const LEGO_DATA = [
    "uk": "Коди з датчиком нахилу",
    "en": "Kodi with Tilt Sensor",
    "ru": "Коди с датчиком наклона",
-   "pl": "Kodi z czujnikiem przechylenia"
+   "pl": "Kodi z czujnikiem przechylenia",
+   "ko": "기울기 센서가 달린 코디"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2017,7 +2151,8 @@ const LEGO_DATA = [
    "uk": "Коди з датчиком руху",
    "en": "Kodi with Motion Sensor",
    "ru": "Коди с датчиком движения",
-   "pl": "Kodi z czujnikiem ruchu"
+   "pl": "Kodi z czujnikiem ruchu",
+   "ko": "모션 센서가 달린 코디"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2031,7 +2166,8 @@ const LEGO_DATA = [
    "uk": "Коді",
    "en": "Kodi",
    "ru": "Коди",
-   "pl": "Kodi"
+   "pl": "Kodi",
+   "ko": "코디"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2073,7 +2209,8 @@ const LEGO_DATA = [
    "uk": "Коливання",
    "en": "Oscillation",
    "ru": "Колебания",
-   "pl": "Kołysanie"
+   "pl": "Kołysanie",
+   "ko": "진동 메커니즘"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2087,7 +2224,8 @@ const LEGO_DATA = [
    "uk": "Комар",
    "en": "Mosquito",
    "ru": "Комар",
-   "pl": "Komar"
+   "pl": "Komar",
+   "ko": "모기"
   },
   "c": "Комахи",
   "ac": [
@@ -2101,7 +2239,8 @@ const LEGO_DATA = [
    "uk": "Комбайн з бункером",
    "en": "Combine Harvester with Hopper",
    "ru": "Комбайн с бункером",
-   "pl": "Kombajn ze zbiornikiem"
+   "pl": "Kombajn ze zbiornikiem",
+   "ko": "호퍼가 달린 콤바인"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -2115,9 +2254,10 @@ const LEGO_DATA = [
    "uk": "Маленький конвертоплан",
    "en": "Small Tiltrotor",
    "ru": "Маленький конвертоплан",
-   "pl": "Mały przemiennopłat"
+   "pl": "Mały przemiennopłat",
+   "ko": "작은 틸트로터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
    "Літаки, вертольоти",
    "Нові інструкції"
@@ -2130,7 +2270,8 @@ const LEGO_DATA = [
    "uk": "Конвеєр",
    "en": "Conveyor",
    "ru": "Конвейер",
-   "pl": "Przenośnik taśmowy"
+   "pl": "Przenośnik taśmowy",
+   "ko": "컨베이어"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2144,7 +2285,8 @@ const LEGO_DATA = [
    "uk": "Коник",
    "en": "Grasshopper",
    "ru": "Кузнечик",
-   "pl": "Konik polny"
+   "pl": "Konik polny",
+   "ko": "메뚜기"
   },
   "c": "Комахи",
   "ac": [
@@ -2158,7 +2300,8 @@ const LEGO_DATA = [
    "uk": "Контейнерний навантажувач",
    "en": "Container Loader",
    "ru": "Контейнерный погрузчик",
-   "pl": "Wózek kontenerowy"
+   "pl": "Wózek kontenerowy",
+   "ko": "컨테이너 로더"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -2172,7 +2315,8 @@ const LEGO_DATA = [
    "uk": "Конячка",
    "en": "Little Horse",
    "ru": "Лошадка",
-   "pl": "Konik"
+   "pl": "Konik",
+   "ko": "작은 말"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -2187,7 +2331,8 @@ const LEGO_DATA = [
    "uk": "Конячка з візком",
    "en": "Horse and Cart",
    "ru": "Лошадка с тележкой",
-   "pl": "Konik z wózkiem"
+   "pl": "Konik z wózkiem",
+   "ko": "말과 마차"
   },
   "c": "Тварини",
   "ac": [
@@ -2201,7 +2346,8 @@ const LEGO_DATA = [
    "uk": "Корабель із щоглами",
    "en": "Ship with Masts",
    "ru": "Корабль с мачтами",
-   "pl": "Statek z masztami"
+   "pl": "Statek z masztami",
+   "ko": "돛대가 있는 배"
   },
   "c": "Кораблі",
   "ac": [
@@ -2216,7 +2362,8 @@ const LEGO_DATA = [
    "uk": "Корабель у шторм",
    "en": "Ship in a Storm",
    "ru": "Корабль в шторм",
-   "pl": "Statek podczas sztormu"
+   "pl": "Statek podczas sztormu",
+   "ko": "폭풍 속의 배"
   },
   "c": "Кораблі",
   "ac": [
@@ -2230,7 +2377,8 @@ const LEGO_DATA = [
    "uk": "Кораблик на хвилях",
    "en": "Boat on the Waves",
    "ru": "Кораблик на волнах",
-   "pl": "Stateczek na falach"
+   "pl": "Stateczek na falach",
+   "ko": "파도 위의 보트"
   },
   "c": "Кораблі",
   "ac": [
@@ -2245,7 +2393,8 @@ const LEGO_DATA = [
    "uk": "Коробка передач",
    "en": "Gearbox",
    "ru": "Коробка передач",
-   "pl": "Skrzynia biegów"
+   "pl": "Skrzynia biegów",
+   "ko": "기어박스"
   },
   "c": "Механізми",
   "ac": [
@@ -2259,7 +2408,8 @@ const LEGO_DATA = [
    "uk": "Космічний ліфт",
    "en": "Space Elevator",
    "ru": "Космический лифт",
-   "pl": "Winda kosmiczna"
+   "pl": "Winda kosmiczna",
+   "ko": "우주 엘리베이터"
   },
   "c": "Космос",
   "ac": [
@@ -2275,7 +2425,8 @@ const LEGO_DATA = [
    "uk": "Космодром",
    "en": "Spaceport",
    "ru": "Космодром",
-   "pl": "Kosmodrom"
+   "pl": "Kosmodrom",
+   "ko": "우주공항"
   },
   "c": "Космос",
   "ac": [
@@ -2290,7 +2441,8 @@ const LEGO_DATA = [
    "uk": "Космонавт",
    "en": "Astronaut",
    "ru": "Космонавт",
-   "pl": "Astronauta"
+   "pl": "Astronauta",
+   "ko": "우주비행사"
   },
   "c": "Космос",
   "ac": [
@@ -2304,7 +2456,8 @@ const LEGO_DATA = [
    "uk": "Космічний бій",
    "en": "Space Battle",
    "ru": "Космический бой",
-   "pl": "Bitwa kosmiczna"
+   "pl": "Bitwa kosmiczna",
+   "ko": "우주 전투"
   },
   "c": "Космос",
   "ac": [
@@ -2332,7 +2485,8 @@ const LEGO_DATA = [
    "uk": "Космічні перегони",
    "en": "Space Race",
    "ru": "Космические гонки",
-   "pl": "Wyścig kosmiczny"
+   "pl": "Wyścig kosmiczny",
+   "ko": "우주 경주"
   },
   "c": "Космос",
   "ac": [
@@ -2347,7 +2501,8 @@ const LEGO_DATA = [
    "uk": "Котушка",
    "en": "Spool",
    "ru": "Катушка",
-   "pl": "Szpula"
+   "pl": "Szpula",
+   "ko": "실패"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2361,7 +2516,8 @@ const LEGO_DATA = [
    "uk": "КПП",
    "en": "Checkpoint",
    "ru": "КПП",
-   "pl": "Punkt kontrolny"
+   "pl": "Punkt kontrolny",
+   "ko": "체크포인트"
   },
   "c": "Механізми",
   "ac": [
@@ -2375,7 +2531,8 @@ const LEGO_DATA = [
    "uk": "Краб",
    "en": "Crab",
    "ru": "Краб",
-   "pl": "Krab"
+   "pl": "Krab",
+   "ko": "게"
   },
   "c": "Тварини",
   "ac": [
@@ -2389,7 +2546,8 @@ const LEGO_DATA = [
    "uk": "Крокодил з кубиків",
    "en": "Brick Crocodile",
    "ru": "Крокодил из кубиков",
-   "pl": "Krokodyl z klocków"
+   "pl": "Krokodyl z klocków",
+   "ko": "브릭 악어"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -2404,7 +2562,8 @@ const LEGO_DATA = [
    "uk": "Крокуюча людина",
    "en": "Walking Man",
    "ru": "Шагающий человек",
-   "pl": "Kroczący człowiek"
+   "pl": "Kroczący człowiek",
+   "ko": "걷는 사람"
   },
   "c": "Люди",
   "ac": [
@@ -2419,7 +2578,8 @@ const LEGO_DATA = [
    "uk": "Крокуюча істота",
    "en": "Walking Creature",
    "ru": "Шагающее существо",
-   "pl": "Krocząca istota"
+   "pl": "Krocząca istota",
+   "ko": "걷는 생명체"
   },
   "c": "Крокуючі",
   "ac": [
@@ -2433,9 +2593,10 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот з очима на стеблинах",
    "en": "Walking Robot with Stalk Eyes",
    "ru": "Шагающий робот с глазами на стебельках",
-   "pl": "Kroczący robot z oczami na szypułkach"
+   "pl": "Kroczący robot z oczami na szypułkach",
+   "ko": "줄기 눈을 가진 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Крокуючі",
   "ac": [
    "Крокуючі",
    "Нові інструкції",
@@ -2449,7 +2610,8 @@ const LEGO_DATA = [
    "uk": "Кріпер",
    "en": "Creeper",
    "ru": "Крипер",
-   "pl": "Creeper"
+   "pl": "Creeper",
+   "ko": "크리퍼"
   },
   "c": "Механізми",
   "ac": [
@@ -2463,7 +2625,8 @@ const LEGO_DATA = [
    "uk": "Культиватор",
    "en": "Cultivator",
    "ru": "Культиватор",
-   "pl": "Kultywator"
+   "pl": "Kultywator",
+   "ko": "경운기"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -2477,7 +2640,8 @@ const LEGO_DATA = [
    "uk": "Кухар",
    "en": "Chef",
    "ru": "Повар",
-   "pl": "Kucharz"
+   "pl": "Kucharz",
+   "ko": "요리사"
   },
   "c": "Люди",
   "ac": [
@@ -2491,7 +2655,8 @@ const LEGO_DATA = [
    "uk": "Кінг-Конг",
    "en": "King Kong",
    "ru": "Кинг-Конг",
-   "pl": "King Kong"
+   "pl": "King Kong",
+   "ko": "킹콩"
   },
   "c": "Тварини",
   "ac": [
@@ -2505,7 +2670,8 @@ const LEGO_DATA = [
    "uk": "Кінь на платформі",
    "en": "Horse on a Platform",
    "ru": "Конь на платформе",
-   "pl": "Koń na platformie"
+   "pl": "Koń na platformie",
+   "ko": "플랫폼 위의 말"
   },
   "c": "Тварини",
   "ac": [
@@ -2519,9 +2685,10 @@ const LEGO_DATA = [
    "uk": "Кіт, що грається",
    "en": "Playing Cat",
    "ru": "Играющий кот",
-   "pl": "Bawiący się kot"
+   "pl": "Bawiący się kot",
+   "ko": "노는 고양이"
   },
-  "c": "Нові інструкції",
+  "c": "Крокуючі",
   "ac": [
    "Крокуючі",
    "Нові інструкції",
@@ -2535,9 +2702,10 @@ const LEGO_DATA = [
    "uk": "Кіт на високому велосипеді",
    "en": "Cat on a Tall Bicycle",
    "ru": "Кот на высоком велосипеде",
-   "pl": "Kot na wysokim rowerze"
+   "pl": "Kot na wysokim rowerze",
+   "ko": "높은 자전거를 탄 고양이"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
    "Нові інструкції",
    "Спорт",
@@ -2551,7 +2719,8 @@ const LEGO_DATA = [
    "uk": "Кіт та миша",
    "en": "Cat and Mouse",
    "ru": "Кот и мышь",
-   "pl": "Kot i mysz"
+   "pl": "Kot i mysz",
+   "ko": "고양이와 쥐"
   },
   "c": "Тварини",
   "ac": [
@@ -2565,7 +2734,8 @@ const LEGO_DATA = [
    "uk": "Кіт та мишка",
    "en": "Cat and Little Mouse",
    "ru": "Кот и мышка",
-   "pl": "Kot i myszka"
+   "pl": "Kot i myszka",
+   "ko": "고양이와 작은 쥐"
   },
   "c": "Тварини",
   "ac": [
@@ -2579,7 +2749,8 @@ const LEGO_DATA = [
    "uk": "Лев",
    "en": "Lion",
    "ru": "Лев",
-   "pl": "Lew"
+   "pl": "Lew",
+   "ko": "사자"
   },
   "c": "Тварини",
   "ac": [
@@ -2593,7 +2764,8 @@ const LEGO_DATA = [
    "uk": "Кажан",
    "en": "Bat",
    "ru": "Летучая мышь",
-   "pl": "Nietoperz"
+   "pl": "Nietoperz",
+   "ko": "박쥐"
   },
   "c": "Тварини",
   "ac": [
@@ -2607,7 +2779,8 @@ const LEGO_DATA = [
    "uk": "Лижник на підставці",
    "en": "Skier on a Stand",
    "ru": "Лыжник на подставке",
-   "pl": "Narciarz na podstawce"
+   "pl": "Narciarz na podstawce",
+   "ko": "받침대 위의 스키 선수"
   },
   "c": "Люди",
   "ac": [
@@ -2622,7 +2795,8 @@ const LEGO_DATA = [
    "uk": "Лижник Санта",
    "en": "Skiing Santa",
    "ru": "Санта-лыжник",
-   "pl": "Mikołaj na nartach"
+   "pl": "Mikołaj na nartach",
+   "ko": "스키 타는 산타"
   },
   "c": "Новорічні",
   "ac": [
@@ -2636,7 +2810,8 @@ const LEGO_DATA = [
    "uk": "Лисиця",
    "en": "Fox",
    "ru": "Лиса",
-   "pl": "Lis"
+   "pl": "Lis",
+   "ko": "여우"
   },
   "c": "Тварини",
   "ac": [
@@ -2650,7 +2825,8 @@ const LEGO_DATA = [
    "uk": "Лицар на коні",
    "en": "Knight on Horseback",
    "ru": "Рыцарь на коне",
-   "pl": "Rycerz na koniu"
+   "pl": "Rycerz na koniu",
+   "ko": "말 탄 기사"
   },
   "c": "Люди",
   "ac": [
@@ -2664,7 +2840,8 @@ const LEGO_DATA = [
    "uk": "Лицарський турнір",
    "en": "Knights' Tournament",
    "ru": "Рыцарский турнир",
-   "pl": "Turniej rycerski"
+   "pl": "Turniej rycerski",
+   "ko": "기사 토너먼트"
   },
   "c": "Люди",
   "ac": [
@@ -2678,7 +2855,8 @@ const LEGO_DATA = [
    "uk": "Локатор",
    "en": "Locator",
    "ru": "Локатор",
-   "pl": "Radar lokalizacyjny"
+   "pl": "Radar lokalizacyjny",
+   "ko": "탐지기"
   },
   "c": "Космос",
   "ac": [
@@ -2693,7 +2871,8 @@ const LEGO_DATA = [
    "uk": "Локомотив",
    "en": "Locomotive",
    "ru": "Локомотив",
-   "pl": "Lokomotywa"
+   "pl": "Lokomotywa",
+   "ko": "기관차"
   },
   "c": "Транспорт",
   "ac": [
@@ -2707,7 +2886,8 @@ const LEGO_DATA = [
    "uk": "Лунатик",
    "en": "Lunatyk",
    "ru": "Лунатик",
-   "pl": "Lunatyk"
+   "pl": "Lunatyk",
+   "ko": "루나틱"
   },
   "c": "Космос",
   "ac": [
@@ -2723,7 +2903,8 @@ const LEGO_DATA = [
    "uk": "Людина з возом",
    "en": "Man with a Cart",
    "ru": "Человек с тележкой",
-   "pl": "Człowiek z wózkiem"
+   "pl": "Człowiek z wózkiem",
+   "ko": "수레를 끄는 사람"
   },
   "c": "Люди",
   "ac": [
@@ -2738,7 +2919,8 @@ const LEGO_DATA = [
    "uk": "Лімузин",
    "en": "Limousine",
    "ru": "Лимузин",
-   "pl": "Limuzyna"
+   "pl": "Limuzyna",
+   "ko": "리무진"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -2752,9 +2934,10 @@ const LEGO_DATA = [
    "uk": "Помаранчевий літак",
    "en": "Orange Airplane",
    "ru": "Оранжевый самолёт",
-   "pl": "Pomarańczowy samolot"
+   "pl": "Pomarańczowy samolot",
+   "ko": "주황색 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Військова техніка",
   "ac": [
    "Військова техніка",
    "Літаки, вертольоти",
@@ -2768,7 +2951,8 @@ const LEGO_DATA = [
    "uk": "Літак на віражах",
    "en": "Stunt Plane",
    "ru": "Самолет на виражах",
-   "pl": "Samolot akrobacyjny"
+   "pl": "Samolot akrobacyjny",
+   "ko": "곡예 비행기"
   },
   "c": "Літаки, вертольоти",
   "ac": [
@@ -2782,7 +2966,8 @@ const LEGO_DATA = [
    "uk": "Літаючий Санта",
    "en": "Flying Santa",
    "ru": "Летающий Санта",
-   "pl": "Latający Święty Mikołaj"
+   "pl": "Latający Święty Mikołaj",
+   "ko": "날아가는 산타"
   },
   "c": "Новорічні",
   "ac": [
@@ -2796,7 +2981,8 @@ const LEGO_DATA = [
    "uk": "Ліфт на тросі",
    "en": "Lift on a Cable",
    "ru": "Лифт на тросе",
-   "pl": "Winda na linie"
+   "pl": "Winda na linie",
+   "ko": "케이블 리프트"
   },
   "c": "Механізми",
   "ac": [
@@ -2811,7 +2997,8 @@ const LEGO_DATA = [
    "uk": "Велика мавпа",
    "en": "Big Monkey",
    "ru": "Большая обезьяна",
-   "pl": "Duża małpa"
+   "pl": "Duża małpa",
+   "ko": "큰 원숭이"
   },
   "c": "Тварини",
   "ac": [
@@ -2825,7 +3012,8 @@ const LEGO_DATA = [
    "uk": "Майло (науковий всюдихід)",
    "en": "Milo the Science Rover",
    "ru": "Майло (научный вездеход)",
-   "pl": "Milo (łazik naukowy)"
+   "pl": "Milo (łazik naukowy)",
+   "ko": "과학 탐사 로버 마일로"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2839,7 +3027,8 @@ const LEGO_DATA = [
    "uk": "Майло з датчиком нахилу",
    "en": "Milo with Tilt Sensor",
    "ru": "Майло с датчиком наклона",
-   "pl": "Milo z czujnikiem przechylenia"
+   "pl": "Milo z czujnikiem przechylenia",
+   "ko": "기울기 센서가 달린 마일로"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2853,7 +3042,8 @@ const LEGO_DATA = [
    "uk": "Майло з датчиком переміщення спереду",
    "en": "Milo with Motion Sensor in Front",
    "ru": "Майло с датчиком перемещения спереди",
-   "pl": "Milo z czujnikiem ruchu z przodu"
+   "pl": "Milo z czujnikiem ruchu z przodu",
+   "ko": "앞에 모션 센서가 달린 마일로"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2881,7 +3071,8 @@ const LEGO_DATA = [
    "uk": "Майло спільна робота",
    "en": "Milo Collaboration",
    "ru": "Майло: совместная работа",
-   "pl": "Milo — współpraca"
+   "pl": "Milo — współpraca",
+   "ko": "협동하는 마일로"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -2923,7 +3114,8 @@ const LEGO_DATA = [
    "uk": "Малювальна акула",
    "en": "Drawing Shark",
    "ru": "Рисующая акула",
-   "pl": "Rysujący rekin"
+   "pl": "Rysujący rekin",
+   "ko": "그림 그리는 상어"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -2938,7 +3130,8 @@ const LEGO_DATA = [
    "uk": "Малювання: мала машина",
    "en": "Drawing: Small Machine",
    "ru": "Рисование: маленькая машина",
-   "pl": "Rysowanie: mała maszyna"
+   "pl": "Rysowanie: mała maszyna",
+   "ko": "그림 그리기: 작은 기계"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -2952,7 +3145,8 @@ const LEGO_DATA = [
    "uk": "Мандрівники",
    "en": "Travelers",
    "ru": "Путешественники",
-   "pl": "Podróżnicy"
+   "pl": "Podróżnicy",
+   "ko": "여행자들"
   },
   "c": "Люди",
   "ac": [
@@ -2966,7 +3160,8 @@ const LEGO_DATA = [
    "uk": "Маніпулятор із захватом",
    "en": "Robotic Manipulator with Grabber",
    "ru": "Манипулятор с захватом",
-   "pl": "Manipulator z chwytakiem"
+   "pl": "Manipulator z chwytakiem",
+   "ko": "집게가 달린 로봇 팔"
   },
   "c": "Механізми",
   "ac": [
@@ -2980,7 +3175,8 @@ const LEGO_DATA = [
    "uk": "Марна машинка",
    "en": "Useless Machine",
    "ru": "Бесполезная машинка",
-   "pl": "Bezużyteczna maszyna"
+   "pl": "Bezużyteczna maszyna",
+   "ko": "쓸모없는 기계"
   },
   "c": "Механізми",
   "ac": [
@@ -2994,7 +3190,8 @@ const LEGO_DATA = [
    "uk": "Марсохід з маніпулятором",
    "en": "Mars Rover with Arm",
    "ru": "Марсоход с манипулятором",
-   "pl": "Łazik marsjański z ramieniem"
+   "pl": "Łazik marsjański z ramieniem",
+   "ko": "팔이 달린 화성 탐사 로버"
   },
   "c": "Космос",
   "ac": [
@@ -3008,7 +3205,8 @@ const LEGO_DATA = [
    "uk": "Машинка",
    "en": "Toy Car",
    "ru": "Машинка",
-   "pl": "Samochodzik"
+   "pl": "Samochodzik",
+   "ko": "장난감 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3022,7 +3220,8 @@ const LEGO_DATA = [
    "uk": "Машинка з двома швидкостями",
    "en": "Two-Speed Car",
    "ru": "Машинка с двумя скоростями",
-   "pl": "Samochodzik dwubiegowy"
+   "pl": "Samochodzik dwubiegowy",
+   "ko": "2단 변속 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3037,7 +3236,8 @@ const LEGO_DATA = [
    "uk": "Меганевра",
    "en": "Meganeura",
    "ru": "Меганевра",
-   "pl": "Meganeura"
+   "pl": "Meganeura",
+   "ko": "메가네우라"
   },
   "c": "Динозаври",
   "ac": [
@@ -3052,7 +3252,8 @@ const LEGO_DATA = [
    "uk": "Млин",
    "en": "Mill",
    "ru": "Мельница",
-   "pl": "Młyn"
+   "pl": "Młyn",
+   "ko": "풍차"
   },
   "c": "Механізми",
   "ac": [
@@ -3066,7 +3267,8 @@ const LEGO_DATA = [
    "uk": "Метелик",
    "en": "Butterfly",
    "ru": "Бабочка",
-   "pl": "Motyl"
+   "pl": "Motyl",
+   "ko": "나비"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -3081,7 +3283,8 @@ const LEGO_DATA = [
    "uk": "Модель сонячної системи з мотором",
    "en": "Solar System Model with Motor",
    "ru": "Модель Солнечной системы с мотором",
-   "pl": "Model Układu Słonecznego z silnikiem"
+   "pl": "Model Układu Słonecznego z silnikiem",
+   "ko": "모터가 달린 태양계 모형"
   },
   "c": "Космос",
   "ac": [
@@ -3097,7 +3300,8 @@ const LEGO_DATA = [
    "uk": "Довгий монорельс",
    "en": "Long Monorail",
    "ru": "Длинный монорельс",
-   "pl": "Długa kolej jednoszynowa"
+   "pl": "Długa kolej jednoszynowa",
+   "ko": "긴 모노레일"
   },
   "c": "Транспорт",
   "ac": [
@@ -3111,7 +3315,8 @@ const LEGO_DATA = [
    "uk": "Монстртрак",
    "en": "Monster Truck",
    "ru": "Монстр-трак",
-   "pl": "Monster truck"
+   "pl": "Monster truck",
+   "ko": "몬스터 트럭"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3125,7 +3330,8 @@ const LEGO_DATA = [
    "uk": "Моторолер з кубиків",
    "en": "Brick Scooter",
    "ru": "Мотороллер из кубиков",
-   "pl": "Skuter z klocków"
+   "pl": "Skuter z klocków",
+   "ko": "브릭 스쿠터"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3141,7 +3347,8 @@ const LEGO_DATA = [
    "uk": "Мотоцикл-чопер",
    "en": "Chopper Motorcycle",
    "ru": "Мотоцикл-чоппер",
-   "pl": "Motocykl chopper"
+   "pl": "Motocykl chopper",
+   "ko": "초퍼 오토바이"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3156,7 +3363,8 @@ const LEGO_DATA = [
    "uk": "Мотоцикліст",
    "en": "Motorcyclist",
    "ru": "Мотоциклист",
-   "pl": "Motocyklista"
+   "pl": "Motocyklista",
+   "ko": "오토바이 선수"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3171,7 +3379,8 @@ const LEGO_DATA = [
    "uk": "Музикант",
    "en": "Musician",
    "ru": "Музыкант",
-   "pl": "Muzyk"
+   "pl": "Muzyk",
+   "ko": "음악가"
   },
   "c": "Люди",
   "ac": [
@@ -3185,7 +3394,8 @@ const LEGO_DATA = [
    "uk": "Мураха",
    "en": "Ant",
    "ru": "Муравей",
-   "pl": "Mrówka"
+   "pl": "Mrówka",
+   "ko": "개미"
   },
   "c": "Комахи",
   "ac": [
@@ -3199,7 +3409,8 @@ const LEGO_DATA = [
    "uk": "Муха з кубиків",
    "en": "Brick Fly",
    "ru": "Муха из кубиков",
-   "pl": "Mucha z klocków"
+   "pl": "Mucha z klocków",
+   "ko": "브릭 파리"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -3215,7 +3426,8 @@ const LEGO_DATA = [
    "uk": "Міжзоряний корабель",
    "en": "Interstellar Ship",
    "ru": "Межзвездный корабль",
-   "pl": "Statek międzygwiezdny"
+   "pl": "Statek międzygwiezdny",
+   "ko": "성간 우주선"
   },
   "c": "Космос",
   "ac": [
@@ -3230,7 +3442,8 @@ const LEGO_DATA = [
    "uk": "Міксер",
    "en": "Mixer",
    "ru": "Миксер",
-   "pl": "Mikser"
+   "pl": "Mikser",
+   "ko": "믹서"
   },
   "c": "Механізми",
   "ac": [
@@ -3244,7 +3457,8 @@ const LEGO_DATA = [
    "uk": "Міоланія",
    "en": "Meiolania",
    "ru": "Мейолания",
-   "pl": "Mejolania"
+   "pl": "Mejolania",
+   "ko": "메이올라니아"
   },
   "c": "Динозаври",
   "ac": [
@@ -3259,7 +3473,8 @@ const LEGO_DATA = [
    "uk": "Місяцехід",
    "en": "Lunar Rover",
    "ru": "Луноход",
-   "pl": "Łazik księżycowy"
+   "pl": "Łazik księżycowy",
+   "ko": "월면차"
   },
   "c": "Космос",
   "ac": [
@@ -3274,7 +3489,8 @@ const LEGO_DATA = [
    "uk": "Навантажувач",
    "en": "Loader",
    "ru": "Погрузчик",
-   "pl": "Ładowarka"
+   "pl": "Ładowarka",
+   "ko": "로더"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3288,7 +3504,8 @@ const LEGO_DATA = [
    "uk": "Навантажувач вилковий з високою щоглою",
    "en": "Forklift with Tall Mast",
    "ru": "Вилочный погрузчик с высокой мачтой",
-   "pl": "Wózek widłowy z wysokim masztem"
+   "pl": "Wózek widłowy z wysokim masztem",
+   "ko": "높은 마스트 지게차"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3302,7 +3519,8 @@ const LEGO_DATA = [
    "uk": "Маленький нафтовий насос",
    "en": "Small Oil Pump",
    "ru": "Маленький нефтяной насос",
-   "pl": "Mały kiwon naftowy"
+   "pl": "Mały kiwon naftowy",
+   "ko": "작은 석유 펌프"
   },
   "c": "Механізми",
   "ac": [
@@ -3316,7 +3534,8 @@ const LEGO_DATA = [
    "uk": "Нахил",
    "en": "Tilt",
    "ru": "Наклон",
-   "pl": "Przechylenie"
+   "pl": "Przechylenie",
+   "ko": "기울기"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3330,7 +3549,8 @@ const LEGO_DATA = [
    "uk": "Невідомий динозавр",
    "en": "Unknown Dinosaur",
    "ru": "Неизвестный динозавр",
-   "pl": "Nieznany dinozaur"
+   "pl": "Nieznany dinozaur",
+   "ko": "미지의 공룡"
   },
   "c": "Динозаври",
   "ac": [
@@ -3344,7 +3564,8 @@ const LEGO_DATA = [
    "uk": "Новорічна ялинка",
    "en": "Christmas Tree",
    "ru": "Новогодняя елка",
-   "pl": "Choinka świąteczna"
+   "pl": "Choinka świąteczna",
+   "ko": "크리스마스 트리"
   },
   "c": "Новорічні",
   "ac": [
@@ -3358,7 +3579,8 @@ const LEGO_DATA = [
    "uk": "Новорічний експрес",
    "en": "New Year Express",
    "ru": "Новогодний экспресс",
-   "pl": "Świąteczny ekspres"
+   "pl": "Świąteczny ekspres",
+   "ko": "새해 특급열차"
   },
   "c": "Новорічні",
   "ac": [
@@ -3374,7 +3596,8 @@ const LEGO_DATA = [
    "uk": "Новорічний паровоз",
    "en": "New Year Steam Train",
    "ru": "Новогодний паровоз",
-   "pl": "Świąteczny parowóz"
+   "pl": "Świąteczny parowóz",
+   "ko": "새해 증기기관차"
   },
   "c": "Новорічні",
   "ac": [
@@ -3389,7 +3612,8 @@ const LEGO_DATA = [
    "uk": "Носоріг",
    "en": "Rhinoceros",
    "ru": "Носорог",
-   "pl": "Nosorożec"
+   "pl": "Nosorożec",
+   "ko": "코뿔소"
   },
   "c": "Тварини",
   "ac": [
@@ -3403,7 +3627,8 @@ const LEGO_DATA = [
    "uk": "Обертання (дриль)",
    "en": "Spinning (Drill)",
    "ru": "Вращение (дрель)",
-   "pl": "Obracanie (wiertarka)"
+   "pl": "Obracanie (wiertarka)",
+   "ko": "회전 드릴"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3417,7 +3642,8 @@ const LEGO_DATA = [
    "uk": "Олень Рудольф",
    "en": "Rudolph the Reindeer",
    "ru": "Олень Рудольф",
-   "pl": "Renifer Rudolf"
+   "pl": "Renifer Rudolf",
+   "ko": "루돌프 순록"
   },
   "c": "Новорічні",
   "ac": [
@@ -3432,7 +3658,8 @@ const LEGO_DATA = [
    "uk": "Олень Свен",
    "en": "Sven the Reindeer",
    "ru": "Олень Свен",
-   "pl": "Renifer Sven"
+   "pl": "Renifer Sven",
+   "ko": "스벤 순록"
   },
   "c": "Новорічні",
   "ac": [
@@ -3447,7 +3674,8 @@ const LEGO_DATA = [
    "uk": "Павук на павутинці",
    "en": "Spider on a Thread",
    "ru": "Паук на паутинке",
-   "pl": "Pająk na nitce"
+   "pl": "Pająk na nitce",
+   "ko": "줄에 매달린 거미"
   },
   "c": "Комахи",
   "ac": [
@@ -3461,7 +3689,8 @@ const LEGO_DATA = [
    "uk": "Панда",
    "en": "Panda",
    "ru": "Панда",
-   "pl": "Panda"
+   "pl": "Panda",
+   "ko": "판다"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -3476,9 +3705,10 @@ const LEGO_DATA = [
    "uk": "Папуга на жердинці",
    "en": "Parrot on a Perch",
    "ru": "Попугай на жёрдочке",
-   "pl": "Papuga na grzędzie"
+   "pl": "Papuga na grzędzie",
+   "ko": "횃대 위의 앵무새"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
    "Нові інструкції",
    "Птахи"
@@ -3491,7 +3721,8 @@ const LEGO_DATA = [
    "uk": "Паразауролоф",
    "en": "Parasaurolophus",
    "ru": "Паразауролоф",
-   "pl": "Parazaurolof"
+   "pl": "Parazaurolof",
+   "ko": "파라사우롤로푸스"
   },
   "c": "Динозаври",
   "ac": [
@@ -3505,7 +3736,8 @@ const LEGO_DATA = [
    "uk": "Пасхальний заєць",
    "en": "Easter Bunny",
    "ru": "Пасхальный заяц",
-   "pl": "Zajączek wielkanocny"
+   "pl": "Zajączek wielkanocny",
+   "ko": "부활절 토끼"
   },
   "c": "Тварини",
   "ac": [
@@ -3519,7 +3751,8 @@ const LEGO_DATA = [
    "uk": "Пелікан, що летить",
    "en": "Flying Pelican",
    "ru": "Летящий пеликан",
-   "pl": "Lecący pelikan"
+   "pl": "Lecący pelikan",
+   "ko": "날아가는 펠리컨"
   },
   "c": "Птахи",
   "ac": [
@@ -3533,7 +3766,8 @@ const LEGO_DATA = [
    "uk": "Пенальті",
    "en": "Penalty Kick",
    "ru": "Пенальти",
-   "pl": "Rzut karny"
+   "pl": "Rzut karny",
+   "ko": "페널티 킥"
   },
   "c": "Механізми",
   "ac": [
@@ -3548,7 +3782,8 @@ const LEGO_DATA = [
    "uk": "Планетохід з антеною",
    "en": "Planetary Rover with Antenna",
    "ru": "Планетоход с антенной",
-   "pl": "Łazik planetarny z anteną"
+   "pl": "Łazik planetarny z anteną",
+   "ko": "안테나가 달린 행성 로버"
   },
   "c": "Космос",
   "ac": [
@@ -3562,7 +3797,8 @@ const LEGO_DATA = [
    "uk": "Плезіозавр",
    "en": "Plesiosaurus",
    "ru": "Плезиозавр",
-   "pl": "Plezjozaur"
+   "pl": "Plezjozaur",
+   "ko": "플레시오사우루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -3576,7 +3812,8 @@ const LEGO_DATA = [
    "uk": "Поверни",
    "en": "Turn",
    "ru": "Поверни",
-   "pl": "Skręć"
+   "pl": "Skręć",
+   "ko": "회전"
   },
   "c": "Роботи",
   "ac": [
@@ -3590,7 +3827,8 @@ const LEGO_DATA = [
    "uk": "Поворот: машина",
    "en": "Turning: Car",
    "ru": "Поворот: машина",
-   "pl": "Skręt: samochód"
+   "pl": "Skręt: samochód",
+   "ko": "회전: 자동차"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3604,7 +3842,8 @@ const LEGO_DATA = [
    "uk": "Повороти та лінія",
    "en": "Turns and Line",
    "ru": "Повороты и линия",
-   "pl": "Zakręty i linia"
+   "pl": "Zakręty i linia",
+   "ko": "회전과 라인"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -3618,7 +3857,8 @@ const LEGO_DATA = [
    "uk": "Пожежна машина з драбиною",
    "en": "Fire Truck with Ladder",
    "ru": "Пожарная машина с лестницей",
-   "pl": "Wóz strażacki z drabiną"
+   "pl": "Wóz strażacki z drabiną",
+   "ko": "사다리 소방차"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3632,7 +3872,8 @@ const LEGO_DATA = [
    "uk": "Позашляховик з жовтим дахом",
    "en": "Off-Road Vehicle with Yellow Roof",
    "ru": "Внедорожник с жёлтой крышей",
-   "pl": "Samochód terenowy z żółtym dachem"
+   "pl": "Samochód terenowy z żółtym dachem",
+   "ko": "노란 지붕 오프로드 차량"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -3647,7 +3888,8 @@ const LEGO_DATA = [
    "uk": "Портовий кран",
    "en": "Harbor Crane",
    "ru": "Портовый кран",
-   "pl": "Dźwig portowy"
+   "pl": "Dźwig portowy",
+   "ko": "항구 크레인"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3661,7 +3903,8 @@ const LEGO_DATA = [
    "uk": "Потенціометр",
    "en": "Potentiometer",
    "ru": "Потенциометр",
-   "pl": "Potencjometr"
+   "pl": "Potencjometr",
+   "ko": "전위차계"
   },
   "c": "Механізми",
   "ac": [
@@ -3675,7 +3918,8 @@ const LEGO_DATA = [
    "uk": "Поштовх",
    "en": "Push",
    "ru": "Толчок",
-   "pl": "Pchnięcie"
+   "pl": "Pchnięcie",
+   "ko": "밀기"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3689,7 +3933,8 @@ const LEGO_DATA = [
    "uk": "Пошуковий всюдихід",
    "en": "Search Rover",
    "ru": "Поисковый вездеход",
-   "pl": "Łazik poszukiwawczy"
+   "pl": "Łazik poszukiwawczy",
+   "ko": "탐색 로버"
   },
   "c": "Космос",
   "ac": [
@@ -3704,7 +3949,8 @@ const LEGO_DATA = [
    "uk": "Прес",
    "en": "Press",
    "ru": "Пресс",
-   "pl": "Prasa"
+   "pl": "Prasa",
+   "ko": "프레스 기계"
   },
   "c": "Механізми",
   "ac": [
@@ -3718,7 +3964,8 @@ const LEGO_DATA = [
    "uk": "Прибулець",
    "en": "Alien",
    "ru": "Пришелец",
-   "pl": "Kosmita"
+   "pl": "Kosmita",
+   "ko": "외계인"
   },
   "c": "Космос",
   "ac": [
@@ -3733,7 +3980,8 @@ const LEGO_DATA = [
    "uk": "Принтер",
    "en": "Printer",
    "ru": "Принтер",
-   "pl": "Drukarka"
+   "pl": "Drukarka",
+   "ko": "프린터"
   },
   "c": "Механізми",
   "ac": [
@@ -3747,7 +3995,8 @@ const LEGO_DATA = [
    "uk": "Птах на ніжках",
    "en": "Bird on Legs",
    "ru": "Птица на ножках",
-   "pl": "Ptak na nóżkach"
+   "pl": "Ptak na nóżkach",
+   "ko": "다리 달린 새"
   },
   "c": "Птахи",
   "ac": [
@@ -3761,7 +4010,8 @@ const LEGO_DATA = [
    "uk": "Птах махає крилами",
    "en": "Bird Flapping Its Wings",
    "ru": "Птица машет крыльями",
-   "pl": "Ptak machający skrzydłami"
+   "pl": "Ptak machający skrzydłami",
+   "ko": "날갯짓하는 새"
   },
   "c": "Птахи",
   "ac": [
@@ -3775,7 +4025,8 @@ const LEGO_DATA = [
    "uk": "Птахи",
    "en": "Birds",
    "ru": "Птицы",
-   "pl": "Ptaki"
+   "pl": "Ptaki",
+   "ko": "새들"
   },
   "c": "Птахи",
   "ac": [
@@ -3789,7 +4040,8 @@ const LEGO_DATA = [
    "uk": "Пташеня в яйці",
    "en": "Chick in an Egg",
    "ru": "Птенец в яйце",
-   "pl": "Pisklę w jajku"
+   "pl": "Pisklę w jajku",
+   "ko": "알 속의 병아리"
   },
   "c": "Птахи",
   "ac": [
@@ -3803,7 +4055,8 @@ const LEGO_DATA = [
    "uk": "Пташенята",
    "en": "Chicks",
    "ru": "Птенцы",
-   "pl": "Pisklęta"
+   "pl": "Pisklęta",
+   "ko": "병아리들"
   },
   "c": "Птахи",
   "ac": [
@@ -3817,7 +4070,8 @@ const LEGO_DATA = [
    "uk": "Птеранодон",
    "en": "Pteranodon",
    "ru": "Птеранодон",
-   "pl": "Pteranodon"
+   "pl": "Pteranodon",
+   "ko": "프테라노돈"
   },
   "c": "Динозаври",
   "ac": [
@@ -3831,7 +4085,8 @@ const LEGO_DATA = [
    "uk": "Птеродактиль на підставці",
    "en": "Pterodactyl on a Stand",
    "ru": "Птеродактиль на подставке",
-   "pl": "Pterodaktyl na podstawce"
+   "pl": "Pterodaktyl na podstawce",
+   "ko": "받침대 위의 프테로닥틸루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -3845,7 +4100,8 @@ const LEGO_DATA = [
    "uk": "Пугало",
    "en": "Scarecrow",
    "ru": "Пугало",
-   "pl": "Strach na wróble"
+   "pl": "Strach na wróble",
+   "ko": "허수아비"
   },
   "c": "Механізми",
   "ac": [
@@ -3859,7 +4115,8 @@ const LEGO_DATA = [
    "uk": "Пуголовок",
    "en": "Tadpole",
    "ru": "Головастик",
-   "pl": "Kijanka"
+   "pl": "Kijanka",
+   "ko": "올챙이"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -3874,7 +4131,8 @@ const LEGO_DATA = [
    "uk": "Пускова установка",
    "en": "Launcher",
    "ru": "Пусковая установка",
-   "pl": "Wyrzutnia"
+   "pl": "Wyrzutnia",
+   "ko": "발사대"
   },
   "c": "Космос",
   "ac": [
@@ -3888,7 +4146,8 @@ const LEGO_DATA = [
    "uk": "Підвішений космічний корабель",
    "en": "Suspended Spaceship",
    "ru": "Подвешенный космический корабль",
-   "pl": "Podwieszony statek kosmiczny"
+   "pl": "Podwieszony statek kosmiczny",
+   "ko": "매달린 우주선"
   },
   "c": "Космос",
   "ac": [
@@ -3917,7 +4176,8 @@ const LEGO_DATA = [
    "uk": "Підйомний кран на опорах",
    "en": "Crane on Outriggers",
    "ru": "Подъёмный кран на опорах",
-   "pl": "Dźwig na podporach"
+   "pl": "Dźwig na podporach",
+   "ko": "아웃리거 크레인"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3931,7 +4191,8 @@ const LEGO_DATA = [
    "uk": "Низький підйомник",
    "en": "Low Hoist",
    "ru": "Низкий подъёмник",
-   "pl": "Niski podnośnik"
+   "pl": "Niski podnośnik",
+   "ko": "낮은 호이스트"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -3945,7 +4206,8 @@ const LEGO_DATA = [
    "uk": "Підтягування",
    "en": "Pull-Ups",
    "ru": "Подтягивание",
-   "pl": "Podciąganie na drążku"
+   "pl": "Podciąganie na drążku",
+   "ko": "턱걸이 선수"
   },
   "c": "Люди",
   "ac": [
@@ -3960,7 +4222,8 @@ const LEGO_DATA = [
    "uk": "Пінгвін",
    "en": "Penguin",
    "ru": "Пингвин",
-   "pl": "Pingwin"
+   "pl": "Pingwin",
+   "ko": "펭귄"
   },
   "c": "Птахи",
   "ac": [
@@ -3974,7 +4237,8 @@ const LEGO_DATA = [
    "uk": "Піратський корабель зі щоглою",
    "en": "Pirate Ship with Mast",
    "ru": "Пиратский корабль с мачтой",
-   "pl": "Statek piracki z masztem"
+   "pl": "Statek piracki z masztem",
+   "ko": "돛대가 있는 해적선"
   },
   "c": "Кораблі",
   "ac": [
@@ -3988,7 +4252,8 @@ const LEGO_DATA = [
    "uk": "Равлик з кубиків",
    "en": "Brick Snail",
    "ru": "Улитка из кубиков",
-   "pl": "Ślimak z klocków"
+   "pl": "Ślimak z klocków",
+   "ko": "브릭 달팽이"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4003,7 +4268,8 @@ const LEGO_DATA = [
    "uk": "Равлик-ліхтарик",
    "en": "Snail Flashlight",
    "ru": "Улитка-фонарик",
-   "pl": "Ślimak-latarka"
+   "pl": "Ślimak-latarka",
+   "ko": "손전등 달팽이"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4018,7 +4284,8 @@ const LEGO_DATA = [
    "uk": "Радар з панеллю",
    "en": "Radar with Panel",
    "ru": "Радар с панелью",
-   "pl": "Radar z panelem"
+   "pl": "Radar z panelem",
+   "ko": "패널이 있는 레이더"
   },
   "c": "Космос",
   "ac": [
@@ -4035,7 +4302,8 @@ const LEGO_DATA = [
    "uk": "Радіо",
    "en": "Radio",
    "ru": "Радио",
-   "pl": "Radio"
+   "pl": "Radio",
+   "ko": "라디오"
   },
   "c": "Механізми",
   "ac": [
@@ -4049,7 +4317,8 @@ const LEGO_DATA = [
    "uk": "Ретромобіль",
    "en": "Retro Car",
    "ru": "Ретромобиль",
-   "pl": "Samochód retro"
+   "pl": "Samochód retro",
+   "ko": "레트로 자동차"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -4064,7 +4333,8 @@ const LEGO_DATA = [
    "uk": "Рибалка",
    "en": "Fisherman",
    "ru": "Рыбак",
-   "pl": "Wędkarz"
+   "pl": "Wędkarz",
+   "ko": "낚시꾼"
   },
   "c": "Люди",
   "ac": [
@@ -4078,7 +4348,8 @@ const LEGO_DATA = [
    "uk": "Рибка",
    "en": "Little Fish",
    "ru": "Рыбка",
-   "pl": "Rybka"
+   "pl": "Rybka",
+   "ko": "작은 물고기"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4093,7 +4364,8 @@ const LEGO_DATA = [
    "uk": "Вівця, що малює",
    "en": "Drawing Sheep",
    "ru": "Рисующая овца",
-   "pl": "Rysująca owca"
+   "pl": "Rysująca owca",
+   "ko": "그림 그리는 양"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -4108,7 +4380,8 @@ const LEGO_DATA = [
    "uk": "Робо-рука з обличчям",
    "en": "Robot Arm with Face",
    "ru": "Робо-рука с лицом",
-   "pl": "Ramię robota z twarzą"
+   "pl": "Ramię robota z twarzą",
+   "ko": "얼굴이 있는 로봇 팔"
   },
   "c": "Механізми",
   "ac": [
@@ -4123,7 +4396,8 @@ const LEGO_DATA = [
    "uk": "Робот \"Атлас\"",
    "en": "Atlas Robot",
    "ru": "Робот \"Атлас\"",
-   "pl": "Robot „Atlas”"
+   "pl": "Robot „Atlas”",
+   "ko": "아틀라스 로봇"
   },
   "c": "Роботи",
   "ac": [
@@ -4138,7 +4412,8 @@ const LEGO_DATA = [
    "uk": "Робот \"Спот\"",
    "en": "Spot Robot",
    "ru": "Робот \"Спот\"",
-   "pl": "Robot „Spot”"
+   "pl": "Robot „Spot”",
+   "ko": "스팟 로봇"
   },
   "c": "Роботи",
   "ac": [
@@ -4153,9 +4428,10 @@ const LEGO_DATA = [
    "uk": "Робот на візку",
    "en": "Robot on a Cart",
    "ru": "Робот на тележке",
-   "pl": "Robot na wózku"
+   "pl": "Robot na wózku",
+   "ko": "수레 위의 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
    "Нові інструкції",
    "Роботи",
@@ -4169,7 +4445,8 @@ const LEGO_DATA = [
    "uk": "Робот прибульців",
    "en": "Alien Robot",
    "ru": "Робот пришельцев",
-   "pl": "Robot obcych"
+   "pl": "Robot obcych",
+   "ko": "외계인 로봇"
   },
   "c": "Космос",
   "ac": [
@@ -4185,7 +4462,8 @@ const LEGO_DATA = [
    "uk": "Робот, що повертає",
    "en": "Turning Robot",
    "ru": "Поворачивающий робот",
-   "pl": "Skręcający robot"
+   "pl": "Skręcający robot",
+   "ko": "회전하는 로봇"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4200,7 +4478,8 @@ const LEGO_DATA = [
    "uk": "Робот, що тягне",
    "en": "Pulling Robot",
    "ru": "Тянущий робот",
-   "pl": "Robot ciągnący"
+   "pl": "Robot ciągnący",
+   "ko": "당기는 로봇"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4215,7 +4494,8 @@ const LEGO_DATA = [
    "uk": "Робот-гітарист",
    "en": "Guitarist Robot",
    "ru": "Робот-гитарист",
-   "pl": "Robot gitarzysta"
+   "pl": "Robot gitarzysta",
+   "ko": "기타리스트 로봇"
   },
   "c": "Роботи",
   "ac": [
@@ -4229,7 +4509,8 @@ const LEGO_DATA = [
    "uk": "Робот-захисник",
    "en": "Defender Robot",
    "ru": "Робот-защитник",
-   "pl": "Robot obrońca"
+   "pl": "Robot obrońca",
+   "ko": "수비수 로봇"
   },
   "c": "Космос",
   "ac": [
@@ -4245,7 +4526,8 @@ const LEGO_DATA = [
    "uk": "Робот-лаборант",
    "en": "Lab Assistant Robot",
    "ru": "Робот-лаборант",
-   "pl": "Robot laborant"
+   "pl": "Robot laborant",
+   "ko": "실험실 조수 로봇"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4261,7 +4543,8 @@ const LEGO_DATA = [
    "uk": "Робот-охоронець",
    "en": "Guard Robot",
    "ru": "Робот-охранник",
-   "pl": "Robot strażnik"
+   "pl": "Robot strażnik",
+   "ko": "경비 로봇"
   },
   "c": "Космос",
   "ac": [
@@ -4276,7 +4559,8 @@ const LEGO_DATA = [
    "uk": "Робот-сумоїст з руками",
    "en": "Sumo Robot with Arms",
    "ru": "Робот-сумоист с руками",
-   "pl": "Robot sumo z ramionami"
+   "pl": "Robot sumo z ramionami",
+   "ko": "팔이 달린 스모 로봇"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4291,7 +4575,8 @@ const LEGO_DATA = [
    "uk": "Робот-шпигун",
    "en": "Spy Robot",
    "ru": "Робот-шпион",
-   "pl": "Robot szpieg"
+   "pl": "Robot szpieg",
+   "ko": "스파이 로봇"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4306,7 +4591,8 @@ const LEGO_DATA = [
    "uk": "Робот-шукач",
    "en": "Seeker Robot",
    "ru": "Робот-искатель",
-   "pl": "Robot poszukiwacz"
+   "pl": "Robot poszukiwacz",
+   "ko": "탐색 로봇"
   },
   "c": "Космос",
   "ac": [
@@ -4322,7 +4608,8 @@ const LEGO_DATA = [
    "uk": "Ровер з антенами",
    "en": "Rover with Antennas",
    "ru": "Ровер с антеннами",
-   "pl": "Łazik z antenami"
+   "pl": "Łazik z antenami",
+   "ko": "안테나가 달린 로버"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -4337,7 +4624,8 @@ const LEGO_DATA = [
    "uk": "Родео",
    "en": "Rodeo",
    "ru": "Родео",
-   "pl": "Rodeo"
+   "pl": "Rodeo",
+   "ko": "로데오"
   },
   "c": "Люди",
   "ac": [
@@ -4351,7 +4639,8 @@ const LEGO_DATA = [
    "uk": "Розпушування",
    "en": "Soil Loosening",
    "ru": "Рыхление",
-   "pl": "Spulchnianie gleby"
+   "pl": "Spulchnianie gleby",
+   "ko": "토양 경작"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -4365,7 +4654,8 @@ const LEGO_DATA = [
    "uk": "Рух",
    "en": "Motion",
    "ru": "Движение",
-   "pl": "Ruch"
+   "pl": "Ruch",
+   "ko": "움직임"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4379,7 +4669,8 @@ const LEGO_DATA = [
    "uk": "Рух по лінії: робот з кошиком",
    "en": "Line Following: Robot with Basket",
    "ru": "Движение по линии: робот с корзинкой",
-   "pl": "Jazda po linii: robot z koszykiem"
+   "pl": "Jazda po linii: robot z koszykiem",
+   "ko": "라인 트레이서: 바구니 로봇"
   },
   "c": "Моделі для змагань",
   "ac": [
@@ -4393,7 +4684,8 @@ const LEGO_DATA = [
    "uk": "Савана",
    "en": "Savanna",
    "ru": "Саванна",
-   "pl": "Sawanna"
+   "pl": "Sawanna",
+   "ko": "사바나"
   },
   "c": "Рослини",
   "ac": [
@@ -4407,7 +4699,8 @@ const LEGO_DATA = [
    "uk": "Самоскид з вантажем",
    "en": "Dump Truck with Load",
    "ru": "Самосвал с грузом",
-   "pl": "Wywrotka z ładunkiem"
+   "pl": "Wywrotka z ładunkiem",
+   "ko": "짐을 실은 덤프트럭"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4422,7 +4715,8 @@ const LEGO_DATA = [
    "uk": "Санта-Клаус",
    "en": "Santa Claus",
    "ru": "Санта-Клаус",
-   "pl": "Święty Mikołaj"
+   "pl": "Święty Mikołaj",
+   "ko": "산타클로스"
   },
   "c": "Новорічні",
   "ac": [
@@ -4436,7 +4730,8 @@ const LEGO_DATA = [
    "uk": "Свердлильний верстат",
    "en": "Drill Press",
    "ru": "Сверлильный станок",
-   "pl": "Wiertarka stołowa"
+   "pl": "Wiertarka stołowa",
+   "ko": "드릴 프레스"
   },
   "c": "Механізми",
   "ac": [
@@ -4450,7 +4745,8 @@ const LEGO_DATA = [
    "uk": "Світлофор та шлагбаум",
    "en": "Traffic Light and Barrier",
    "ru": "Светофор и шлагбаум",
-   "pl": "Sygnalizacja świetlna i szlaban"
+   "pl": "Sygnalizacja świetlna i szlaban",
+   "ko": "신호등과 차단기"
   },
   "c": "Механізми",
   "ac": [
@@ -4464,7 +4760,8 @@ const LEGO_DATA = [
    "uk": "Сейф",
    "en": "Safe",
    "ru": "Сейф",
-   "pl": "Sejf"
+   "pl": "Sejf",
+   "ko": "금고"
   },
   "c": "Механізми",
   "ac": [
@@ -4478,7 +4775,8 @@ const LEGO_DATA = [
    "uk": "Сигналізація",
    "en": "Alarm",
    "ru": "Сигнализация",
-   "pl": "Alarm"
+   "pl": "Alarm",
+   "ko": "경보기"
   },
   "c": "Механізми",
   "ac": [
@@ -4493,7 +4791,8 @@ const LEGO_DATA = [
    "uk": "Скорпіон на колесах",
    "en": "Scorpion on Wheels",
    "ru": "Скорпион на колёсах",
-   "pl": "Skorpion na kołach"
+   "pl": "Skorpion na kołach",
+   "ko": "바퀴 달린 전갈"
   },
   "c": "Комахи",
   "ac": [
@@ -4507,7 +4806,8 @@ const LEGO_DATA = [
    "uk": "Слон з великими вухами",
    "en": "Elephant with Big Ears",
    "ru": "Слон с большими ушами",
-   "pl": "Słoń z dużymi uszami"
+   "pl": "Słoń z dużymi uszami",
+   "ko": "큰 귀를 가진 코끼리"
   },
   "c": "Тварини",
   "ac": [
@@ -4535,9 +4835,10 @@ const LEGO_DATA = [
    "uk": "Сноубордист",
    "en": "Snowboarder",
    "ru": "Сноубордист",
-   "pl": "Snowboardzista"
+   "pl": "Snowboardzista",
+   "ko": "스노보더"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
    "Нові інструкції",
    "Спорт"
@@ -4550,7 +4851,8 @@ const LEGO_DATA = [
    "uk": "Довгий снігохід",
    "en": "Long Snowmobile",
    "ru": "Длинный снегоход",
-   "pl": "Długi skuter śnieżny"
+   "pl": "Długi skuter śnieżny",
+   "ko": "긴 스노모빌"
   },
   "c": "Спецтехніка",
   "ac": [
@@ -4564,7 +4866,8 @@ const LEGO_DATA = [
    "uk": "Собака на колесах",
    "en": "Dog on Wheels",
    "ru": "Собака на колёсах",
-   "pl": "Pies na kołach"
+   "pl": "Pies na kołach",
+   "ko": "바퀴 달린 강아지"
   },
   "c": "Тварини",
   "ac": [
@@ -4578,7 +4881,8 @@ const LEGO_DATA = [
    "uk": "Сова з кубиків",
    "en": "Brick Owl",
    "ru": "Сова из кубиков",
-   "pl": "Sowa z klocków"
+   "pl": "Sowa z klocków",
+   "ko": "브릭 올빼미"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4593,7 +4897,8 @@ const LEGO_DATA = [
    "uk": "Сортувальник деталей",
    "en": "Parts Sorter",
    "ru": "Сортировщик деталей",
-   "pl": "Sorter klocków"
+   "pl": "Sorter klocków",
+   "ko": "부품 분류기"
   },
   "c": "Механізми",
   "ac": [
@@ -4607,7 +4912,8 @@ const LEGO_DATA = [
    "uk": "Спіннер",
    "en": "Spinner",
    "ru": "Спиннер",
-   "pl": "Spinner"
+   "pl": "Spinner",
+   "ko": "스피너"
   },
   "c": "Механізми",
   "ac": [
@@ -4621,7 +4927,8 @@ const LEGO_DATA = [
    "uk": "Спірограф на плиті",
    "en": "Spirograph on a Baseplate",
    "ru": "Спирограф на плите",
-   "pl": "Spirograf na płycie"
+   "pl": "Spirograf na płycie",
+   "ko": "기초판 위의 스피로그래프"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -4635,7 +4942,8 @@ const LEGO_DATA = [
    "uk": "Стегозавр",
    "en": "Stegosaurus",
    "ru": "Стегозавр",
-   "pl": "Stegozaur"
+   "pl": "Stegozaur",
+   "ko": "스테고사우루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -4649,7 +4957,8 @@ const LEGO_DATA = [
    "uk": "Страус",
    "en": "Ostrich",
    "ru": "Страус",
-   "pl": "Struś"
+   "pl": "Struś",
+   "ko": "타조"
   },
   "c": "Птахи",
   "ac": [
@@ -4663,7 +4972,8 @@ const LEGO_DATA = [
    "uk": "Стріляюча гармата",
    "en": "Shooting Cannon",
    "ru": "Стреляющая пушка",
-   "pl": "Strzelająca armata"
+   "pl": "Strzelająca armata",
+   "ko": "발사 대포"
   },
   "c": "Механізми",
   "ac": [
@@ -4677,7 +4987,8 @@ const LEGO_DATA = [
    "uk": "Стріляючий пускач",
    "en": "Shooting Launcher",
    "ru": "Стреляющая пусковая установка",
-   "pl": "Strzelająca wyrzutnia"
+   "pl": "Strzelająca wyrzutnia",
+   "ko": "발사기"
   },
   "c": "Механізми",
   "ac": [
@@ -4691,7 +5002,8 @@ const LEGO_DATA = [
    "uk": "Стів",
    "en": "Steve",
    "ru": "Стив",
-   "pl": "Steve"
+   "pl": "Steve",
+   "ko": "스티브"
   },
   "c": "Механізми",
   "ac": [
@@ -4705,7 +5017,8 @@ const LEGO_DATA = [
    "uk": "Суперкар",
    "en": "Supercar",
    "ru": "Суперкар",
-   "pl": "Supersamochód"
+   "pl": "Supersamochód",
+   "ko": "슈퍼카"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -4719,7 +5032,8 @@ const LEGO_DATA = [
    "uk": "Супутник",
    "en": "Satellite",
    "ru": "Спутник",
-   "pl": "Satelita"
+   "pl": "Satelita",
+   "ko": "인공위성"
   },
   "c": "Космос",
   "ac": [
@@ -4734,7 +5048,8 @@ const LEGO_DATA = [
    "uk": "Супутники",
    "en": "Satellites",
    "ru": "Спутники",
-   "pl": "Satelity"
+   "pl": "Satelity",
+   "ko": "인공위성들"
   },
   "c": "Космос",
   "ac": [
@@ -4748,7 +5063,8 @@ const LEGO_DATA = [
    "uk": "Сфінкс",
    "en": "Sphinx",
    "ru": "Сфинкс",
-   "pl": "Sfinks"
+   "pl": "Sfinks",
+   "ko": "스핑크스"
   },
   "c": "Тварини",
   "ac": [
@@ -4762,7 +5078,8 @@ const LEGO_DATA = [
    "uk": "Високий танк",
    "en": "Tall Tank",
    "ru": "Высокий танк",
-   "pl": "Wysoki czołg"
+   "pl": "Wysoki czołg",
+   "ko": "높은 탱크"
   },
   "c": "Військова техніка",
   "ac": [
@@ -4776,7 +5093,8 @@ const LEGO_DATA = [
    "uk": "Танкбот",
    "en": "Tankbot",
    "ru": "Танкобот",
-   "pl": "Czołgobot"
+   "pl": "Czołgobot",
+   "ko": "탱크봇"
   },
   "c": "Роботи",
   "ac": [
@@ -4790,7 +5108,8 @@ const LEGO_DATA = [
    "uk": "Танцюрист на платформі",
    "en": "Dancer on a Platform",
    "ru": "Танцор на платформе",
-   "pl": "Tancerz na platformie"
+   "pl": "Tancerz na platformie",
+   "ko": "플랫폼 위의 댄서"
   },
   "c": "Люди",
   "ac": [
@@ -4805,7 +5124,8 @@ const LEGO_DATA = [
    "uk": "Танцюючі птахи",
    "en": "Dancing Birds",
    "ru": "Танцующие птицы",
-   "pl": "Tańczące ptaki"
+   "pl": "Tańczące ptaki",
+   "ko": "춤추는 새들"
   },
   "c": "Птахи",
   "ac": [
@@ -4819,7 +5139,8 @@ const LEGO_DATA = [
    "uk": "Танці",
    "en": "Dance",
    "ru": "Танцы",
-   "pl": "Taniec"
+   "pl": "Taniec",
+   "ko": "춤"
   },
   "c": "Люди",
   "ac": [
@@ -4833,7 +5154,8 @@ const LEGO_DATA = [
    "uk": "Телеграф",
    "en": "Telegraph",
    "ru": "Телеграф",
-   "pl": "Telegraf"
+   "pl": "Telegraf",
+   "ko": "전신기"
   },
   "c": "Механізми",
   "ac": [
@@ -4847,7 +5169,8 @@ const LEGO_DATA = [
    "uk": "Телескоп Хаббл",
    "en": "Hubble Telescope",
    "ru": "Телескоп \"Хаббл\"",
-   "pl": "Teleskop Hubble’a"
+   "pl": "Teleskop Hubble’a",
+   "ko": "허블 우주망원경"
   },
   "c": "Космос",
   "ac": [
@@ -4862,7 +5185,8 @@ const LEGO_DATA = [
    "uk": "Терези",
    "en": "Scales",
    "ru": "Весы",
-   "pl": "Waga szalkowa"
+   "pl": "Waga szalkowa",
+   "ko": "저울"
   },
   "c": "Механізми",
   "ac": [
@@ -4876,7 +5200,8 @@ const LEGO_DATA = [
    "uk": "Технозавр",
    "en": "Technosaurus",
    "ru": "Технозавр",
-   "pl": "Technozaur"
+   "pl": "Technozaur",
+   "ko": "테크노사우루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -4890,7 +5215,8 @@ const LEGO_DATA = [
    "uk": "Тигр",
    "en": "Tiger",
    "ru": "Тигр",
-   "pl": "Tygrys"
+   "pl": "Tygrys",
+   "ko": "호랑이"
   },
   "c": "Тварини",
   "ac": [
@@ -4904,7 +5230,8 @@ const LEGO_DATA = [
    "uk": "Тиранозавр з блакитною головою",
    "en": "Tyrannosaurus with Blue Head",
    "ru": "Тираннозавр с голубой головой",
-   "pl": "Tyranozaur z niebieską głową"
+   "pl": "Tyranozaur z niebieską głową",
+   "ko": "파란 머리 티라노사우루스"
   },
   "c": "Динозаври",
   "ac": [
@@ -4918,7 +5245,8 @@ const LEGO_DATA = [
    "uk": "Токарний верстат",
    "en": "Lathe",
    "ru": "Токарный станок",
-   "pl": "Tokarka"
+   "pl": "Tokarka",
+   "ko": "선반 기계"
   },
   "c": "Механізми",
   "ac": [
@@ -4932,7 +5260,8 @@ const LEGO_DATA = [
    "uk": "Том і Джері",
    "en": "Tom and Jerry",
    "ru": "Том и Джерри",
-   "pl": "Tom i Jerry"
+   "pl": "Tom i Jerry",
+   "ko": "톰과 제리"
   },
   "c": "Тварини",
   "ac": [
@@ -4946,7 +5275,8 @@ const LEGO_DATA = [
    "uk": "Трактор з кубиків",
    "en": "Brick Tractor",
    "ru": "Трактор из кубиков",
-   "pl": "Ciągnik z klocków"
+   "pl": "Ciągnik z klocków",
+   "ko": "브릭 트랙터"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -4961,7 +5291,8 @@ const LEGO_DATA = [
    "uk": "Трал",
    "en": "Trawl",
    "ru": "Трал",
-   "pl": "Trał"
+   "pl": "Trał",
+   "ko": "트롤 어선"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -4975,7 +5306,8 @@ const LEGO_DATA = [
    "uk": "Трицератопс",
    "en": "Triceratops",
    "ru": "Трицератопс",
-   "pl": "Triceratops"
+   "pl": "Triceratops",
+   "ko": "트리케라톱스"
   },
   "c": "Динозаври",
   "ac": [
@@ -4989,7 +5321,8 @@ const LEGO_DATA = [
    "uk": "Трицикл",
    "en": "Trike",
    "ru": "Трицикл",
-   "pl": "Trajka"
+   "pl": "Trajka",
+   "ko": "트라이크"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5004,7 +5337,8 @@ const LEGO_DATA = [
    "uk": "Короткий тролейбус",
    "en": "Short Trolleybus",
    "ru": "Короткий троллейбус",
-   "pl": "Krótki trolejbus"
+   "pl": "Krótki trolejbus",
+   "ko": "짧은 트롤리버스"
   },
   "c": "Транспорт",
   "ac": [
@@ -5018,7 +5352,8 @@ const LEGO_DATA = [
    "uk": "Тукан",
    "en": "Toucan",
    "ru": "Тукан",
-   "pl": "Tukan"
+   "pl": "Tukan",
+   "ko": "투칸"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -5033,7 +5368,8 @@ const LEGO_DATA = [
    "uk": "Турбо-вентилятор",
    "en": "Turbo Fan",
    "ru": "Турбовентилятор",
-   "pl": "Turbowentylator"
+   "pl": "Turbowentylator",
+   "ko": "터보 팬"
   },
   "c": "Механізми",
   "ac": [
@@ -5047,7 +5383,8 @@ const LEGO_DATA = [
    "uk": "Турист",
    "en": "Tourist",
    "ru": "Турист",
-   "pl": "Turysta"
+   "pl": "Turysta",
+   "ko": "여행객"
   },
   "c": "Люди",
   "ac": [
@@ -5061,7 +5398,8 @@ const LEGO_DATA = [
    "uk": "Турнір роботів",
    "en": "Robot Tournament",
    "ru": "Турнир роботов",
-   "pl": "Turniej robotów"
+   "pl": "Turniej robotów",
+   "ko": "로봇 토너먼트"
   },
   "c": "Космос",
   "ac": [
@@ -5078,7 +5416,8 @@ const LEGO_DATA = [
    "uk": "Тягач з кубиків",
    "en": "Brick Semi Truck",
    "ru": "Тягач из кубиков",
-   "pl": "Ciągnik siodłowy z klocków"
+   "pl": "Ciągnik siodłowy z klocków",
+   "ko": "브릭 트레일러 트럭"
   },
   "c": "Моделі без смартхаба",
   "ac": [
@@ -5107,7 +5446,8 @@ const LEGO_DATA = [
    "uk": "Фабрика Санти",
    "en": "Santa's Factory",
    "ru": "Фабрика Санты",
-   "pl": "Fabryka Świętego Mikołaja"
+   "pl": "Fabryka Świętego Mikołaja",
+   "ko": "산타의 공장"
   },
   "c": "Новорічні",
   "ac": [
@@ -5121,7 +5461,8 @@ const LEGO_DATA = [
    "uk": "Фенек",
    "en": "Fennec Fox",
    "ru": "Фенек",
-   "pl": "Fenek"
+   "pl": "Fenek",
+   "ko": "사막여우"
   },
   "c": "Тварини",
   "ac": [
@@ -5135,7 +5476,8 @@ const LEGO_DATA = [
    "uk": "Формула-1",
    "en": "Formula 1",
    "ru": "Формула-1",
-   "pl": "Formuła 1"
+   "pl": "Formuła 1",
+   "ko": "포뮬러 1"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5149,7 +5491,8 @@ const LEGO_DATA = [
    "uk": "Фунікулер",
    "en": "Funicular",
    "ru": "Фуникулер",
-   "pl": "Kolejka linowo-terenowa"
+   "pl": "Kolejka linowo-terenowa",
+   "ko": "푸니쿨라"
   },
   "c": "Механізми",
   "ac": [
@@ -5164,7 +5507,8 @@ const LEGO_DATA = [
    "uk": "Фітнес-кіт",
    "en": "Fitness Cat",
    "ru": "Фитнес-кот",
-   "pl": "Kot na siłowni"
+   "pl": "Kot na siłowni",
+   "ko": "피트니스 고양이"
   },
   "c": "Спорт",
   "ac": [
@@ -5179,7 +5523,8 @@ const LEGO_DATA = [
    "uk": "Хакерський прилад",
    "en": "Hacker Gadget",
    "ru": "Хакерское устройство",
-   "pl": "Urządzenie hakera"
+   "pl": "Urządzenie hakera",
+   "ko": "해커 가젯"
   },
   "c": "Космос",
   "ac": [
@@ -5195,7 +5540,8 @@ const LEGO_DATA = [
    "uk": "Хамелеон",
    "en": "Chameleon",
    "ru": "Хамелеон",
-   "pl": "Kameleon"
+   "pl": "Kameleon",
+   "ko": "카멜레온"
   },
   "c": "Тварини",
   "ac": [
@@ -5209,7 +5555,8 @@ const LEGO_DATA = [
    "uk": "Хаммер з турелью",
    "en": "Hummer with Turret",
    "ru": "Хаммер с турелью",
-   "pl": "Hummer z wieżyczką"
+   "pl": "Hummer z wieżyczką",
+   "ko": "포탑이 달린 허머"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5225,7 +5572,8 @@ const LEGO_DATA = [
    "uk": "Харвестер",
    "en": "Harvester",
    "ru": "Харвестер",
-   "pl": "Harwester"
+   "pl": "Harwester",
+   "ko": "수확기"
   },
   "c": "Космос",
   "ac": [
@@ -5255,7 +5603,8 @@ const LEGO_DATA = [
    "uk": "Ходьба",
    "en": "Walking",
    "ru": "Ходьба",
-   "pl": "Chodzenie"
+   "pl": "Chodzenie",
+   "ko": "걷기"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -5269,7 +5618,8 @@ const LEGO_DATA = [
    "uk": "Хот-рід",
    "en": "Hot Rod",
    "ru": "Хот-род",
-   "pl": "Hot rod"
+   "pl": "Hot rod",
+   "ko": "핫 로드"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5283,7 +5633,8 @@ const LEGO_DATA = [
    "uk": "Художник",
    "en": "Artist",
    "ru": "Художник",
-   "pl": "Malarz"
+   "pl": "Malarz",
+   "ko": "화가"
   },
   "c": "Люди",
   "ac": [
@@ -5298,7 +5649,8 @@ const LEGO_DATA = [
    "uk": "Цвіркун",
    "en": "Cricket",
    "ru": "Сверчок",
-   "pl": "Świerszcz"
+   "pl": "Świerszcz",
+   "ko": "귀뚜라미"
   },
   "c": "Комахи",
   "ac": [
@@ -5312,7 +5664,8 @@ const LEGO_DATA = [
    "uk": "Циркач",
    "en": "Circus Performer",
    "ru": "Циркач",
-   "pl": "Cyrkowiec"
+   "pl": "Cyrkowiec",
+   "ko": "서커스 곡예사"
   },
   "c": "Люди",
   "ac": [
@@ -5326,7 +5679,8 @@ const LEGO_DATA = [
    "uk": "Черв'як",
    "en": "Worm",
    "ru": "Червяк",
-   "pl": "Robak"
+   "pl": "Robak",
+   "ko": "벌레"
   },
   "c": "Комахи",
   "ac": [
@@ -5340,7 +5694,8 @@ const LEGO_DATA = [
    "uk": "Черепаха з кубиків",
    "en": "Brick Turtle",
    "ru": "Черепаха из кубиков",
-   "pl": "Żółw z klocków"
+   "pl": "Żółw z klocków",
+   "ko": "브릭 거북이"
   },
   "c": "Міні-моделі",
   "ac": [
@@ -5355,7 +5710,8 @@ const LEGO_DATA = [
    "uk": "Човен",
    "en": "Boat",
    "ru": "Лодка",
-   "pl": "Łódka"
+   "pl": "Łódka",
+   "ko": "보트"
   },
   "c": "Кораблі",
   "ac": [
@@ -5369,7 +5725,8 @@ const LEGO_DATA = [
    "uk": "Чопер",
    "en": "Chopper",
    "ru": "Чоппер",
-   "pl": "Chopper"
+   "pl": "Chopper",
+   "ko": "초퍼"
   },
   "c": "Автомобілі, мотоцикли",
   "ac": [
@@ -5384,7 +5741,8 @@ const LEGO_DATA = [
    "uk": "Шалені фанати на трибуні",
    "en": "Crazy Fans in the Stands",
    "ru": "Безумные фанаты на трибуне",
-   "pl": "Szaleni kibice na trybunie"
+   "pl": "Szaleni kibice na trybunie",
+   "ko": "관중석의 열광적인 팬들"
   },
   "c": "Механізми",
   "ac": [
@@ -5398,7 +5756,8 @@ const LEGO_DATA = [
    "uk": "Шахтар",
    "en": "Miner",
    "ru": "Шахтер",
-   "pl": "Górnik"
+   "pl": "Górnik",
+   "ko": "광부"
   },
   "c": "Люди",
   "ac": [
@@ -5412,7 +5771,8 @@ const LEGO_DATA = [
    "uk": "Швейна машина",
    "en": "Sewing Machine",
    "ru": "Швейная машина",
-   "pl": "Maszyna do szycia"
+   "pl": "Maszyna do szycia",
+   "ko": "재봉틀"
   },
   "c": "Механізми",
   "ac": [
@@ -5426,9 +5786,10 @@ const LEGO_DATA = [
    "uk": "Довгий швидкісний поїзд",
    "en": "Long High-Speed Train",
    "ru": "Длинный скоростной поезд",
-   "pl": "Długi szybki pociąg"
+   "pl": "Długi szybki pociąg",
+   "ko": "긴 고속열차"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
    "Нові інструкції",
    "Транспорт"
@@ -5441,7 +5802,8 @@ const LEGO_DATA = [
    "uk": "Шлюз",
    "en": "Floodgate",
    "ru": "Шлюз",
-   "pl": "Śluza wodna"
+   "pl": "Śluza wodna",
+   "ko": "수문"
   },
   "c": "Механізми",
   "ac": [
@@ -5456,7 +5818,8 @@ const LEGO_DATA = [
    "uk": "Штангіст",
    "en": "Weightlifter",
    "ru": "Штангист",
-   "pl": "Ciężarowiec"
+   "pl": "Ciężarowiec",
+   "ko": "역도 선수"
   },
   "c": "Люди",
   "ac": [
@@ -5471,7 +5834,8 @@ const LEGO_DATA = [
    "uk": "Яйцебот з колесами",
    "en": "Eggbot with Wheels",
    "ru": "Яйцебот с колёсами",
-   "pl": "Jajkobot z kołami"
+   "pl": "Jajkobot z kołami",
+   "ko": "바퀴 달린 에그봇"
   },
   "c": "Моделі, що малюють",
   "ac": [
@@ -5485,7 +5849,8 @@ const LEGO_DATA = [
    "uk": "Яхта з червоним вітрилом",
    "en": "Yacht with Red Sail",
    "ru": "Яхта с красным парусом",
-   "pl": "Jacht z czerwonym żaglem"
+   "pl": "Jacht z czerwonym żaglem",
+   "ko": "빨간 돛이 달린 요트"
   },
   "c": "Кораблі",
   "ac": [
@@ -5500,7 +5865,8 @@ const LEGO_DATA = [
    "uk": "Ящик з важелем",
    "en": "Box with Lever",
    "ru": "Ящик с рычагом",
-   "pl": "Skrzynia z dźwignią"
+   "pl": "Skrzynia z dźwignią",
+   "ko": "레버가 달린 상자"
   },
   "c": "Механізми",
   "ac": [
@@ -5514,7 +5880,8 @@ const LEGO_DATA = [
    "uk": "Ігровий пістолет",
    "en": "Toy Gun",
    "ru": "Игровой пистолет",
-   "pl": "Pistolet zabawkowy"
+   "pl": "Pistolet zabawkowy",
+   "ko": "장난감 총"
   },
   "c": "Механізми",
   "ac": [
@@ -5528,9 +5895,10 @@ const LEGO_DATA = [
    "uk": "Довгий ілистий стрибун",
    "en": "Long Mudskipper",
    "ru": "Длинный илистый прыгун",
-   "pl": "Długi skoczek mułowy"
+   "pl": "Długi skoczek mułowy",
+   "ko": "긴 말뚝망둥어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
    "Нові інструкції",
    "Тварини"
@@ -5543,7 +5911,8 @@ const LEGO_DATA = [
    "uk": "Індіанець",
    "en": "Native American",
    "ru": "Индеец",
-   "pl": "Indianin"
+   "pl": "Indianin",
+   "ko": "아메리카 원주민"
   },
   "c": "Люди",
   "ac": [
@@ -5557,7 +5926,8 @@ const LEGO_DATA = [
    "uk": "Інопланетянин",
    "en": "Extraterrestrial",
    "ru": "Инопланетянин",
-   "pl": "Istota pozaziemska"
+   "pl": "Istota pozaziemska",
+   "ko": "우주 외계인"
   },
   "c": "Космос",
   "ac": [
@@ -5571,7 +5941,8 @@ const LEGO_DATA = [
    "uk": "Їзда",
    "en": "Driving",
    "ru": "Езда",
-   "pl": "Jazda"
+   "pl": "Jazda",
+   "ko": "운전"
   },
   "c": "Офіційні інструкції LEGO",
   "ac": [
@@ -5585,12 +5956,13 @@ const LEGO_DATA = [
    "uk": "Автоматичні ворота-шлагбаум",
    "en": "Automatic Barrier Gate",
    "ru": "Автоматические ворота-шлагбаум",
-   "pl": "Brama automatyczna – szlaban"
+   "pl": "Brama automatyczna – szlaban",
+   "ko": "자동 차단 게이트"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1RmfQdGxmDkpNhM9W2Uf_KSpRkmmiB14G/preview",
   "i": "Моделі/інструкції/зображення/avtomatychni-vorota-362.jpg"
@@ -5600,12 +5972,13 @@ const LEGO_DATA = [
    "uk": "Планетохід із сонячними панелями",
    "en": "Planetary Rover with Solar Panels",
    "ru": "Планетоход с солнечными панелями",
-   "pl": "Łazik planetarny z panelami słonecznymi"
+   "pl": "Łazik planetarny z panelami słonecznymi",
+   "ko": "태양광 패널이 달린 행성 로버"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/17Qr2btbDni5tFfNDATQjIHX83scvPZG7/preview",
   "i": "Моделі/інструкції/зображення/planetokhid-233.jpg"
@@ -5615,12 +5988,14 @@ const LEGO_DATA = [
    "uk": "Вудка з магнітом",
    "en": "Fishing Rod with Magnet",
    "ru": "Удочка с магнитом",
-   "pl": "Wędka z magnesem"
+   "pl": "Wędka z magnesem",
+   "ko": "자석이 달린 낚싯대"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Різне",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/12VueohjJRj_On8THZtHSmplNXnKU0L1G/preview",
   "i": "Моделі/інструкції/зображення/vudka-530.jpg"
@@ -5630,12 +6005,14 @@ const LEGO_DATA = [
    "uk": "Високий підйомник",
    "en": "Tall Hoist",
    "ru": "Высокий подъёмник",
-   "pl": "Wysoki podnośnik"
+   "pl": "Wysoki podnośnik",
+   "ko": "높은 호이스트"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1K4e80CucnX2WM6atFKKMmEgfrfgNDK02/preview",
   "i": "Моделі/інструкції/зображення/pidyomnyk-29.jpg"
@@ -5645,12 +6022,13 @@ const LEGO_DATA = [
    "uk": "Заєць і морква",
    "en": "Hare and Carrot",
    "ru": "Заяц и морковка",
-   "pl": "Zając i marchewka"
+   "pl": "Zając i marchewka",
+   "ko": "토끼와 당근"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1lWsbqXXKg6e0xK-ca--sYNm9eOYAA4cz/preview",
   "i": "Моделі/інструкції/зображення/zayets-155.jpg"
@@ -5660,12 +6038,14 @@ const LEGO_DATA = [
    "uk": "Трактор з критим причепом",
    "en": "Tractor with Covered Trailer",
    "ru": "Трактор с крытым прицепом",
-   "pl": "Ciągnik z krytą przyczepą"
+   "pl": "Ciągnik z krytą przyczepą",
+   "ko": "덮개 트레일러가 달린 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1D-FPLopVbptlu62NPTTbJnLkHjjS07rF/preview",
   "i": "Моделі/інструкції/зображення/traktor-258.png"
@@ -5675,12 +6055,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль з очима",
    "en": "Race Car with Eyes",
    "ru": "Гоночный автомобиль с глазами",
-   "pl": "Samochód wyścigowy z oczami"
+   "pl": "Samochód wyścigowy z oczami",
+   "ko": "눈이 달린 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/12LnmWTrJKqT5LpGrHd94-iIfSqoHL4gA/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-282.jpg"
@@ -5690,12 +6071,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль з відкритою кабіною",
    "en": "Open-Cockpit Race Car",
    "ru": "Гоночный автомобиль с открытой кабиной",
-   "pl": "Samochód wyścigowy z otwartym kokpitem"
+   "pl": "Samochód wyścigowy z otwartym kokpitem",
+   "ko": "오픈 콕핏 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1aEAe7zdce6lNNtIt3jG6afRWbm7oY8HW/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-280.jpg"
@@ -5705,12 +6087,13 @@ const LEGO_DATA = [
    "uk": "Баггі з трампліном",
    "en": "Buggy with Ramp",
    "ru": "Багги с трамплином",
-   "pl": "Buggy z rampą"
+   "pl": "Buggy z rampą",
+   "ko": "경사로가 있는 버기카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1lBd0KBMYlYhPsyvjBC_Z9g_l0K2LmFS5/preview",
   "i": "Моделі/інструкції/зображення/bahhi-576.jpg"
@@ -5720,12 +6103,13 @@ const LEGO_DATA = [
    "uk": "Бик з мотором",
    "en": "Bull with Motor",
    "ru": "Бык с мотором",
-   "pl": "Byk z silnikiem"
+   "pl": "Byk z silnikiem",
+   "ko": "모터가 달린 황소"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1M1XVu_ekyRG9sBdxDOUw1sD6SZb6tjtL/preview",
   "i": "Моделі/інструкції/зображення/byk-120.jpg"
@@ -5735,12 +6119,13 @@ const LEGO_DATA = [
    "uk": "Навантажувач вилковий зі стрілою",
    "en": "Forklift with Boom",
    "ru": "Вилочный погрузчик со стрелой",
-   "pl": "Wózek widłowy z wysięgnikiem"
+   "pl": "Wózek widłowy z wysięgnikiem",
+   "ko": "붐대가 있는 지게차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1LjQjuqvjkPXjJKbYaEcCBjPd6N8qg-ef/preview",
   "i": "Моделі/інструкції/зображення/navantazhuvach-vylkovyy-337.jpg"
@@ -5750,12 +6135,14 @@ const LEGO_DATA = [
    "uk": "Трактор з відкритим причепом",
    "en": "Tractor with Open Trailer",
    "ru": "Трактор с открытым прицепом",
-   "pl": "Ciągnik z otwartą przyczepą"
+   "pl": "Ciągnik z otwartą przyczepą",
+   "ko": "오픈 트레일러가 달린 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/16h-jevlhmacuQ4KWQ6XUE_r8RYEVa1T-/preview",
   "i": "Моделі/інструкції/зображення/traktor-33.jpg"
@@ -5765,12 +6152,13 @@ const LEGO_DATA = [
    "uk": "Літак з довгим крилом",
    "en": "Airplane with Long Wing",
    "ru": "Самолёт с длинным крылом",
-   "pl": "Samolot z długim skrzydłem"
+   "pl": "Samolot z długim skrzydłem",
+   "ko": "긴 날개 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1JXWOUJUq2XDN9o3-B9CkwjAjJkEooGWm/preview",
   "i": "Моделі/інструкції/зображення/litak-31.jpg"
@@ -5780,12 +6168,13 @@ const LEGO_DATA = [
    "uk": "Жаба з великими лапами",
    "en": "Frog with Big Legs",
    "ru": "Жаба с большими лапами",
-   "pl": "Żaba z dużymi łapami"
+   "pl": "Żaba z dużymi łapami",
+   "ko": "큰 다리를 가진 개구리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1fTnt8jYSdGKeA5ec03s2-FszW5VGmpdV/preview",
   "i": "Моделі/інструкції/зображення/zhaba-147.jpg"
@@ -5795,12 +6184,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот з антенами",
    "en": "Walking Robot with Antennas",
    "ru": "Шагающий робот с антеннами",
-   "pl": "Kroczący robot z antenkami"
+   "pl": "Kroczący robot z antenkami",
+   "ko": "안테나가 달린 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1JRoJ6BWcN-DnE1otoLgEI7E1-Y_8hSIW/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-17.jpg"
@@ -5810,12 +6201,13 @@ const LEGO_DATA = [
    "uk": "Позашляховик з багажником",
    "en": "Off-Road Vehicle with Roof Rack",
    "ru": "Внедорожник с багажником",
-   "pl": "Samochód terenowy z bagażnikiem dachowym"
+   "pl": "Samochód terenowy z bagażnikiem dachowym",
+   "ko": "루프랙이 있는 오프로드 차량"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1KJKb7iyvxdBXJkcsqjIKNVR87aRXUFMW/preview",
   "i": "Моделі/інструкції/зображення/pozashlyakhovyk-285.jpg"
@@ -5825,12 +6217,13 @@ const LEGO_DATA = [
    "uk": "Великий вертоліт",
    "en": "Big Helicopter",
    "ru": "Большой вертолёт",
-   "pl": "Duży śmigłowiec"
+   "pl": "Duży śmigłowiec",
+   "ko": "큰 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kIjvgNMK_47E8jQxRwB5z3bwhsnFb9O9/preview",
   "i": "Моделі/інструкції/зображення/vertolit-322.jpg"
@@ -5840,12 +6233,14 @@ const LEGO_DATA = [
    "uk": "Робо-рука з шестернями",
    "en": "Robot Arm with Gears",
    "ru": "Робо-рука с шестерёнками",
-   "pl": "Ramię robota z zębatkami"
+   "pl": "Ramię robota z zębatkami",
+   "ko": "기어가 달린 로봇 팔"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1aJ3Kxl2Eq7uzyJTeRQLA5qhI2El4nLZp/preview",
   "i": "Моделі/інструкції/зображення/robo-ruka-359.png"
@@ -5855,12 +6250,13 @@ const LEGO_DATA = [
    "uk": "Конвертоплан з довгими гвинтами",
    "en": "Tiltrotor with Long Rotors",
    "ru": "Конвертоплан с длинными винтами",
-   "pl": "Przemiennopłat z długimi wirnikami"
+   "pl": "Przemiennopłat z długimi wirnikami",
+   "ko": "긴 로터를 가진 틸트로터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1bUzU7bcszlQaGZ-RbkBULCAcbTy6x7AY/preview",
   "i": "Моделі/інструкції/зображення/konvertoplan-330.jpg"
@@ -5870,12 +6266,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт на колесах",
    "en": "Helicopter on Wheels",
    "ru": "Вертолёт на колёсах",
-   "pl": "Śmigłowiec na kołach"
+   "pl": "Śmigłowiec na kołach",
+   "ko": "바퀴 달린 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1RX0opszuywAwZm3WUE1-hHddrrfITmEr/preview",
   "i": "Моделі/інструкції/зображення/vertolit-284.jpg"
@@ -5885,12 +6282,14 @@ const LEGO_DATA = [
    "uk": "Баштовий кран з довгою стрілою",
    "en": "Tower Crane with Long Jib",
    "ru": "Башенный кран с длинной стрелой",
-   "pl": "Żuraw wieżowy z długim wysięgnikiem"
+   "pl": "Żuraw wieżowy z długim wysięgnikiem",
+   "ko": "긴 지브 타워크레인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/19oIfkQRJi4WcZDAEogIs5SjZFj3WHAeO/preview",
   "i": "Моделі/інструкції/зображення/bashtovyy-kran-336.png"
@@ -5900,12 +6299,14 @@ const LEGO_DATA = [
    "uk": "Квадратний крокуючий робот",
    "en": "Square Walking Robot",
    "ru": "Квадратный шагающий робот",
-   "pl": "Kwadratowy kroczący robot"
+   "pl": "Kwadratowy kroczący robot",
+   "ko": "사각형 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kZ9kyUwoLWCL9L9PthKHar80UxmjYEa-/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-16.jpg"
@@ -5915,12 +6316,14 @@ const LEGO_DATA = [
    "uk": "Катапульта з довгим важелем",
    "en": "Catapult with Long Arm",
    "ru": "Катапульта с длинным рычагом",
-   "pl": "Katapulta z długim ramieniem"
+   "pl": "Katapulta z długim ramieniem",
+   "ko": "긴 팔을 가진 투석기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Моделі для змагань",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1SCN8H7j6UBGssFKuNpxCz-zwIBsu54Sj/preview",
   "i": "Моделі/інструкції/зображення/katapulta-264.jpg"
@@ -5930,12 +6333,13 @@ const LEGO_DATA = [
    "uk": "Монорельс з вагоном",
    "en": "Monorail with Car",
    "ru": "Монорельс с вагоном",
-   "pl": "Kolej jednoszynowa z wagonem"
+   "pl": "Kolej jednoszynowa z wagonem",
+   "ko": "객차가 있는 모노레일"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jtH593TcLuIW6QODuthouwiV5SuxGIPx/preview",
   "i": "Моделі/інструкції/зображення/monorels-246.jpg"
@@ -5945,12 +6349,13 @@ const LEGO_DATA = [
    "uk": "Підйомний кран на великій машині",
    "en": "Crane on a Big Truck",
    "ru": "Подъёмный кран на большой машине",
-   "pl": "Dźwig na dużej ciężarówce"
+   "pl": "Dźwig na dużej ciężarówce",
+   "ko": "큰 트럭 위의 크레인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1aJZC7IwQriugz7VD5y9BFEeJUJgyxpBF/preview",
   "i": "Моделі/інструкції/зображення/pidyomnyy-kran-346.jpg"
@@ -5960,12 +6365,13 @@ const LEGO_DATA = [
    "uk": "Довга гусениця",
    "en": "Long Caterpillar",
    "ru": "Длинная гусеница",
-   "pl": "Długa gąsienica"
+   "pl": "Długa gąsienica",
+   "ko": "긴 애벌레"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Kf184QLy6boVWmRemvMmXG-ryFRNq4Yr/preview",
   "i": "Моделі/інструкції/зображення/husenytsya-539.jpg"
@@ -5975,12 +6381,13 @@ const LEGO_DATA = [
    "uk": "Муха на стрижні",
    "en": "Fly on a Rod",
    "ru": "Муха на стержне",
-   "pl": "Mucha na pręcie"
+   "pl": "Mucha na pręcie",
+   "ko": "막대 위의 파리"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/13gQ2mX50mqXXosSBsrybrp50c5cV2alv/preview",
   "i": "Моделі/інструкції/зображення/mukha-549.jpg"
@@ -5990,12 +6397,14 @@ const LEGO_DATA = [
    "uk": "Велосипедист на тренажері",
    "en": "Cyclist on a Trainer",
    "ru": "Велосипедист на тренажёре",
-   "pl": "Rowerzysta na trenażerze"
+   "pl": "Rowerzysta na trenażerze",
+   "ko": "트레이너를 타는 자전거 선수"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1LyoYJAGnxWhgm6AAmupzdVZPfPG8rLPd/preview",
   "i": "Моделі/інструкції/зображення/velosypedyst-44.jpg"
@@ -6005,12 +6414,14 @@ const LEGO_DATA = [
    "uk": "Малювання: велика машина",
    "en": "Drawing: Big Machine",
    "ru": "Рисование: большая машина",
-   "pl": "Rysowanie: duża maszyna"
+   "pl": "Rysowanie: duża maszyna",
+   "ko": "그림 그리기: 큰 기계"
   },
-  "c": "Нові інструкції",
+  "c": "Моделі, що малюють",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Моделі, що малюють",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1USQYBahxMMtDxSir5T3k-9CxeHmkhn3K/preview",
   "i": "Моделі/інструкції/зображення/malyuvannya-9.jpg"
@@ -6020,12 +6431,13 @@ const LEGO_DATA = [
    "uk": "Богомол з клешнями",
    "en": "Praying Mantis with Claws",
    "ru": "Богомол с клешнями",
-   "pl": "Modliszka ze szczypcami"
+   "pl": "Modliszka ze szczypcami",
+   "ko": "집게발을 가진 사마귀"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ZXswS4-lv72v1d_kh9hQc5EC7fWDs1XI/preview",
   "i": "Моделі/інструкції/зображення/bohomol-118.jpg"
@@ -6035,12 +6447,13 @@ const LEGO_DATA = [
    "uk": "Планетохід з радаром",
    "en": "Planetary Rover with Radar Dish",
    "ru": "Планетоход с радаром",
-   "pl": "Łazik planetarny z radarem"
+   "pl": "Łazik planetarny z radarem",
+   "ko": "레이더 접시가 달린 행성 로버"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1mPGkSAwLgaDW0361Q_FO9YX5igSWhDVS/preview",
   "i": "Моделі/інструкції/зображення/planetokhid-241.jpg"
@@ -6050,12 +6463,13 @@ const LEGO_DATA = [
    "uk": "Мотоцикл з блакитними колесами",
    "en": "Motorcycle with Blue Wheels",
    "ru": "Мотоцикл с голубыми колёсами",
-   "pl": "Motocykl z niebieskimi kołami"
+   "pl": "Motocykl z niebieskimi kołami",
+   "ko": "파란 바퀴 오토바이"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/115C2OpZgrTs0aXl8ze7Pye_NxaDfOHgC/preview",
   "i": "Моделі/інструкції/зображення/mototsykl-517.jpg"
@@ -6065,12 +6479,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт з вантажем на тросі",
    "en": "Helicopter with Cargo on a Cable",
    "ru": "Вертолёт с грузом на тросе",
-   "pl": "Śmigłowiec z ładunkiem na linie"
+   "pl": "Śmigłowiec z ładunkiem na linie",
+   "ko": "케이블로 화물을 운반하는 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jBo4A-T7O6_5h_vH4iRPvIoM4GHjISxx/preview",
   "i": "Моделі/інструкції/зображення/vertolit-315.jpg"
@@ -6080,12 +6495,13 @@ const LEGO_DATA = [
    "uk": "Аероплан з антеною",
    "en": "Aeroplane with Antenna",
    "ru": "Аэроплан с антенной",
-   "pl": "Aeroplan z anteną"
+   "pl": "Aeroplan z anteną",
+   "ko": "안테나가 달린 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1lNvNLsPXKzkE-KWHAb_BvPA_Njrap22M/preview",
   "i": "Моделі/інструкції/зображення/aeroplan-309.jpg"
@@ -6095,12 +6511,13 @@ const LEGO_DATA = [
    "uk": "Низький мотоцикл",
    "en": "Low Motorcycle",
    "ru": "Низкий мотоцикл",
-   "pl": "Niski motocykl"
+   "pl": "Niski motocykl",
+   "ko": "낮은 오토바이"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/17Y-0r4rnHcnA464R0bFh2TeocTVoyk1v/preview",
   "i": "Моделі/інструкції/зображення/mototsykl-292.jpg"
@@ -6110,12 +6527,13 @@ const LEGO_DATA = [
    "uk": "Джип на великих колесах",
    "en": "Jeep on Big Wheels",
    "ru": "Джип на больших колёсах",
-   "pl": "Jeep na dużych kołach"
+   "pl": "Jeep na dużych kołach",
+   "ko": "큰 바퀴 지프"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1TX_Z9spdELEJ0RkkagIj-r7cqfze_Skm/preview",
   "i": "Моделі/інструкції/зображення/dzhyp-523.jpg"
@@ -6125,12 +6543,13 @@ const LEGO_DATA = [
    "uk": "Змія з кольоровою головою",
    "en": "Snake with Colourful Head",
    "ru": "Змея с цветной головой",
-   "pl": "Wąż z kolorową głową"
+   "pl": "Wąż z kolorową głową",
+   "ko": "알록달록한 머리의 뱀"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1XZ9eHKHFWn3u56nhex2o3CNLXa6Y5_Am/preview",
   "i": "Моделі/інструкції/зображення/zmiya-131.jpg"
@@ -6140,12 +6559,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий тиранозавр",
    "en": "Walking Tyrannosaurus",
    "ru": "Шагающий тираннозавр",
-   "pl": "Kroczący tyranozaur"
+   "pl": "Kroczący tyranozaur",
+   "ko": "걷는 티라노사우루스"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1j2cPHVaJNRyBjxC3SDw7HndVlgOiqMm9/preview",
   "i": "Моделі/інструкції/зображення/tyranozavr-79.jpg"
@@ -6155,12 +6576,13 @@ const LEGO_DATA = [
    "uk": "Ліфт-лебідка",
    "en": "Winch Lift",
    "ru": "Лифт-лебёдка",
-   "pl": "Winda z wciągarką"
+   "pl": "Winda z wciągarką",
+   "ko": "윈치 리프트"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1x6aF6XespwXnmfY3jBIG-jNE1QTprk-a/preview",
   "i": "Моделі/інструкції/зображення/lift-450.png"
@@ -6170,12 +6592,13 @@ const LEGO_DATA = [
    "uk": "Заєць, що стрибає",
    "en": "Jumping Hare",
    "ru": "Прыгающий заяц",
-   "pl": "Skaczący zając"
+   "pl": "Skaczący zając",
+   "ko": "점프하는 토끼"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1eaFLaaKTQjPqIYn0dwp7Sq3P0cv_J6ar/preview",
   "i": "Моделі/інструкції/зображення/zayets-128.jpg"
@@ -6185,12 +6608,13 @@ const LEGO_DATA = [
    "uk": "Кіт, що махає лапою",
    "en": "Waving Cat",
    "ru": "Кот, машущий лапой",
-   "pl": "Kot machający łapką"
+   "pl": "Kot machający łapką",
+   "ko": "손 흔드는 고양이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kvS9SL8zs-1I4fhGt5_v4YosON3yWtYA/preview",
   "i": "Моделі/інструкції/зображення/kit-135.jpg"
@@ -6200,12 +6624,14 @@ const LEGO_DATA = [
    "uk": "Лижник з палицями",
    "en": "Skier with Poles",
    "ru": "Лыжник с палками",
-   "pl": "Narciarz z kijkami"
+   "pl": "Narciarz z kijkami",
+   "ko": "폴을 든 스키 선수"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ux7ABzJfpFspeBpjBU2OuGgf8d3kEgDL/preview",
   "i": "Моделі/інструкції/зображення/lyzhnyk-54.jpg"
@@ -6215,12 +6641,13 @@ const LEGO_DATA = [
    "uk": "Плаский вертоліт",
    "en": "Flat Helicopter",
    "ru": "Плоский вертолёт",
-   "pl": "Płaski śmigłowiec"
+   "pl": "Płaski śmigłowiec",
+   "ko": "납작한 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ZhvfVoSpBtEB84f239fCZ3eEFyNSrS1B/preview",
   "i": "Моделі/інструкції/зображення/vertolit-537.jpg"
@@ -6230,12 +6657,13 @@ const LEGO_DATA = [
    "uk": "Похила карусель",
    "en": "Tilted Carousel",
    "ru": "Наклонная карусель",
-   "pl": "Przechylona karuzela"
+   "pl": "Przechylona karuzela",
+   "ko": "기울어진 회전목마"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1c_1w1RKIkqSWa-T23mfzKMHnzNdoDlah/preview",
   "i": "Моделі/інструкції/зображення/karusel-206.jpg"
@@ -6245,12 +6673,13 @@ const LEGO_DATA = [
    "uk": "Плаский скорпіон",
    "en": "Flat Scorpion",
    "ru": "Плоский скорпион",
-   "pl": "Płaski skorpion"
+   "pl": "Płaski skorpion",
+   "ko": "납작한 전갈"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1pp1YhN8NLWQw5uiPHDt3O8DwE7LJnaVy/preview",
   "i": "Моделі/інструкції/зображення/skorpion-172.jpg"
@@ -6260,12 +6689,14 @@ const LEGO_DATA = [
    "uk": "Горила з довгими руками",
    "en": "Gorilla with Long Arms",
    "ru": "Горилла с длинными руками",
-   "pl": "Goryl z długimi rękami"
+   "pl": "Goryl z długimi rękami",
+   "ko": "긴 팔을 가진 고릴라"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1xTMvw-Zycv8Uoc7kPARb-VbAscVtRdgO/preview",
   "i": "Моделі/інструкції/зображення/horyla-123.jpg"
@@ -6275,12 +6706,13 @@ const LEGO_DATA = [
    "uk": "Пелікан з довгим дзьобом",
    "en": "Pelican with Long Beak",
    "ru": "Пеликан с длинным клювом",
-   "pl": "Pelikan z długim dziobem"
+   "pl": "Pelikan z długim dziobem",
+   "ko": "긴 부리를 가진 펠리컨"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Lu7wZ-EQWe4LYZ99Cb2DoeC2I2DcJ-e2/preview",
   "i": "Моделі/інструкції/зображення/pelikan-473.jpg"
@@ -6290,12 +6722,14 @@ const LEGO_DATA = [
    "uk": "Самоскид з великим кузовом",
    "en": "Dump Truck with Big Bed",
    "ru": "Самосвал с большим кузовом",
-   "pl": "Wywrotka z dużą skrzynią"
+   "pl": "Wywrotka z dużą skrzynią",
+   "ko": "큰 적재함 덤프트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1bFlNA0ZwZm-tr1kaPheGoKz3ENhktmPs/preview",
   "i": "Моделі/інструкції/зображення/samoskyd-350.jpg"
@@ -6305,12 +6739,14 @@ const LEGO_DATA = [
    "uk": "Катер на колесах",
    "en": "Motorboat on Wheels",
    "ru": "Катер на колёсах",
-   "pl": "Motorówka na kołach"
+   "pl": "Motorówka na kołach",
+   "ko": "바퀴 달린 모터보트"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/116uzWNE9TGsRG5wDxQn5HdQEbOrFGysk/preview",
   "i": "Моделі/інструкції/зображення/kater-218.jpg"
@@ -6320,12 +6756,14 @@ const LEGO_DATA = [
    "uk": "Воротар на рейці",
    "en": "Goalkeeper on a Rail",
    "ru": "Вратарь на рейке",
-   "pl": "Bramkarz na szynie"
+   "pl": "Bramkarz na szynie",
+   "ko": "레일 위의 골키퍼"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/12IbFRu2h1byTwplA3zWKueVi9qkDEPVg/preview",
   "i": "Моделі/інструкції/зображення/vorotar-50.jpg"
@@ -6335,12 +6773,14 @@ const LEGO_DATA = [
    "uk": "Пласка робо-рука",
    "en": "Flat Robot Arm",
    "ru": "Плоская робо-рука",
-   "pl": "Płaskie ramię robota"
+   "pl": "Płaskie ramię robota",
+   "ko": "납작한 로봇 팔"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1u7rfYnNRu5xZW48-qsTvVP0PmyzNMK7T/preview",
   "i": "Моделі/інструкції/зображення/robo-ruka-357.jpg"
@@ -6350,12 +6790,13 @@ const LEGO_DATA = [
    "uk": "Великий швидкісний поїзд",
    "en": "Big High-Speed Train",
    "ru": "Большой скоростной поезд",
-   "pl": "Duży szybki pociąg"
+   "pl": "Duży szybki pociąg",
+   "ko": "큰 고속열차"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ooxIrROhKVJUsVyLfp70GEiCcA1X0nMq/preview",
   "i": "Моделі/інструкції/зображення/shvydkisnyy-poyizd-32.jpg"
@@ -6365,12 +6806,13 @@ const LEGO_DATA = [
    "uk": "Вентилятор-колона",
    "en": "Tower Fan",
    "ru": "Вентилятор-колонна",
-   "pl": "Wentylator kolumnowy"
+   "pl": "Wentylator kolumnowy",
+   "ko": "타워형 선풍기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jRKMJUbUKBWvVh9YiXE_U8A1hogSNq9r/preview",
   "i": "Моделі/інструкції/зображення/ventylyator-376.jpg"
@@ -6380,12 +6822,14 @@ const LEGO_DATA = [
    "uk": "Робо-рука з кнопкою",
    "en": "Robot Arm with Button",
    "ru": "Робо-рука с кнопкой",
-   "pl": "Ramię robota z przyciskiem"
+   "pl": "Ramię robota z przyciskiem",
+   "ko": "버튼이 있는 로봇 팔"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1qXaMyS0bQFY7FRrUVrgbq87Mv8C_zLF4/preview",
   "i": "Моделі/інструкції/зображення/robo-ruka-358.jpg"
@@ -6395,12 +6839,13 @@ const LEGO_DATA = [
    "uk": "Великий равлик",
    "en": "Big Snail",
    "ru": "Большая улитка",
-   "pl": "Duży ślimak"
+   "pl": "Duży ślimak",
+   "ko": "큰 달팽이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Rvzb_qgooRP04goz0RsxKwWN8_0Z-9IJ/preview",
   "i": "Моделі/інструкції/зображення/ravlyk-183.jpg"
@@ -6410,12 +6855,14 @@ const LEGO_DATA = [
    "uk": "Тягач із причепом",
    "en": "Semi Truck with Trailer",
    "ru": "Тягач с прицепом",
-   "pl": "Ciągnik siodłowy z naczepą"
+   "pl": "Ciągnik siodłowy z naczepą",
+   "ko": "트레일러가 달린 트랙터 트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1bgRbQao61s_L7eUAG0HBV51nUVOxo1_D/preview",
   "i": "Моделі/інструкції/зображення/tyahach-260.jpg"
@@ -6425,12 +6872,13 @@ const LEGO_DATA = [
    "uk": "Ліфт у шахті",
    "en": "Lift in a Shaft",
    "ru": "Лифт в шахте",
-   "pl": "Winda w szybie"
+   "pl": "Winda w szybie",
+   "ko": "승강로 속 엘리베이터"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1HDtpFsCz1hd0uMpRTN-FYQDl4XSs2UXb/preview",
   "i": "Моделі/інструкції/зображення/lift-392.jpg"
@@ -6440,12 +6888,14 @@ const LEGO_DATA = [
    "uk": "Хаммер з великими колесами",
    "en": "Hummer with Big Wheels",
    "ru": "Хаммер с большими колёсами",
-   "pl": "Hummer z dużymi kołami"
+   "pl": "Hummer z dużymi kołami",
+   "ko": "큰 바퀴 허머"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Військова техніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1hLH5-bY5N_jWRTagwoTI2qBNsdioLZYS/preview",
   "i": "Моделі/інструкції/зображення/khammer-575.jpg"
@@ -6455,12 +6905,13 @@ const LEGO_DATA = [
    "uk": "Бетмобіль з антенами",
    "en": "Batmobile with Antennas",
    "ru": "Бэтмобиль с антеннами",
-   "pl": "Batmobil z antenami"
+   "pl": "Batmobil z antenami",
+   "ko": "안테나가 달린 배트모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1TiMC8fhIFZAFJ9hw0KMgZ_2Gw9ztvCZb/preview",
   "i": "Моделі/інструкції/зображення/betmobil-208.jpg"
@@ -6470,12 +6921,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль з високим антикрилом",
    "en": "Race Car with High Rear Wing",
    "ru": "Гоночный автомобиль с высоким антикрылом",
-   "pl": "Samochód wyścigowy z wysokim spojlerem"
+   "pl": "Samochód wyścigowy z wysokim spojlerem",
+   "ko": "높은 리어윙 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Kc9Iiyju2lDATj2chpjmcIh4OKursGMa/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-281.jpg"
@@ -6485,12 +6937,13 @@ const LEGO_DATA = [
    "uk": "Корабель із прапорцем",
    "en": "Ship with Flag",
    "ru": "Корабль с флажком",
-   "pl": "Statek z flagą"
+   "pl": "Statek z flagą",
+   "ko": "깃발이 있는 배"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1F7QwZV7GWmBICBS1W_Sb_lIALtA58zRc/preview",
   "i": "Моделі/інструкції/зображення/korabel-221.jpg"
@@ -6500,12 +6953,13 @@ const LEGO_DATA = [
    "uk": "Гідроплан на поплавках",
    "en": "Seaplane on Floats",
    "ru": "Гидроплан на поплавках",
-   "pl": "Wodnosamolot na pływakach"
+   "pl": "Wodnosamolot na pływakach",
+   "ko": "부표가 달린 수상비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1HBwK20aP9N7YEoQpxlED3-xbrgp6IKaG/preview",
   "i": "Моделі/інструкції/зображення/hidroplan-215.jpg"
@@ -6515,12 +6969,13 @@ const LEGO_DATA = [
    "uk": "Мавпа на ліані",
    "en": "Monkey on a Vine",
    "ru": "Обезьяна на лиане",
-   "pl": "Małpa na lianie"
+   "pl": "Małpa na lianie",
+   "ko": "덩굴 위의 원숭이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1MvHqM9eyuVcJGpTAQvQC-Yw6M71A0Enm/preview",
   "i": "Моделі/інструкції/зображення/mavpa-154.jpg"
@@ -6530,12 +6985,13 @@ const LEGO_DATA = [
    "uk": "Качка з великим оком",
    "en": "Duck with Big Eye",
    "ru": "Утка с большим глазом",
-   "pl": "Kaczka z dużym okiem"
+   "pl": "Kaczka z dużym okiem",
+   "ko": "큰 눈을 가진 오리"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1gZM5GFCtIZHBYq_cA1U8hLyq2R46X6tz/preview",
   "i": "Моделі/інструкції/зображення/kachka-186.jpg"
@@ -6545,12 +7001,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль із зеленим антикрилом",
    "en": "Race Car with Green Rear Wing",
    "ru": "Гоночный автомобиль с зелёным антикрылом",
-   "pl": "Samochód wyścigowy z zielonym spojlerem"
+   "pl": "Samochód wyścigowy z zielonym spojlerem",
+   "ko": "초록색 리어윙 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1yrPw60QPiG8_-J1MO7QU1qz_sV43Lwwe/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-283.jpg"
@@ -6560,12 +7017,14 @@ const LEGO_DATA = [
    "uk": "Жаба-робот",
    "en": "Robot Frog",
    "ru": "Жаба-робот",
-   "pl": "Żaba-robot"
+   "pl": "Żaba-robot",
+   "ko": "로봇 개구리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Роботи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1edvWJcZPrRhNgBvVxKkVQifA2jIGgjHQ/preview",
   "i": "Моделі/інструкції/зображення/zhaba-148.jpg"
@@ -6575,12 +7034,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий зауропод",
    "en": "Walking Sauropod",
    "ru": "Шагающий завропод",
-   "pl": "Kroczący zauropod"
+   "pl": "Kroczący zauropod",
+   "ko": "걷는 용각류"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1yiLZBvbjtUtxIDxcXaMaHS8IrrBlI_Om/preview",
   "i": "Моделі/інструкції/зображення/zauropod-75.png"
@@ -6590,12 +7051,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот із синіми ногами",
    "en": "Walking Robot with Blue Legs",
    "ru": "Шагающий робот с синими ногами",
-   "pl": "Kroczący robot z niebieskimi nogami"
+   "pl": "Kroczący robot z niebieskimi nogami",
+   "ko": "파란 다리를 가진 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/108rnuLubvtV9Te8YKfOFAo8eijyNwAZx/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-22.jpg"
@@ -6605,12 +7068,14 @@ const LEGO_DATA = [
    "uk": "Каса з датчиком",
    "en": "Cash Register with Sensor",
    "ru": "Касса с датчиком",
-   "pl": "Kasa fiskalna z czujnikiem"
+   "pl": "Kasa fiskalna z czujnikiem",
+   "ko": "센서가 달린 계산대"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Різне",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1mg038-CLuCOVEu1wI2bFgeMxEOhNjfbr/preview",
   "i": "Моделі/інструкції/зображення/kasa-410.jpg"
@@ -6620,12 +7085,13 @@ const LEGO_DATA = [
    "uk": "Збиральна машина з контейнером",
    "en": "Street Sweeper with Container",
    "ru": "Уборочная машина с контейнером",
-   "pl": "Zamiatarka uliczna z pojemnikiem"
+   "pl": "Zamiatarka uliczna z pojemnikiem",
+   "ko": "컨테이너가 있는 청소차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1yIIq4C8XeEGZuxLvvJP2y9xCJJxYHA79/preview",
   "i": "Моделі/інструкції/зображення/zbyralna-mashyna-304.jpg"
@@ -6635,14 +7101,14 @@ const LEGO_DATA = [
    "uk": "Олень Рудольф (2)",
    "en": "Rudolph the Reindeer (2)",
    "ru": "Олень Рудольф (2)",
-   "pl": "Renifer Rudolf (2)"
+   "pl": "Renifer Rudolf (2)",
+   "ko": "루돌프 순록 (2)"
   },
-  "c": "Нові інструкції",
+  "c": "Новорічні",
   "ac": [
-   "Нові інструкції",
    "Новорічні",
    "Тварини",
-   "Різне"
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1CJldxrpvuypZXk3YGXLskSWVzwcTwHXt/preview",
   "i": "Моделі/інструкції/зображення/olen-rudolf-494.jpg"
@@ -6652,12 +7118,13 @@ const LEGO_DATA = [
    "uk": "Низький вентилятор",
    "en": "Low Fan",
    "ru": "Низкий вентилятор",
-   "pl": "Niski wentylator"
+   "pl": "Niski wentylator",
+   "ko": "낮은 선풍기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1dfIYH8sfWVAY2jik7uswUXi2R3cQA71F/preview",
   "i": "Моделі/інструкції/зображення/ventylyator-404.jpg"
@@ -6667,12 +7134,13 @@ const LEGO_DATA = [
    "uk": "Позашляховик з очима",
    "en": "Off-Road Vehicle with Eyes",
    "ru": "Внедорожник с глазами",
-   "pl": "Samochód terenowy z oczami"
+   "pl": "Samochód terenowy z oczami",
+   "ko": "눈이 달린 오프로드 차량"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1rwIypO_CBHyHMnCSqWDjvvdzThqiShe2/preview",
   "i": "Моделі/інструкції/зображення/pozashlyakhovyk-277.jpg"
@@ -6682,12 +7150,14 @@ const LEGO_DATA = [
    "uk": "Лижник у присіді",
    "en": "Crouching Skier",
    "ru": "Лыжник в приседе",
-   "pl": "Narciarz w przysiadzie"
+   "pl": "Narciarz w przysiadzie",
+   "ko": "웅크린 스키 선수"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1uwWZBbo4t6VXJEcMQkylWAjo23-8q5KB/preview",
   "i": "Моделі/інструкції/зображення/lyzhnyk-87.png"
@@ -6697,12 +7167,13 @@ const LEGO_DATA = [
    "uk": "Сова з крилами",
    "en": "Owl with Wings",
    "ru": "Сова с крыльями",
-   "pl": "Sowa ze skrzydłami"
+   "pl": "Sowa ze skrzydłami",
+   "ko": "날개가 달린 올빼미"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/11BBUGC6AjYS1_TUES2j0mcHdrh1BgCAf/preview",
   "i": "Моделі/інструкції/зображення/sova-177.jpg"
@@ -6712,12 +7183,13 @@ const LEGO_DATA = [
    "uk": "Ілистий стрибун з великими колесами",
    "en": "Mudskipper with Big Wheels",
    "ru": "Илистый прыгун с большими колёсами",
-   "pl": "Skoczek mułowy z dużymi kołami"
+   "pl": "Skoczek mułowy z dużymi kołami",
+   "ko": "큰 바퀴 말뚝망둥어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1q1AAUikAZRO0uZBj4-nCdgHG88dV4qF_/preview",
   "i": "Моделі/інструкції/зображення/ilystyy-strybun-169.jpg"
@@ -6727,12 +7199,13 @@ const LEGO_DATA = [
    "uk": "Трактор зі штангою",
    "en": "Tractor with Boom Bar",
    "ru": "Трактор со штангой",
-   "pl": "Ciągnik z belką"
+   "pl": "Ciągnik z belką",
+   "ko": "붐 바가 달린 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Rkv8BOhEgaviokxdng9Rxz7eMSOPcl0Z/preview",
   "i": "Моделі/інструкції/зображення/traktor-255.jpg"
@@ -6742,12 +7215,13 @@ const LEGO_DATA = [
    "uk": "Слон з помаранчевою головою",
    "en": "Elephant with Orange Head",
    "ru": "Слон с оранжевой головой",
-   "pl": "Słoń z pomarańczową głową"
+   "pl": "Słoń z pomarańczową głową",
+   "ko": "주황색 머리의 코끼리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kJ32r0mYe7UL5jXwZ6_7zDLIam11i6h-/preview",
   "i": "Моделі/інструкції/зображення/slon-174.jpg"
@@ -6757,12 +7231,13 @@ const LEGO_DATA = [
    "uk": "Бик з очима",
    "en": "Bull with Eyes",
    "ru": "Бык с глазами",
-   "pl": "Byk z oczami"
+   "pl": "Byk z oczami",
+   "ko": "눈이 달린 황소"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/16H8ij8CyPz-9xX_EjBshv0VTPsKyCgX-/preview",
   "i": "Моделі/інструкції/зображення/byk-119.jpg"
@@ -6772,12 +7247,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль на старті",
    "en": "Race Car at the Start Gate",
    "ru": "Гоночный автомобиль на старте",
-   "pl": "Samochód wyścigowy na starcie"
+   "pl": "Samochód wyścigowy na starcie",
+   "ko": "출발 게이트의 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1pjMvGkny6BApZQZdrA08UZAcGzIM4_k6/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-279.jpg"
@@ -6787,12 +7263,13 @@ const LEGO_DATA = [
    "uk": "Комбайн з очима",
    "en": "Combine Harvester with Eyes",
    "ru": "Комбайн с глазами",
-   "pl": "Kombajn z oczami"
+   "pl": "Kombajn z oczami",
+   "ko": "눈이 달린 콤바인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1pbS4TPQkRqwtJai2djEqLa-k2Wa9yEnz/preview",
   "i": "Моделі/інструкції/зображення/kombayn-250.jpg"
@@ -6802,12 +7279,13 @@ const LEGO_DATA = [
    "uk": "Літак-біплан на поплавках",
    "en": "Biplane on Floats",
    "ru": "Самолёт-биплан на поплавках",
-   "pl": "Dwupłatowiec na pływakach"
+   "pl": "Dwupłatowiec na pływakach",
+   "ko": "부표가 달린 복엽기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1mNXM6UJIg8O4BI0a9Kky-jYCQzrnmipg/preview",
   "i": "Моделі/інструкції/зображення/litak-332.jpg"
@@ -6817,12 +7295,13 @@ const LEGO_DATA = [
    "uk": "Бетмобіль з крилами",
    "en": "Batmobile with Wings",
    "ru": "Бэтмобиль с крыльями",
-   "pl": "Batmobil ze skrzydłami"
+   "pl": "Batmobil ze skrzydłami",
+   "ko": "날개가 달린 배트모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Z3sfkpwh53zwHrj4K4sVvNyxLK4oMiyV/preview",
   "i": "Моделі/інструкції/зображення/betmobil-209.jpg"
@@ -6832,12 +7311,13 @@ const LEGO_DATA = [
    "uk": "Низький танк",
    "en": "Low Tank",
    "ru": "Низкий танк",
-   "pl": "Niski czołg"
+   "pl": "Niski czołg",
+   "ko": "낮은 탱크"
   },
-  "c": "Нові інструкції",
+  "c": "Військова техніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Військова техніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1huzg324DdncrvrAyavB3hDTJnCAOPb1w/preview",
   "i": "Моделі/інструкції/зображення/tank-488.jpg"
@@ -6847,12 +7327,13 @@ const LEGO_DATA = [
    "uk": "Довгий автомобіль",
    "en": "Long Car",
    "ru": "Длинный автомобиль",
-   "pl": "Długi samochód"
+   "pl": "Długi samochód",
+   "ko": "긴 자동차"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1R0p_GZcvbI6nGSvpoh3pAa30Lueqj5eO/preview",
   "i": "Моделі/інструкції/зображення/avtomobil-288.jpg"
@@ -6862,12 +7343,14 @@ const LEGO_DATA = [
    "uk": "Воротар і нападник",
    "en": "Goalkeeper and Striker",
    "ru": "Вратарь и нападающий",
-   "pl": "Bramkarz i napastnik"
+   "pl": "Bramkarz i napastnik",
+   "ko": "골키퍼와 공격수"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1D9KghZG_wKGidVpngjQfg27bO-Sgu7ul/preview",
   "i": "Моделі/інструкції/зображення/vorotar-48.jpg"
@@ -6877,12 +7360,13 @@ const LEGO_DATA = [
    "uk": "Літак із шасі",
    "en": "Airplane with Landing Gear",
    "ru": "Самолёт с шасси",
-   "pl": "Samolot z podwoziem"
+   "pl": "Samolot z podwoziem",
+   "ko": "착륙 장치가 달린 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1QJCwXldjrkdvBAwQMeIF17vPxmC8CxLH/preview",
   "i": "Моделі/інструкції/зображення/litak-333.jpg"
@@ -6892,12 +7376,13 @@ const LEGO_DATA = [
    "uk": "Корабель з гвинтом",
    "en": "Ship with Propeller",
    "ru": "Корабль с винтом",
-   "pl": "Statek ze śrubą"
+   "pl": "Statek ze śrubą",
+   "ko": "프로펠러가 달린 배"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/160734ode3Q87MVMo3WxEz3g0Ms1MF0PS/preview",
   "i": "Моделі/інструкції/зображення/korabel-544.jpg"
@@ -6907,12 +7392,13 @@ const LEGO_DATA = [
    "uk": "Літак на підставці",
    "en": "Airplane on a Stand",
    "ru": "Самолёт на подставке",
-   "pl": "Samolot na podstawce"
+   "pl": "Samolot na podstawce",
+   "ko": "받침대 위의 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1y8LPPdG91iiJi_BjNnFzpF3RatijbS3Y/preview",
   "i": "Моделі/інструкції/зображення/litak-329.jpg"
@@ -6922,12 +7408,14 @@ const LEGO_DATA = [
    "uk": "Радар з тарілкою",
    "en": "Radar Dish on a Base",
    "ru": "Радар с тарелкой",
-   "pl": "Radar z talerzem"
+   "pl": "Radar z talerzem",
+   "ko": "기지 위의 레이더 접시"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1gsSaiXJxBaHi4RmipEDc6a0SxJm4bdYQ/preview",
   "i": "Моделі/інструкції/зображення/radar-507.jpg"
@@ -6937,12 +7425,14 @@ const LEGO_DATA = [
    "uk": "Бойовий вертоліт",
    "en": "Attack Helicopter",
    "ru": "Боевой вертолёт",
-   "pl": "Śmigłowiec bojowy"
+   "pl": "Śmigłowiec bojowy",
+   "ko": "공격 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Військова техніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/16D2aED8qtLXCuXM8VJPBjGy15HU79PSg/preview",
   "i": "Моделі/інструкції/зображення/vertolit-321.jpg"
@@ -6952,12 +7442,14 @@ const LEGO_DATA = [
    "uk": "Дракон на рамі",
    "en": "Dragon on a Frame",
    "ru": "Дракон на раме",
-   "pl": "Smok na ramie"
+   "pl": "Smok na ramie",
+   "ko": "프레임 위의 드래곤"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1GFERwNBGmXjjGoRvP_AR33bvkgNYFVK-/preview",
   "i": "Моделі/інструкції/зображення/drakon-143.jpg"
@@ -6967,13 +7459,14 @@ const LEGO_DATA = [
    "uk": "Новорічна ялинка (2)",
    "en": "Christmas Tree (2)",
    "ru": "Новогодняя елка (2)",
-   "pl": "Choinka świąteczna (2)"
+   "pl": "Choinka świąteczna (2)",
+   "ko": "크리스마스 트리 (2)"
   },
-  "c": "Нові інструкції",
+  "c": "Новорічні",
   "ac": [
-   "Нові інструкції",
    "Новорічні",
-   "Різне"
+   "Рослини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Bqkk-ZXwKVtX6te-xkY1UyBbPv0Uu7Zw/preview",
   "i": "Моделі/інструкції/зображення/novorichna-yalynka-491.jpg"
@@ -6983,12 +7476,14 @@ const LEGO_DATA = [
    "uk": "Вантажівка з краном",
    "en": "Truck with Crane",
    "ru": "Грузовик с краном",
-   "pl": "Ciężarówka z dźwigiem"
+   "pl": "Ciężarówka z dźwigiem",
+   "ko": "크레인이 달린 트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1gElatBZeZPTI9YVOMVA_IhzUUceCv751/preview",
   "i": "Моделі/інструкції/зображення/vantazhivka-482.jpg"
@@ -6998,12 +7493,13 @@ const LEGO_DATA = [
    "uk": "Низький бетмобіль",
    "en": "Low Batmobile",
    "ru": "Низкий бэтмобиль",
-   "pl": "Niski Batmobil"
+   "pl": "Niski Batmobil",
+   "ko": "낮은 배트모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ZDOfskKKbDuhSxXIYRCC-jdsmyoz-8Et/preview",
   "i": "Моделі/інструкції/зображення/betmobil-522.jpg"
@@ -7013,12 +7509,13 @@ const LEGO_DATA = [
    "uk": "Літак на стовпі",
    "en": "Airplane on a Pole",
    "ru": "Самолёт на столбе",
-   "pl": "Samolot na słupie"
+   "pl": "Samolot na słupie",
+   "ko": "기둥 위의 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/10khJRe6JRnd8v4gY5R_rT9yFyXJr_M_c/preview",
   "i": "Моделі/інструкції/зображення/litak-327.jpg"
@@ -7028,12 +7525,13 @@ const LEGO_DATA = [
    "uk": "Аероплан на щоглі",
    "en": "Aeroplane on a Mast",
    "ru": "Аэроплан на мачте",
-   "pl": "Aeroplan na maszcie"
+   "pl": "Aeroplan na maszcie",
+   "ko": "마스트 위의 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1vBJ8oMgUwRFgBtaMGaP8Z_m4dMfX2ncq/preview",
   "i": "Моделі/інструкції/зображення/aeroplan-310.jpg"
@@ -7043,12 +7541,13 @@ const LEGO_DATA = [
    "uk": "Маленький комбайн",
    "en": "Small Combine Harvester",
    "ru": "Маленький комбайн",
-   "pl": "Mały kombajn"
+   "pl": "Mały kombajn",
+   "ko": "작은 콤바인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1djIrwSHsJT9camWfPRpy66TxJFOQYWMq/preview",
   "i": "Моделі/інструкції/зображення/kombayn-251.png"
@@ -7058,12 +7557,13 @@ const LEGO_DATA = [
    "uk": "Трактор з великими колесами",
    "en": "Tractor with Big Wheels",
    "ru": "Трактор с большими колёсами",
-   "pl": "Ciągnik z dużymi kołami"
+   "pl": "Ciągnik z dużymi kołami",
+   "ko": "큰 바퀴 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1mnS3KRrVu_iB7_thepQvih6M2d5zi31Y/preview",
   "i": "Моделі/інструкції/зображення/traktor-259.jpg"
@@ -7073,12 +7573,14 @@ const LEGO_DATA = [
    "uk": "X-wing з опорою",
    "en": "X-wing with Landing Leg",
    "ru": "X-wing с опорой",
-   "pl": "X-wing z podporą"
+   "pl": "X-wing z podporą",
+   "ko": "착륙 다리가 있는 X-wing"
   },
-  "c": "Нові інструкції",
+  "c": "Зоряні війни",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Зоряні війни",
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Ctvt66a3MNPHPjf8Li_nZc8o1zFLHiMR/preview",
   "i": "Моделі/інструкції/зображення/x-wing-201.jpg"
@@ -7088,12 +7590,14 @@ const LEGO_DATA = [
    "uk": "X-wing з кабіною",
    "en": "X-wing with Cockpit",
    "ru": "X-wing с кабиной",
-   "pl": "X-wing z kabiną"
+   "pl": "X-wing z kabiną",
+   "ko": "조종석이 있는 X-wing"
   },
-  "c": "Нові інструкції",
+  "c": "Зоряні війни",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Зоряні війни",
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1OMECYu9qTc-Am9jUECBPRiqhU-oOjmNo/preview",
   "i": "Моделі/інструкції/зображення/x-wing-200.jpg"
@@ -7103,12 +7607,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот з великими ступнями",
    "en": "Walking Robot with Big Feet",
    "ru": "Шагающий робот с большими ступнями",
-   "pl": "Kroczący robot z dużymi stopami"
+   "pl": "Kroczący robot z dużymi stopami",
+   "ko": "큰 발을 가진 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1sVuy6AHEciRHWXC2e11PqYwHm7-5UR3E/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-42.jpg"
@@ -7118,12 +7624,13 @@ const LEGO_DATA = [
    "uk": "Павук на важелі",
    "en": "Spider on a Lever",
    "ru": "Паук на рычаге",
-   "pl": "Pająk na dźwigni"
+   "pl": "Pająk na dźwigni",
+   "ko": "지레 위의 거미"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1e6cJov2ZyuGBUPqnU1reOICG8r3HD-Ua/preview",
   "i": "Моделі/інструкції/зображення/pavuk-157.jpg"
@@ -7133,12 +7640,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий дракон",
    "en": "Walking Dragon",
    "ru": "Шагающий дракон",
-   "pl": "Kroczący smok"
+   "pl": "Kroczący smok",
+   "ko": "걷는 드래곤"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1DxEFRL3ZPOEoCgTeTFQVfJydPX5AFuKQ/preview",
   "i": "Моделі/інструкції/зображення/drakon-126.jpg"
@@ -7148,12 +7657,13 @@ const LEGO_DATA = [
    "uk": "Павук з довгими лапами",
    "en": "Spider with Long Legs",
    "ru": "Паук с длинными лапами",
-   "pl": "Pająk z długimi nogami"
+   "pl": "Pająk z długimi nogami",
+   "ko": "긴 다리를 가진 거미"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1UtskXKmGuU1n_234QUU7Cv4JF299GDgf/preview",
   "i": "Моделі/інструкції/зображення/pavuk-160.jpg"
@@ -7163,12 +7673,14 @@ const LEGO_DATA = [
    "uk": "Високий підйомний кран з гаком",
    "en": "Tall Crane with Hook",
    "ru": "Высокий подъёмный кран с крюком",
-   "pl": "Wysoki dźwig z hakiem"
+   "pl": "Wysoki dźwig z hakiem",
+   "ko": "갈고리가 달린 높은 크레인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/18m8FebvlocuS-57-ivueBkPN_tfqd5tC/preview",
   "i": "Моделі/інструкції/зображення/pidyomnyy-kran-344.jpg"
@@ -7178,12 +7690,13 @@ const LEGO_DATA = [
    "uk": "Слон з блакитним хоботом",
    "en": "Elephant with Blue Trunk",
    "ru": "Слон с голубым хоботом",
-   "pl": "Słoń z niebieską trąbą"
+   "pl": "Słoń z niebieską trąbą",
+   "ko": "파란 코를 가진 코끼리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ViRwmEKw9eVoGZc6yKo6UM5xVwPYNgkX/preview",
   "i": "Моделі/інструкції/зображення/slon-486.jpg"
@@ -7193,12 +7706,14 @@ const LEGO_DATA = [
    "uk": "Тягач з очима",
    "en": "Semi Truck with Eyes",
    "ru": "Тягач с глазами",
-   "pl": "Ciągnik siodłowy z oczami"
+   "pl": "Ciągnik siodłowy z oczami",
+   "ko": "눈이 달린 트레일러 트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jo0FgbS6B47p5kuI3b7OFkIlS7CvLxgH/preview",
   "i": "Моделі/інструкції/зображення/tyahach-303.jpg"
@@ -7208,12 +7723,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот з помаранчевими руками",
    "en": "Walking Robot with Orange Hands",
    "ru": "Шагающий робот с оранжевыми руками",
-   "pl": "Kroczący robot z pomarańczowymi rękami"
+   "pl": "Kroczący robot z pomarańczowymi rękami",
+   "ko": "주황색 손을 가진 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1PrMXgWlnGn8LPLxKupgJ72L4sg3uXsVp/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-556.jpg"
@@ -7223,12 +7740,13 @@ const LEGO_DATA = [
    "uk": "Маленький автобус",
    "en": "Small Bus",
    "ru": "Маленький автобус",
-   "pl": "Mały autobus"
+   "pl": "Mały autobus",
+   "ko": "작은 버스"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1sourHM7uPOTjmCrPhwKkxlTvr26l2McJ/preview",
   "i": "Моделі/інструкції/зображення/avtobus-272.jpg"
@@ -7238,12 +7756,13 @@ const LEGO_DATA = [
    "uk": "Яхта із зеленим вітрилом",
    "en": "Yacht with Green Sail",
    "ru": "Яхта с зелёным парусом",
-   "pl": "Jacht z zielonym żaglem"
+   "pl": "Jacht z zielonym żaglem",
+   "ko": "초록색 돛이 달린 요트"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Zh3L5zRbOthZn78Q_IdKC6oDvLcPKoNR/preview",
   "i": "Моделі/інструкції/зображення/yakhta-509.jpg"
@@ -7253,12 +7772,14 @@ const LEGO_DATA = [
    "uk": "Вертикальний спірограф",
    "en": "Upright Spirograph",
    "ru": "Вертикальный спирограф",
-   "pl": "Pionowy spirograf"
+   "pl": "Pionowy spirograf",
+   "ko": "수직 스피로그래프"
   },
-  "c": "Нові інструкції",
+  "c": "Моделі, що малюють",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Моделі, що малюють",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ot2CdocAfLkBuaZEqTZMY7fDVDj-q-k9/preview",
   "i": "Моделі/інструкції/зображення/spirohraf-11.jpg"
@@ -7268,12 +7789,14 @@ const LEGO_DATA = [
    "uk": "Вантажівка з платформою",
    "en": "Flatbed Truck",
    "ru": "Грузовик с платформой",
-   "pl": "Ciężarówka z platformą"
+   "pl": "Ciężarówka z platformą",
+   "ko": "평판 트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1WLIiWA3MrCFSuHTVQpooqJPO3axD9hLC/preview",
   "i": "Моделі/інструкції/зображення/vantazhivka-340.jpg"
@@ -7283,12 +7806,13 @@ const LEGO_DATA = [
    "uk": "Фенек з помаранчевою мордою",
    "en": "Fennec Fox with Orange Snout",
    "ru": "Фенек с оранжевой мордой",
-   "pl": "Fenek z pomarańczowym pyskiem"
+   "pl": "Fenek z pomarańczowym pyskiem",
+   "ko": "주황색 주둥이 사막여우"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Mbp_jrzDjxVvmTkvuPVgSRpW_TVjNiVD/preview",
   "i": "Моделі/інструкції/зображення/pavuk-162.jpg"
@@ -7298,12 +7822,13 @@ const LEGO_DATA = [
    "uk": "Шестиколісний баггі",
    "en": "Six-Wheel Buggy",
    "ru": "Шестиколёсный багги",
-   "pl": "Sześciokołowy buggy"
+   "pl": "Sześciokołowy buggy",
+   "ko": "6륜 버기카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ezyzSUUkQO9wKwg2gS3-RUGc3bkueMtD/preview",
   "i": "Моделі/інструкції/зображення/bahhi-472.jpg"
@@ -7313,12 +7838,13 @@ const LEGO_DATA = [
    "uk": "Скорпіон з очима",
    "en": "Scorpion with Eyes",
    "ru": "Скорпион с глазами",
-   "pl": "Skorpion z oczami"
+   "pl": "Skorpion z oczami",
+   "ko": "눈이 달린 전갈"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1WAPxcf04gAxT5HWsvbv4zi7Q4dzsjebJ/preview",
   "i": "Моделі/інструкції/зображення/skorpion-171.jpg"
@@ -7328,12 +7854,13 @@ const LEGO_DATA = [
    "uk": "Бабка з мотором",
    "en": "Dragonfly with Motor",
    "ru": "Стрекоза с мотором",
-   "pl": "Ważka z silnikiem"
+   "pl": "Ważka z silnikiem",
+   "ko": "모터가 달린 잠자리"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/17lX17bJWuGrqMqk3cck51XIoQ_I6hT0o/preview",
   "i": "Моделі/інструкції/зображення/babka-178.jpg"
@@ -7343,13 +7870,14 @@ const LEGO_DATA = [
    "uk": "Новорічна ялинка (3)",
    "en": "Christmas Tree (3)",
    "ru": "Новогодняя елка (3)",
-   "pl": "Choinka świąteczna (3)"
+   "pl": "Choinka świąteczna (3)",
+   "ko": "크리스마스 트리 (3)"
   },
-  "c": "Нові інструкції",
+  "c": "Новорічні",
   "ac": [
-   "Нові інструкції",
    "Новорічні",
-   "Різне"
+   "Рослини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1dujOtFCIBRPCoop8AA7dvwgOA45tgtZF/preview",
   "i": "Моделі/інструкції/зображення/novorichna-yalynka-429.png"
@@ -7359,12 +7887,13 @@ const LEGO_DATA = [
    "uk": "Бетмобіль з решіткою",
    "en": "Batmobile with Grille",
    "ru": "Бэтмобиль с решёткой",
-   "pl": "Batmobil z kratką"
+   "pl": "Batmobil z kratką",
+   "ko": "그릴이 있는 배트모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1aTAIkrt_Ptw6x7NruNEunCPOUgEXoHab/preview",
   "i": "Моделі/інструкції/зображення/betmobil-210.jpg"
@@ -7374,12 +7903,13 @@ const LEGO_DATA = [
    "uk": "Трактор з кабіною",
    "en": "Tractor with Cabin",
    "ru": "Трактор с кабиной",
-   "pl": "Ciągnik z kabiną"
+   "pl": "Ciągnik z kabiną",
+   "ko": "캐빈이 있는 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1xsOD_aE5slSBVgN0-xq372Z0MJonMuA9/preview",
   "i": "Моделі/інструкції/зображення/traktor-257.jpg"
@@ -7389,12 +7919,13 @@ const LEGO_DATA = [
    "uk": "Равлик на колесах",
    "en": "Snail on Wheels",
    "ru": "Улитка на колёсах",
-   "pl": "Ślimak na kołach"
+   "pl": "Ślimak na kołach",
+   "ko": "바퀴 달린 달팽이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1-zQRHHJr3Lz7tkAcJi-NSPjLQS9eZvVa/preview",
   "i": "Моделі/інструкції/зображення/ravlyk-184.jpg"
@@ -7404,12 +7935,13 @@ const LEGO_DATA = [
    "uk": "Літак, що злітає",
    "en": "Plane Taking Off",
    "ru": "Взлетающий самолёт",
-   "pl": "Startujący samolot"
+   "pl": "Startujący samolot",
+   "ko": "이륙하는 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jIzZTUwk30QFciqhQROrvG35o0-rRDrj/preview",
   "i": "Моделі/інструкції/зображення/litak-326.jpg"
@@ -7419,12 +7951,13 @@ const LEGO_DATA = [
    "uk": "Відкритий позашляховик",
    "en": "Open Off-Road Vehicle",
    "ru": "Открытый внедорожник",
-   "pl": "Otwarty samochód terenowy"
+   "pl": "Otwarty samochód terenowy",
+   "ko": "오픈형 오프로드 차량"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1qQAyWDagNityDEeDZutGVhvttpanVreZ/preview",
   "i": "Моделі/інструкції/зображення/pozashlyakhovyk-538.jpg"
@@ -7434,12 +7967,14 @@ const LEGO_DATA = [
    "uk": "Папуга на катапульті",
    "en": "Parrot on a Catapult",
    "ru": "Попугай на катапульте",
-   "pl": "Papuga na katapulcie"
+   "pl": "Papuga na katapulcie",
+   "ko": "투석기 위의 앵무새"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jW8jqCGDpmGvsptMIv_29hw5jZn2n98o/preview",
   "i": "Моделі/інструкції/зображення/papuha-163.jpg"
@@ -7449,12 +7984,14 @@ const LEGO_DATA = [
    "uk": "Ящик з кришкою",
    "en": "Box with Lid",
    "ru": "Ящик с крышкой",
-   "pl": "Skrzynia z pokrywą"
+   "pl": "Skrzynia z pokrywą",
+   "ko": "뚜껑이 있는 상자"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Різне",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1PTVAMozMXoAr81WN3Dg21vawP4ieH9--/preview",
   "i": "Моделі/інструкції/зображення/yashchyk-423.jpg"
@@ -7464,12 +8001,14 @@ const LEGO_DATA = [
    "uk": "Воротар на платформі",
    "en": "Goalkeeper on a Platform",
    "ru": "Вратарь на платформе",
-   "pl": "Bramkarz na platformie"
+   "pl": "Bramkarz na platformie",
+   "ko": "플랫폼 위의 골키퍼"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jZ2zhTQtDq3pTmFJC7T2KrEYci5YO3ZT/preview",
   "i": "Моделі/інструкції/зображення/vorotar-49.jpg"
@@ -7479,12 +8018,13 @@ const LEGO_DATA = [
    "uk": "Танцюрист на підставці",
    "en": "Dancer on a Stand",
    "ru": "Танцор на подставке",
-   "pl": "Tancerz na podstawce"
+   "pl": "Tancerz na podstawce",
+   "ko": "받침대 위의 댄서"
   },
-  "c": "Нові інструкції",
+  "c": "Люди",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1rL-uClmLeSTsURUXjU_BAUWV8VzZ8DCh/preview",
   "i": "Моделі/інструкції/зображення/tantsyuryst-413.jpg"
@@ -7494,12 +8034,14 @@ const LEGO_DATA = [
    "uk": "Лижник на колесах",
    "en": "Skier on Wheels",
    "ru": "Лыжник на колёсах",
-   "pl": "Narciarz na kółkach"
+   "pl": "Narciarz na kółkach",
+   "ko": "바퀴 달린 스키 선수"
   },
-  "c": "Нові інструкції",
+  "c": "Спорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спорт",
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1vlm9iXRndXuM0zsomFJynYBIntFNyS5L/preview",
   "i": "Моделі/інструкції/зображення/lyzhnyk-53.jpg"
@@ -7509,12 +8051,13 @@ const LEGO_DATA = [
    "uk": "Великий павук",
    "en": "Big Spider",
    "ru": "Большой паук",
-   "pl": "Duży pająk"
+   "pl": "Duży pająk",
+   "ko": "큰 거미"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1aNw0ewDjs1CoU19OXvn7OXb01-MxHOF_/preview",
   "i": "Моделі/інструкції/зображення/pavuk-158.jpg"
@@ -7524,12 +8067,13 @@ const LEGO_DATA = [
    "uk": "Бик на колесах",
    "en": "Bull on Wheels",
    "ru": "Бык на колёсах",
-   "pl": "Byk na kołach"
+   "pl": "Byk na kołach",
+   "ko": "바퀴 달린 황소"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kzuWDisaPoFy1QGOwJ2CRCbpJJ5oRbU3/preview",
   "i": "Моделі/інструкції/зображення/byk-106.jpg"
@@ -7539,12 +8083,14 @@ const LEGO_DATA = [
    "uk": "Кіт на довгому велосипеді",
    "en": "Cat on a Long Bicycle",
    "ru": "Кот на длинном велосипеде",
-   "pl": "Kot na długim rowerze"
+   "pl": "Kot na długim rowerze",
+   "ko": "긴 자전거를 탄 고양이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Спорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1hvbeEHmtB7h_u2qz2TgF0BDKQiWlEN7G/preview",
   "i": "Моделі/інструкції/зображення/kit-na-velosypedi-474.jpg"
@@ -7554,12 +8100,13 @@ const LEGO_DATA = [
    "uk": "Поворот: механізм",
    "en": "Turning: Mechanism",
    "ru": "Поворот: механизм",
-   "pl": "Skręt: mechanizm"
+   "pl": "Skręt: mechanizm",
+   "ko": "회전: 메커니즘"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1_Ce_kIoDStSWBo10BkS_r8oV7TmGFDh1/preview",
   "i": "Моделі/інструкції/зображення/povorot-458.png"
@@ -7569,12 +8116,13 @@ const LEGO_DATA = [
    "uk": "Баггі-монстр",
    "en": "Monster Buggy",
    "ru": "Багги-монстр",
-   "pl": "Buggy monster"
+   "pl": "Buggy monster",
+   "ko": "몬스터 버기카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1GWjoifRmg9X-40_7CJ5osPYrQ5zcsN4D/preview",
   "i": "Моделі/інструкції/зображення/bahhi-275.jpg"
@@ -7584,12 +8132,14 @@ const LEGO_DATA = [
    "uk": "Вертоліт з ракетами",
    "en": "Helicopter with Missiles",
    "ru": "Вертолёт с ракетами",
-   "pl": "Śmigłowiec z rakietami"
+   "pl": "Śmigłowiec z rakietami",
+   "ko": "미사일이 달린 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Військова техніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1tOrEbXIYFH6tpq7o7LyppdiQQZP7sTcp/preview",
   "i": "Моделі/інструкції/зображення/vertolit-312.jpg"
@@ -7599,12 +8149,14 @@ const LEGO_DATA = [
    "uk": "Собака, що крокує",
    "en": "Walking Dog",
    "ru": "Шагающая собака",
-   "pl": "Kroczący pies"
+   "pl": "Kroczący pies",
+   "ko": "걷는 강아지"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1jXFZLMlCr7nfbKnZzmyslrgoxb7Yf_rw/preview",
   "i": "Моделі/інструкції/зображення/sobaka-176.jpg"
@@ -7614,12 +8166,14 @@ const LEGO_DATA = [
    "uk": "Рух по лінії: машинка",
    "en": "Line Following: Car",
    "ru": "Движение по линии: машинка",
-   "pl": "Jazda po linii: samochodzik"
+   "pl": "Jazda po linii: samochodzik",
+   "ko": "라인 트레이서: 자동차"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1_z4bdnyCNuDEJM-eTMQ1GkyjX8SGSJrm/preview",
   "i": "Моделі/інструкції/зображення/rukh-po-liniyi-108.jpg"
@@ -7629,12 +8183,14 @@ const LEGO_DATA = [
    "uk": "Канатна дорога з вежею",
    "en": "Cable Car with Tower",
    "ru": "Канатная дорога с башней",
-   "pl": "Kolejka linowa z wieżą"
+   "pl": "Kolejka linowa z wieżą",
+   "ko": "타워가 있는 케이블카"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1BYebJaua7v0MJ_f8qqAq5pbD-wLAZ8-a/preview",
   "i": "Моделі/інструкції/зображення/kanatna-doroha-268.jpg"
@@ -7644,12 +8200,13 @@ const LEGO_DATA = [
    "uk": "Андроїд на колесах",
    "en": "Android on Wheels",
    "ru": "Андроид на колёсах",
-   "pl": "Android na kołach"
+   "pl": "Android na kołach",
+   "ko": "바퀴 달린 안드로이드"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1_P5J9OwTj1oYWxuulR0L167Z2N_YGclN/preview",
   "i": "Моделі/інструкції/зображення/androyid-196.jpg"
@@ -7659,12 +8216,14 @@ const LEGO_DATA = [
    "uk": "Літак-винищувач",
    "en": "Fighter Plane",
    "ru": "Самолёт-истребитель",
-   "pl": "Samolot myśliwski"
+   "pl": "Samolot myśliwski",
+   "ko": "전투 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Військова техніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1IVYXAkNOARaOzDgYy5omU3AiHSQkN_TC/preview",
   "i": "Моделі/інструкції/зображення/litak-331.jpg"
@@ -7674,12 +8233,13 @@ const LEGO_DATA = [
    "uk": "Великий нафтовий насос",
    "en": "Big Oil Pump",
    "ru": "Большой нефтяной насос",
-   "pl": "Duży kiwon naftowy"
+   "pl": "Duży kiwon naftowy",
+   "ko": "큰 석유 펌프"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1OCys2XRIIQYGclsD1AEL-aJh1CEQ0Oi6/preview",
   "i": "Моделі/інструкції/зображення/naftovyy-nasos-398.jpg"
@@ -7689,12 +8249,13 @@ const LEGO_DATA = [
    "uk": "Черепаха на колесах",
    "en": "Turtle on Wheels",
    "ru": "Черепаха на колёсах",
-   "pl": "Żółw na kołach"
+   "pl": "Żółw na kołach",
+   "ko": "바퀴 달린 거북이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1q8HHMN53glCI_zmaUGFJAmWAPMm2qA6u/preview",
   "i": "Моделі/інструкції/зображення/cherepakha-190.jpg"
@@ -7704,12 +8265,13 @@ const LEGO_DATA = [
    "uk": "Маленький крокодил",
    "en": "Small Crocodile",
    "ru": "Маленький крокодил",
-   "pl": "Mały krokodyl"
+   "pl": "Mały krokodyl",
+   "ko": "작은 악어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1678w67nJwIvRU_t3BOnrORjySlWnm08J/preview",
   "i": "Моделі/інструкції/зображення/krokodyl-478.jpg"
@@ -7719,12 +8281,13 @@ const LEGO_DATA = [
    "uk": "Моторолер з мотором",
    "en": "Scooter with Motor",
    "ru": "Мотороллер с мотором",
-   "pl": "Skuter z silnikiem"
+   "pl": "Skuter z silnikiem",
+   "ko": "모터가 달린 스쿠터"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1zOOlQPUL9IW61OH8QKAIWdrLSIu4rwDC/preview",
   "i": "Моделі/інструкції/зображення/motoroler-548.jpg"
@@ -7734,12 +8297,14 @@ const LEGO_DATA = [
    "uk": "Транспортний вертоліт",
    "en": "Transport Helicopter",
    "ru": "Транспортный вертолёт",
-   "pl": "Śmigłowiec transportowy"
+   "pl": "Śmigłowiec transportowy",
+   "ko": "수송 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/15A1slpalbbcxpPOkfPyon9TfTd3tETnI/preview",
   "i": "Моделі/інструкції/зображення/vertolit-316.jpg"
@@ -7749,12 +8314,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт з жовтою кабіною",
    "en": "Helicopter with Yellow Cabin",
    "ru": "Вертолёт с жёлтой кабиной",
-   "pl": "Śmigłowiec z żółtą kabiną"
+   "pl": "Śmigłowiec z żółtą kabiną",
+   "ko": "노란 조종석 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1GBqj-dGP0z1X3rdsj83KkQLzO5aI3FLN/preview",
   "i": "Моделі/інструкції/зображення/vertolit-313.jpg"
@@ -7764,12 +8330,13 @@ const LEGO_DATA = [
    "uk": "Трактор з ковшем",
    "en": "Tractor with Front Loader",
    "ru": "Трактор с ковшом",
-   "pl": "Ciągnik z ładowaczem"
+   "pl": "Ciągnik z ładowaczem",
+   "ko": "프론트 로더가 달린 트랙터"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1N4voTVhvDTQeJG0LP2IOMUhlceyMoXv0/preview",
   "i": "Моделі/інструкції/зображення/traktor-256.jpg"
@@ -7779,12 +8346,14 @@ const LEGO_DATA = [
    "uk": "Катапульта з датчиком",
    "en": "Catapult with Sensor",
    "ru": "Катапульта с датчиком",
-   "pl": "Katapulta z czujnikiem"
+   "pl": "Katapulta z czujnikiem",
+   "ko": "센서가 달린 투석기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Моделі для змагань",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1JdHGPTS0mYWLz5KqgDTJqc2NAjG_E2Ev/preview",
   "i": "Моделі/інструкції/зображення/katapulta-266.png"
@@ -7794,12 +8363,14 @@ const LEGO_DATA = [
    "uk": "Модель сонячної системи із Сонцем",
    "en": "Solar System Model with Sun",
    "ru": "Модель Солнечной системы с Солнцем",
-   "pl": "Model Układu Słonecznego ze Słońcem"
+   "pl": "Model Układu Słonecznego ze Słońcem",
+   "ko": "태양이 있는 태양계 모형"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1MR21FlZy_BVnq5Iy8ENUr4GHkktWJRpM/preview",
   "i": "Моделі/інструкції/зображення/model-sonyachnoyi-systemy-581.jpg"
@@ -7809,12 +8380,14 @@ const LEGO_DATA = [
    "uk": "Павук із шестернями",
    "en": "Spider with Gears",
    "ru": "Паук с шестерёнками",
-   "pl": "Pająk z zębatkami"
+   "pl": "Pająk z zębatkami",
+   "ko": "기어가 달린 거미"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Za1djbZ1h7PwXU_iHAZ6df2jgSXXlGki/preview",
   "i": "Моделі/інструкції/зображення/pavuk-159.jpg"
@@ -7824,12 +8397,13 @@ const LEGO_DATA = [
    "uk": "Собака з мотором зверху",
    "en": "Dog with Motor on Top",
    "ru": "Собака с мотором сверху",
-   "pl": "Pies z silnikiem na górze"
+   "pl": "Pies z silnikiem na górze",
+   "ko": "위에 모터가 달린 강아지"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1r9Ig8rSBUH0aSzTyZSLYEU_H7NFaKij2/preview",
   "i": "Моделі/інструкції/зображення/sobaka-175.jpg"
@@ -7839,12 +8413,13 @@ const LEGO_DATA = [
    "uk": "Карусель-гойдалка",
    "en": "Seesaw Carousel",
    "ru": "Карусель-качели",
-   "pl": "Karuzela huśtawka"
+   "pl": "Karuzela huśtawka",
+   "ko": "시소 회전목마"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1sKUliN2CGN54hXdr8DEu5Pj1AgvdzPYJ/preview",
   "i": "Моделі/інструкції/зображення/karusel-532.jpg"
@@ -7854,12 +8429,13 @@ const LEGO_DATA = [
    "uk": "Піратський корабель на хвилях",
    "en": "Pirate Ship on Waves",
    "ru": "Пиратский корабль на волнах",
-   "pl": "Statek piracki na falach"
+   "pl": "Statek piracki na falach",
+   "ko": "파도 위의 해적선"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1JU-vV1735i57lm7wW3Pl6UScEV_IeMqU/preview",
   "i": "Моделі/інструкції/зображення/piratskyy-korabel-224.jpg"
@@ -7869,12 +8445,13 @@ const LEGO_DATA = [
    "uk": "Равлик зі спіральною мушлею",
    "en": "Snail with Spiral Shell",
    "ru": "Улитка со спиральным домиком",
-   "pl": "Ślimak ze spiralną muszlą"
+   "pl": "Ślimak ze spiralną muszlą",
+   "ko": "나선형 껍질 달팽이"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1_iX0u9RhC810_iI9XdVHCyFX7oUAAKEm/preview",
   "i": "Моделі/інструкції/зображення/ravlyk-182.jpg"
@@ -7884,12 +8461,13 @@ const LEGO_DATA = [
    "uk": "Довгий тролейбус",
    "en": "Long Trolleybus",
    "ru": "Длинный троллейбус",
-   "pl": "Długi trolejbus"
+   "pl": "Długi trolejbus",
+   "ko": "긴 트롤리버스"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Hkt0eX61btukTmeIjLBkaFnGMLhRMJD7/preview",
   "i": "Моделі/інструкції/зображення/troleybus-301.jpg"
@@ -7899,12 +8477,13 @@ const LEGO_DATA = [
    "uk": "Вентилятор на стійці",
    "en": "Fan on a Pole",
    "ru": "Вентилятор на стойке",
-   "pl": "Wentylator na stojaku"
+   "pl": "Wentylator na stojaku",
+   "ko": "기둥 위의 선풍기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1TrGg9Ww2Jpu8sDIBR3eic6pGkkNWzk1H/preview",
   "i": "Моделі/інструкції/зображення/ventylyator-379.jpg"
@@ -7914,12 +8493,14 @@ const LEGO_DATA = [
    "uk": "Худий крокуючий робот",
    "en": "Slim Walking Robot",
    "ru": "Худой шагающий робот",
-   "pl": "Chudy kroczący robot"
+   "pl": "Chudy kroczący robot",
+   "ko": "날씬한 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Cz7m209yw_8gYj1gM0WZSPDmPiOZQY3c/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-24.jpg"
@@ -7929,12 +8510,13 @@ const LEGO_DATA = [
    "uk": "Марсохід з камерою",
    "en": "Mars Rover with Camera",
    "ru": "Марсоход с камерой",
-   "pl": "Łazik marsjański z kamerą"
+   "pl": "Łazik marsjański z kamerą",
+   "ko": "카메라가 달린 화성 탐사 로버"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1TRUmTwJI4uyz4oLMHi9PQPVKN5GwlF1Z/preview",
   "i": "Моделі/інструкції/зображення/marsokhid-238.jpg"
@@ -7944,12 +8526,13 @@ const LEGO_DATA = [
    "uk": "Птах з великими очима",
    "en": "Bird with Big Eyes",
    "ru": "Птица с большими глазами",
-   "pl": "Ptak z dużymi oczami"
+   "pl": "Ptak z dużymi oczami",
+   "ko": "큰 눈을 가진 새"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1U3Z9KG3h3Vin6pB1ej9W4ZV9GSOSyDf8/preview",
   "i": "Моделі/інструкції/зображення/ptakh-166.jpg"
@@ -7959,12 +8542,13 @@ const LEGO_DATA = [
    "uk": "Жаба на платформі",
    "en": "Frog on a Platform",
    "ru": "Жаба на платформе",
-   "pl": "Żaba na platformie"
+   "pl": "Żaba na platformie",
+   "ko": "플랫폼 위의 개구리"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1RhvnUDFQG4YwcYbfNcTmuXZArjlBcSwG/preview",
   "i": "Моделі/інструкції/зображення/zhaba-149.jpg"
@@ -7974,12 +8558,13 @@ const LEGO_DATA = [
    "uk": "Кит",
    "en": "Whale",
    "ru": "Кит",
-   "pl": "Wieloryb"
+   "pl": "Wieloryb",
+   "ko": "고래"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1qdvkBW-I3nLI5FwbwhSmPYThx4li6KkU/preview",
   "i": "Моделі/інструкції/зображення/kit-133.jpg"
@@ -7989,12 +8574,14 @@ const LEGO_DATA = [
    "uk": "Яйцебот на рамі",
    "en": "Eggbot on a Frame",
    "ru": "Яйцебот на раме",
-   "pl": "Jajkobot na ramie"
+   "pl": "Jajkobot na ramie",
+   "ko": "프레임 위의 에그봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Моделі, що малюють",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/16pcMA-1fWQjJdfhJjoFmH1n073KsBgvj/preview",
   "i": "Моделі/інструкції/зображення/yaytsebot-14.jpg"
@@ -8004,12 +8591,14 @@ const LEGO_DATA = [
    "uk": "Батискаф з очима",
    "en": "Bathyscaphe with Eyes",
    "ru": "Батискаф с глазами",
-   "pl": "Batyskaf z oczami"
+   "pl": "Batyskaf z oczami",
+   "ko": "눈이 달린 잠수정"
   },
-  "c": "Нові інструкції",
+  "c": "Кораблі",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Кораблі",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1f6RNVX6e8bltnvZAvYMheWjBgPmeNWx0/preview",
   "i": "Моделі/інструкції/зображення/batyskaf-213.jpg"
@@ -8019,12 +8608,13 @@ const LEGO_DATA = [
    "uk": "Карусель з вежею",
    "en": "Carousel with Tower",
    "ru": "Карусель с башней",
-   "pl": "Karuzela z wieżą"
+   "pl": "Karuzela z wieżą",
+   "ko": "타워가 있는 회전목마"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1eiKyxhDVGFnqeJLEcfq_HPp8H6qVm-Js/preview",
   "i": "Моделі/інструкції/зображення/karusel-204.jpg"
@@ -8034,12 +8624,13 @@ const LEGO_DATA = [
    "uk": "Великий автобус",
    "en": "Big Bus",
    "ru": "Большой автобус",
-   "pl": "Duży autobus"
+   "pl": "Duży autobus",
+   "ko": "큰 버스"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ST_l6yKiFt2GvK7Bh_Klp0WV9bsdRBjA/preview",
   "i": "Моделі/інструкції/зображення/avtobus-271.jpg"
@@ -8049,12 +8640,14 @@ const LEGO_DATA = [
    "uk": "Пожежна машина з мигалками",
    "en": "Fire Truck with Lights",
    "ru": "Пожарная машина с мигалками",
-   "pl": "Wóz strażacki z kogutami"
+   "pl": "Wóz strażacki z kogutami",
+   "ko": "경광등이 달린 소방차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Транспорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1xoHxE7s9cLlDDrwIHQGRkgtrij4h6zAa/preview",
   "i": "Моделі/інструкції/зображення/pozhezhna-mashyna-296.jpg"
@@ -8064,12 +8657,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт з очима",
    "en": "Helicopter with Eyes",
    "ru": "Вертолёт с глазами",
-   "pl": "Śmigłowiec z oczami"
+   "pl": "Śmigłowiec z oczami",
+   "ko": "눈이 달린 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1AcsrrO6farkluwHPeHqB4oCzQuaQJjim/preview",
   "i": "Моделі/інструкції/зображення/vertolit-320.jpg"
@@ -8079,12 +8673,13 @@ const LEGO_DATA = [
    "uk": "Навантажувач вилковий з вантажем",
    "en": "Forklift with Load",
    "ru": "Вилочный погрузчик с грузом",
-   "pl": "Wózek widłowy z ładunkiem"
+   "pl": "Wózek widłowy z ładunkiem",
+   "ko": "짐을 실은 지게차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1hJJqX6AivLbeo5ImGftuj2SV1qBK_SQ4/preview",
   "i": "Моделі/інструкції/зображення/navantazhuvach-vylkovyy-348.jpg"
@@ -8094,12 +8689,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт з крилами",
    "en": "Helicopter with Wings",
    "ru": "Вертолёт с крыльями",
-   "pl": "Śmigłowiec ze skrzydłami"
+   "pl": "Śmigłowiec ze skrzydłami",
+   "ko": "날개가 달린 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1HangPAQHMe7lxkT7jLwCf9HlAuBkCUIC/preview",
   "i": "Моделі/інструкції/зображення/vertolit-317.jpg"
@@ -8109,12 +8705,14 @@ const LEGO_DATA = [
    "uk": "Майло з датчиком переміщення знизу",
    "en": "Milo with Motion Sensor Below",
    "ru": "Майло с датчиком перемещения снизу",
-   "pl": "Milo z czujnikiem ruchu od dołu"
+   "pl": "Milo z czujnikiem ruchu od dołu",
+   "ko": "아래에 모션 센서가 달린 마일로"
   },
-  "c": "Нові інструкції",
+  "c": "Офіційні інструкції LEGO",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Офіційні інструкції LEGO",
+   "Роботи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1E4u-TI3LsZoQFTcYHGxj3Zkx3qMfaA9b/preview",
   "i": "Моделі/інструкції/зображення/maylo-z-datchykom-peremishchennya-453.png"
@@ -8124,12 +8722,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт на підставці",
    "en": "Helicopter on a Stand",
    "ru": "Вертолёт на подставке",
-   "pl": "Śmigłowiec na podstawce"
+   "pl": "Śmigłowiec na podstawce",
+   "ko": "받침대 위의 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/190sg8HIfEN4Q7Q0f6QE932KRe43a0K1d/preview",
   "i": "Моделі/інструкції/зображення/vertolit-319.jpg"
@@ -8139,12 +8738,13 @@ const LEGO_DATA = [
    "uk": "Маленька горила",
    "en": "Small Gorilla",
    "ru": "Маленькая горилла",
-   "pl": "Mały goryl"
+   "pl": "Mały goryl",
+   "ko": "작은 고릴라"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1sgelSsII7RA8i2oPMOxyRQdDdLV60E-1/preview",
   "i": "Моделі/інструкції/зображення/horyla-122.jpg"
@@ -8154,12 +8754,14 @@ const LEGO_DATA = [
    "uk": "Довгий тягач",
    "en": "Long Semi Truck",
    "ru": "Длинный тягач",
-   "pl": "Długi ciągnik siodłowy"
+   "pl": "Długi ciągnik siodłowy",
+   "ko": "긴 트레일러 트럭"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1YLtHOyHPwzOHf4oUsC0c84_4xGRig45c/preview",
   "i": "Моделі/інструкції/зображення/tyahach-302.jpg"
@@ -8169,12 +8771,13 @@ const LEGO_DATA = [
    "uk": "Довгий крокодил",
    "en": "Long Crocodile",
    "ru": "Длинный крокодил",
-   "pl": "Długi krokodyl"
+   "pl": "Długi krokodyl",
+   "ko": "긴 악어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1opMNtG9v8-5Np0HbeMNFHGz236hEIeM7/preview",
   "i": "Моделі/інструкції/зображення/krokodyl-140.jpg"
@@ -8184,12 +8787,13 @@ const LEGO_DATA = [
    "uk": "Навантажувач вилковий з антеною",
    "en": "Forklift with Antenna",
    "ru": "Вилочный погрузчик с антенной",
-   "pl": "Wózek widłowy z anteną"
+   "pl": "Wózek widłowy z anteną",
+   "ko": "안테나가 달린 지게차"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/10oFOFcAPYEbs53g1-BgVETcdDp63pUqA/preview",
   "i": "Моделі/інструкції/зображення/navantazhuvach-vylkovyy-338.jpg"
@@ -8199,12 +8803,13 @@ const LEGO_DATA = [
    "uk": "Підйомний кран на маленькій машині",
    "en": "Crane on a Small Truck",
    "ru": "Подъёмный кран на маленькой машине",
-   "pl": "Dźwig na małym samochodzie"
+   "pl": "Dźwig na małym samochodzie",
+   "ko": "작은 트럭 위의 크레인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/15rhlStXu_28zd1tRcUZ1iiEAQWhSRiXK/preview",
   "i": "Моделі/інструкції/зображення/pidyomnyy-kran-343.jpg"
@@ -8214,12 +8819,14 @@ const LEGO_DATA = [
    "uk": "Ліфт із квіткою",
    "en": "Lift with Flower",
    "ru": "Лифт с цветком",
-   "pl": "Winda z kwiatkiem"
+   "pl": "Winda z kwiatkiem",
+   "ko": "꽃이 달린 리프트"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Рослини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/14YDPCko8Y1nR1S1K17E5DVzSzspENGQe/preview",
   "i": "Моделі/інструкції/зображення/lift-426.jpg"
@@ -8229,12 +8836,15 @@ const LEGO_DATA = [
    "uk": "Високий AT-ST",
    "en": "Tall AT-ST",
    "ru": "Высокий AT-ST",
-   "pl": "Wysoki AT-ST"
+   "pl": "Wysoki AT-ST",
+   "ko": "높은 AT-ST"
   },
-  "c": "Нові інструкції",
+  "c": "Зоряні війни",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Зоряні війни",
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ybDhi_b7Y_rVQd4DhBZKIwQHEpCOmP9x/preview",
   "i": "Моделі/інструкції/зображення/at-st-193.jpg"
@@ -8244,12 +8854,13 @@ const LEGO_DATA = [
    "uk": "Качка на візку",
    "en": "Duck on a Cart",
    "ru": "Утка на тележке",
-   "pl": "Kaczka na wózku"
+   "pl": "Kaczka na wózku",
+   "ko": "수레 위의 오리"
   },
-  "c": "Нові інструкції",
+  "c": "Птахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Птахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1bo-xejOWSccCqwB4qxPCXMFIbrLUUXD6/preview",
   "i": "Моделі/інструкції/зображення/kachka-185.jpg"
@@ -8259,12 +8870,13 @@ const LEGO_DATA = [
    "uk": "Маленький вертоліт",
    "en": "Small Helicopter",
    "ru": "Маленький вертолёт",
-   "pl": "Mały śmigłowiec"
+   "pl": "Mały śmigłowiec",
+   "ko": "작은 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1c3FkIqunUfHwnqjrZeDkhLXWvg2_0aVs/preview",
   "i": "Моделі/інструкції/зображення/vertolit-434.png"
@@ -8274,12 +8886,13 @@ const LEGO_DATA = [
    "uk": "Крокодил з помаранчевими лапами",
    "en": "Crocodile with Orange Feet",
    "ru": "Крокодил с оранжевыми лапами",
-   "pl": "Krokodyl z pomarańczowymi łapami"
+   "pl": "Krokodyl z pomarańczowymi łapami",
+   "ko": "주황색 발을 가진 악어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1kFyZR605uk9tZo181eo4k8t8s7FNCqXq/preview",
   "i": "Моделі/інструкції/зображення/krokodyl-139.jpg"
@@ -8289,12 +8902,13 @@ const LEGO_DATA = [
    "uk": "Великий комбайн",
    "en": "Big Combine Harvester",
    "ru": "Большой комбайн",
-   "pl": "Duży kombajn"
+   "pl": "Duży kombajn",
+   "ko": "큰 콤바인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1DLj93Lz6FsFK4X978b-d4l9smJz8e5Pa/preview",
   "i": "Моделі/інструкції/зображення/kombayn-252.jpg"
@@ -8304,12 +8918,14 @@ const LEGO_DATA = [
    "uk": "Дракон з наїзником",
    "en": "Dragon with Rider",
    "ru": "Дракон с наездником",
-   "pl": "Smok z jeźdźcem"
+   "pl": "Smok z jeźdźcem",
+   "ko": "기수가 탄 드래곤"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/11Mc1kQKJyzOq0YFBqoYx9UXNVhIucZ0Q/preview",
   "i": "Моделі/інструкції/зображення/drakon-125.jpg"
@@ -8319,12 +8935,14 @@ const LEGO_DATA = [
    "uk": "Велика робо-рука",
    "en": "Big Robot Arm",
    "ru": "Большая робо-рука",
-   "pl": "Duże ramię robota"
+   "pl": "Duże ramię robota",
+   "ko": "큰 로봇 팔"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1arDNzEe829ZbmYJrIgDpfrYmMI3keDkE/preview",
   "i": "Моделі/інструкції/зображення/robo-ruka-356.jpg"
@@ -8334,12 +8952,14 @@ const LEGO_DATA = [
    "uk": "Катапульта на колесах",
    "en": "Catapult on Wheels",
    "ru": "Катапульта на колёсах",
-   "pl": "Katapulta na kołach"
+   "pl": "Katapulta na kołach",
+   "ko": "바퀴 달린 투석기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Моделі для змагань",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/19ycJynsMxw2PKW70ip-Q4Iq_HrDQ4RP-/preview",
   "i": "Моделі/інструкції/зображення/katapulta-263.jpg"
@@ -8349,12 +8969,14 @@ const LEGO_DATA = [
    "uk": "R2D2 на колесах",
    "en": "R2D2 on Wheels",
    "ru": "R2D2 на колёсах",
-   "pl": "R2D2 na kołach"
+   "pl": "R2D2 na kołach",
+   "ko": "바퀴 달린 R2D2"
   },
-  "c": "Нові інструкції",
+  "c": "Зоряні війни",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Зоряні війни",
+   "Роботи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1dkHJPmatnu_bdgSjJ4ecfUZG6Ori_nd5/preview",
   "i": "Моделі/інструкції/зображення/r2d2-195.jpg"
@@ -8364,12 +8986,13 @@ const LEGO_DATA = [
    "uk": "Ровер з камерою",
    "en": "Rover with Camera",
    "ru": "Ровер с камерой",
-   "pl": "Łazik z kamerą"
+   "pl": "Łazik z kamerą",
+   "ko": "카메라가 달린 로버"
   },
-  "c": "Нові інструкції",
+  "c": "Космос",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Космос",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1JRN5fZnQijDjYNjV5dk03B0XOZmj1qdB/preview",
   "i": "Моделі/інструкції/зображення/rover-240.jpg"
@@ -8379,12 +9002,13 @@ const LEGO_DATA = [
    "uk": "Маленький вентилятор",
    "en": "Small Fan",
    "ru": "Маленький вентилятор",
-   "pl": "Mały wentylator"
+   "pl": "Mały wentylator",
+   "ko": "작은 선풍기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1GhcDcWFayolDZOyVIZvkI9PgGx8x86Mf/preview",
   "i": "Моделі/інструкції/зображення/ventylyator-433.png"
@@ -8394,12 +9018,13 @@ const LEGO_DATA = [
    "uk": "Маленький літак на стійці",
    "en": "Small Plane on a Post",
    "ru": "Маленький самолёт на стойке",
-   "pl": "Mały samolot na słupku"
+   "pl": "Mały samolot na słupku",
+   "ko": "기둥 위의 작은 비행기"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/181hHNHX-cBpjva5U8OeLrZBJreAgBt1Y/preview",
   "i": "Моделі/інструкції/зображення/litak-328.jpg"
@@ -8409,12 +9034,13 @@ const LEGO_DATA = [
    "uk": "Кінь на колесах",
    "en": "Horse on Wheels",
    "ru": "Конь на колёсах",
-   "pl": "Koń na kołach"
+   "pl": "Koń na kołach",
+   "ko": "바퀴 달린 말"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1PS7_3hbYh2DzWGXhgipxXJHKyLPf0BvM/preview",
   "i": "Моделі/інструкції/зображення/kin-481.jpg"
@@ -8424,12 +9050,14 @@ const LEGO_DATA = [
    "uk": "Маніпулятор-сортувальник",
    "en": "Sorting Robotic Manipulator",
    "ru": "Манипулятор-сортировщик",
-   "pl": "Manipulator sortujący"
+   "pl": "Manipulator sortujący",
+   "ko": "분류 로봇 매니퓰레이터"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1Wgd3FoHvKZjUlM3kvrKyMd_ZZ4u_oIjs/preview",
   "i": "Моделі/інструкції/зображення/manipulyator-354.jpg"
@@ -8439,12 +9067,13 @@ const LEGO_DATA = [
    "uk": "Птеродактиль з мотором зверху",
    "en": "Pterodactyl with Motor on Top",
    "ru": "Птеродактиль с мотором сверху",
-   "pl": "Pterodaktyl z silnikiem na górze"
+   "pl": "Pterodaktyl z silnikiem na górze",
+   "ko": "위에 모터가 달린 프테로닥틸루스"
   },
-  "c": "Нові інструкції",
+  "c": "Динозаври",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Динозаври",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/141zBgrymuTJsqvKZr8OLtTzlb4UF4o7T/preview",
   "i": "Моделі/інструкції/зображення/pterodaktyl-78.jpg"
@@ -8454,12 +9083,14 @@ const LEGO_DATA = [
    "uk": "Плаский робот-сумоїст",
    "en": "Flat Sumo Robot",
    "ru": "Плоский робот-сумоист",
-   "pl": "Płaski robot sumo"
+   "pl": "Płaski robot sumo",
+   "ko": "납작한 스모 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Моделі для змагань",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1l57omdjcbiCVkxQhsGyCZxi09ItL6tQL/preview",
   "i": "Моделі/інструкції/зображення/robot-sumoyist-100.jpg"
@@ -8469,12 +9100,13 @@ const LEGO_DATA = [
    "uk": "Мультяшний вертоліт",
    "en": "Cartoon Helicopter",
    "ru": "Мультяшный вертолёт",
-   "pl": "Bajkowy śmigłowiec"
+   "pl": "Bajkowy śmigłowiec",
+   "ko": "만화 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1j577bw9BizxMKiBB9wsonb9EI4NF-CC1/preview",
   "i": "Моделі/інструкції/зображення/vertolit-553.jpg"
@@ -8484,12 +9116,14 @@ const LEGO_DATA = [
    "uk": "Шалені фанати з прапорцями",
    "en": "Crazy Fans with Flags",
    "ru": "Безумные фанаты с флажками",
-   "pl": "Szaleni kibice z flagami"
+   "pl": "Szaleni kibice z flagami",
+   "ko": "깃발을 든 열광적인 팬들"
   },
-  "c": "Нові інструкції",
+  "c": "Люди",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Люди",
+   "Спорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1bt-tCht8j93V2VkcQrtsbmBvWEmTFPgE/preview",
   "i": "Моделі/інструкції/зображення/shaleni-fanaty-372.jpg"
@@ -8499,12 +9133,14 @@ const LEGO_DATA = [
    "uk": "Високий крокуючий робот",
    "en": "Tall Walking Robot",
    "ru": "Высокий шагающий робот",
-   "pl": "Wysoki kroczący robot"
+   "pl": "Wysoki kroczący robot",
+   "ko": "높은 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1XuJk7Kp-uM4OMiX-ZLY6LzojUf-ZUkQG/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-585.jpg"
@@ -8514,12 +9150,13 @@ const LEGO_DATA = [
    "uk": "Автомобіль із зеленим капотом",
    "en": "Car with Green Hood",
    "ru": "Автомобиль с зелёным капотом",
-   "pl": "Samochód z zieloną maską"
+   "pl": "Samochód z zieloną maską",
+   "ko": "초록색 보닛 자동차"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1usqOISEPSiZu0blkWs-VvfhjBbwnFnNT/preview",
   "i": "Моделі/інструкції/зображення/avtomobil-289.jpg"
@@ -8529,12 +9166,14 @@ const LEGO_DATA = [
    "uk": "Баштовий кран із захватом",
    "en": "Tower Crane with Grabber",
    "ru": "Башенный кран с захватом",
-   "pl": "Żuraw wieżowy z chwytakiem"
+   "pl": "Żuraw wieżowy z chwytakiem",
+   "ko": "집게가 달린 타워크레인"
   },
-  "c": "Нові інструкції",
+  "c": "Спецтехніка",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Спецтехніка",
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1nxE96dSYS8U0Gj46-dWBHv4c-m2O4qQM/preview",
   "i": "Моделі/інструкції/зображення/bashtovyy-kran-342.jpg"
@@ -8544,12 +9183,13 @@ const LEGO_DATA = [
    "uk": "Велика карусель",
    "en": "Big Carousel",
    "ru": "Большая карусель",
-   "pl": "Duża karuzela"
+   "pl": "Duża karuzela",
+   "ko": "큰 회전목마"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/10i1tLcLWydG597ry_IpvYCK0KBQWjvwz/preview",
   "i": "Моделі/інструкції/зображення/karusel-205.jpg"
@@ -8559,12 +9199,13 @@ const LEGO_DATA = [
    "uk": "Бетмобіль на великих колесах",
    "en": "Batmobile on Big Wheels",
    "ru": "Бэтмобиль на больших колёсах",
-   "pl": "Batmobil na dużych kołach"
+   "pl": "Batmobil na dużych kołach",
+   "ko": "큰 바퀴 배트모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1-ob_ySl6AGVC1vwG8sZFNMLyU7EVTwhK/preview",
   "i": "Моделі/інструкції/зображення/betmobil-211.jpg"
@@ -8574,12 +9215,14 @@ const LEGO_DATA = [
    "uk": "Крокуючий робот з вухами",
    "en": "Walking Robot with Ears",
    "ru": "Шагающий робот с ушами",
-   "pl": "Kroczący robot z uszami"
+   "pl": "Kroczący robot z uszami",
+   "ko": "귀가 달린 걷는 로봇"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Крокуючі",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1ZG8WzJKfWGLshgS8daOTIA47JBtLZbOb/preview",
   "i": "Моделі/інструкції/зображення/krokuyuchyy-robot-18.jpg"
@@ -8589,12 +9232,13 @@ const LEGO_DATA = [
    "uk": "Високий танцюрист",
    "en": "Tall Dancer",
    "ru": "Высокий танцор",
-   "pl": "Wysoki tancerz"
+   "pl": "Wysoki tancerz",
+   "ko": "키 큰 댄서"
   },
-  "c": "Нові інструкції",
+  "c": "Люди",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Люди",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1q_X8KWyWf9dvbS5sByegPrOIJuUCRzDQ/preview",
   "i": "Моделі/інструкції/зображення/tantsyuryst-414.jpg"
@@ -8604,12 +9248,13 @@ const LEGO_DATA = [
    "uk": "Гоночний автомобіль-драгстер",
    "en": "Dragster Race Car",
    "ru": "Гоночный автомобиль-драгстер",
-   "pl": "Samochód wyścigowy dragster"
+   "pl": "Samochód wyścigowy dragster",
+   "ko": "드래그스터 레이싱카"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1N7689nNfaif1MqVD6dwgRxBtyc95LmhR/preview",
   "i": "Моделі/інструкції/зображення/honochnyy-avtomobil-437.png"
@@ -8619,12 +9264,13 @@ const LEGO_DATA = [
    "uk": "Вертоліт з довгим гвинтом",
    "en": "Helicopter with Long Rotor",
    "ru": "Вертолёт с длинным винтом",
-   "pl": "Śmigłowiec z długim wirnikiem"
+   "pl": "Śmigłowiec z długim wirnikiem",
+   "ko": "긴 로터 헬리콥터"
   },
-  "c": "Нові інструкції",
+  "c": "Літаки, вертольоти",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Літаки, вертольоти",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/16K0yTDrmeUZTv5D8nSaIs9JxLhffBMA4/preview",
   "i": "Моделі/інструкції/зображення/vertolit-314.jpg"
@@ -8634,12 +9280,13 @@ const LEGO_DATA = [
    "uk": "Крокодил з білою пащею",
    "en": "Crocodile with White Jaws",
    "ru": "Крокодил с белой пастью",
-   "pl": "Krokodyl z białą paszczą"
+   "pl": "Krokodyl z białą paszczą",
+   "ko": "하얀 턱을 가진 악어"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1UJaFulwJ5vmBtYS2HCBLOtDWoUFAR4iI/preview",
   "i": "Моделі/інструкції/зображення/krokodyl-138.jpg"
@@ -8649,12 +9296,13 @@ const LEGO_DATA = [
    "uk": "Валлі на колесах",
    "en": "WALL-E on Wheels",
    "ru": "ВАЛЛ-И на колёсах",
-   "pl": "WALL-E na kołach"
+   "pl": "WALL-E na kołach",
+   "ko": "바퀴 달린 월-E"
   },
-  "c": "Нові інструкції",
+  "c": "Роботи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Роботи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1EQi04ZYFt3Ibx_j8Y2BDFjSxJ37PId9z/preview",
   "i": "Моделі/інструкції/зображення/valli-424.jpg"
@@ -8664,12 +9312,13 @@ const LEGO_DATA = [
    "uk": "Морська черепаха",
    "en": "Sea Turtle",
    "ru": "Морская черепаха",
-   "pl": "Żółw morski"
+   "pl": "Żółw morski",
+   "ko": "바다거북"
   },
-  "c": "Нові інструкції",
+  "c": "Тварини",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Тварини",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1dDwm4Y09njXV6K3cllDA2wmR4V6Ejx_L/preview",
   "i": "Моделі/інструкції/зображення/cherepakha-189.jpg"
@@ -8679,12 +9328,13 @@ const LEGO_DATA = [
    "uk": "Бабка з пропелером",
    "en": "Dragonfly with Propeller",
    "ru": "Стрекоза с пропеллером",
-   "pl": "Ważka ze śmigłem"
+   "pl": "Ważka ze śmigłem",
+   "ko": "프로펠러가 달린 잠자리"
   },
-  "c": "Нові інструкції",
+  "c": "Комахи",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Комахи",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/19BzRVJu-sMaVZa80QLdSb2LYYSGb_D9R/preview",
   "i": "Моделі/інструкції/зображення/babka-513.jpg"
@@ -8694,12 +9344,13 @@ const LEGO_DATA = [
    "uk": "Мотоцикл з очима",
    "en": "Motorcycle with Eyes",
    "ru": "Мотоцикл с глазами",
-   "pl": "Motocykl z oczami"
+   "pl": "Motocykl z oczami",
+   "ko": "눈이 달린 오토바이"
   },
-  "c": "Нові інструкції",
+  "c": "Автомобілі, мотоцикли",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Автомобілі, мотоцикли",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1iSfD0hSjkjlki2SZ84m_bU79eKjn8vft/preview",
   "i": "Моделі/інструкції/зображення/mototsykl-394.jpg"
@@ -8709,12 +9360,14 @@ const LEGO_DATA = [
    "uk": "Катапульта з вежею",
    "en": "Catapult with Tower",
    "ru": "Катапульта с башней",
-   "pl": "Katapulta z wieżą"
+   "pl": "Katapulta z wieżą",
+   "ko": "타워가 있는 투석기"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Моделі для змагань",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1yRP7sWZll_qDUAV6djdG_sxI3uRL2Xhv/preview",
   "i": "Моделі/інструкції/зображення/katapulta-265.jpg"
@@ -8724,12 +9377,14 @@ const LEGO_DATA = [
    "uk": "Високий банкомат",
    "en": "Tall ATM",
    "ru": "Высокий банкомат",
-   "pl": "Wysoki bankomat"
+   "pl": "Wysoki bankomat",
+   "ko": "높은 ATM"
   },
-  "c": "Нові інструкції",
+  "c": "Механізми",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Механізми",
+   "Різне",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/1KVF3jesDDFhSIb0MA98PV8YyefAokAE6/preview",
   "i": "Моделі/інструкції/зображення/bankomat-368.jpg"
@@ -8739,17 +9394,22 @@ const LEGO_DATA = [
    "uk": "Снігохід з помаранчевими лижами",
    "en": "Snowmobile with Orange Skis",
    "ru": "Снегоход с оранжевыми лыжами",
-   "pl": "Skuter śnieżny z pomarańczowymi płozami"
+   "pl": "Skuter śnieżny z pomarańczowymi płozami",
+   "ko": "주황색 스키가 달린 스노모빌"
   },
-  "c": "Нові інструкції",
+  "c": "Транспорт",
   "ac": [
-   "Нові інструкції",
-   "Різне"
+   "Транспорт",
+   "Спорт",
+   "Нові інструкції"
   ],
   "p": "https://drive.google.com/file/d/155g3xWTsZdy4nwO4nL52v3NFE8zkZ6wo/preview",
   "i": "Моделі/інструкції/зображення/snihokhid-298.jpg"
  }
 ];
+
+
+
 
 // Hidden until a PDF is published online: cards whose "p" is not an http(s) link
 // (repo-relative paths are never deployed). Entries stay above so a link can be added later.
