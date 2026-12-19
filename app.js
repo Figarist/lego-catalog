@@ -43,7 +43,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const homeView = $('homeView');
   const recentSection = $('recentSection');
   const recentGrid = $('recentGrid');
-  const trendingGrid = $('trendingGrid');
   const genreGrid = $('genreGrid');
   const recommendedGrid = $('recommendedGrid');
   const grid = $('grid');
@@ -833,10 +832,6 @@ document.addEventListener('DOMContentLoaded', () => {
     renderWedySpotlight(currentSpotlightItem ? currentSpotlightItem.p : null);
     renderRecent();
 
-    // Trending: Random 8 items
-    const trending = [...LEGO_DATA].sort(() => 0.5 - Math.random()).slice(0, 8);
-    renderSimpleGrid(trendingGrid, trending, true);
-
     // Genres: Top 8 categories by count
     const topCats = [...sortedCats].sort((a, b) => catCounts[b] - catCounts[a]).slice(0, 8);
     genreGrid.innerHTML = '';
@@ -850,23 +845,42 @@ document.addEventListener('DOMContentLoaded', () => {
       genreGrid.appendChild(div);
     });
 
-    // Recommended: Random 10 items (roughly 2 rows)
-    const recommended = [...LEGO_DATA].sort(() => 0.5 - Math.random()).slice(0, 10);
-    renderSimpleGrid(recommendedGrid, recommended);
+    renderSimpleGrid(recommendedGrid, getRecommended(10));
   }
 
-  function renderSimpleGrid(container, items, isTrending = false) {
-    container.innerHTML = '';
-    items.forEach((item, i) => {
-      const card = createCard(item, i);
-      if (isTrending) {
-        const trendBadge = document.createElement('div');
-        trendBadge.className = 'trend-badge';
-        trendBadge.textContent = I18N_DATA[LegoStore.getLang()].trend_badge;
-        card.appendChild(trendBadge);
+  // Recommended: no randomness. Models from the themes the visitor opened, liked or built
+  // (newest first), skipping what they already built or just saw; otherwise a fixed starter set.
+  const BROAD_CATS = new Set(['Нові інструкції', 'Різне']);
+  function getRecommended(limit) {
+    const byId = new Map(LEGO_DATA.map(x => [x.p, x]));
+    const seen = new Set([...LegoStore.getRecent(), ...LegoStore.getBuiltItems()]);
+    const themes = [];
+    [...LegoStore.getRecent(), ...LegoStore.getFavorites().slice().reverse(), ...LegoStore.getBuiltItems().slice().reverse()]
+      .forEach(id => {
+        const it = byId.get(id);
+        if (!it) return;
+        (it.ac || [it.c]).forEach(c => { if (!BROAD_CATS.has(c) && !themes.includes(c)) themes.push(c); });
+      });
+    if (!themes.length) {
+      const now = new Date();
+      const holidays = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 15);
+      themes.push(...(holidays ? ['Новорічні'] : []), 'Роботи', 'Динозаври', 'Тварини', 'Космос', 'Механізми');
+    }
+    const pools = themes.map(c => LEGO_DATA.filter(x => (x.ac || [x.c]).includes(c) && !seen.has(x.p)));
+    const out = [];
+    const picked = new Set();
+    for (let round = 0; out.length < limit && pools.some(pl => pl.length > round); round++) {
+      for (const pl of pools) {
+        const it = pl[round];
+        if (it && !picked.has(it.p)) { picked.add(it.p); out.push(it); if (out.length >= limit) break; }
       }
-      container.appendChild(card);
-    });
+    }
+    return out;
+  }
+
+  function renderSimpleGrid(container, items) {
+    container.innerHTML = '';
+    items.forEach((item, i) => container.appendChild(createCard(item, i)));
   }
 
   function createCard(item, i) {
