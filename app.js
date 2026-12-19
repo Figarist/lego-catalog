@@ -126,6 +126,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = $('themeToggle');
 
   const filterBar = $('filterBar');
+  const filterToggleBtn = $('filterToggleBtn');
+  const filterActiveBadge = $('filterActiveBadge');
+  const filterMobileCount = $('filterMobileCount');
   const filterSensorSel = $('filterSensor');
   const filterMechSel = $('filterMech');
   const filterDiffSel = $('filterDiff');
@@ -162,17 +165,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function registerSW() {
     if ('serviceWorker' in navigator) {
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let swRefreshing = false;
       navigator.serviceWorker.register('./sw.js').then(reg => {
-        // A worker installed on an earlier visit is still waiting: offer it again, or the old version sticks
-        if (reg.waiting && navigator.serviceWorker.controller) {
-          showUpdateToast(reg);
+        // If an older SW is still waiting from a previous visit, activate it immediately
+        if (reg.waiting && hadController) {
+          reg.waiting.postMessage('SKIP_WAITING');
         }
         reg.addEventListener('updatefound', () => {
           const newWorker = reg.installing;
           if (!newWorker) return;
           newWorker.addEventListener('statechange', () => {
-            if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
-              showUpdateToast(reg);
+            if (newWorker.state === 'installed' && hadController && reg.waiting) {
+              reg.waiting.postMessage('SKIP_WAITING');
             }
           });
         });
@@ -181,6 +186,8 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController || swRefreshing) return;
+        swRefreshing = true;
         window.location.reload();
       });
     }
@@ -700,6 +707,13 @@ document.addEventListener('DOMContentLoaded', () => {
     // 4. All
     catList.appendChild(makeCatItem('all', t('sidebar_all').replace('🎯 ', ''), LEGO_DATA.length, '🎯'));
 
+    // 4b. Built / Rank shortcut on mobile (since rank pill is removed from sticky mobile header)
+    const builtCount = LegoStore.getBuiltItems().length;
+    const rankIcon = (LegoStore.getRankInfo && LegoStore.getRankInfo().current.icon) || '🌱';
+    const builtLi = makeCatItem('built', t('nav_built'), `${builtCount}/${LEGO_DATA.length}`, rankIcon);
+    builtLi.classList.add('cat-item--mobile-only');
+    catList.appendChild(builtLi);
+
     // 5. Rest
     sortedCats.forEach(cat => {
       if (cat === CAT_KEY_NEW || cat === CAT_KEY_OFFICIAL) return; // Skip pinned
@@ -728,6 +742,10 @@ document.addEventListener('DOMContentLoaded', () => {
   function switchView(key, label, emoji) {
     activeCat = key;
     query = ''; searchInput.value = ''; clearBtn.classList.add('hidden');
+    if (filterBar) {
+      filterBar.classList.remove('is-open');
+      if (filterToggleBtn) filterToggleBtn.setAttribute('aria-expanded', 'false');
+    }
     
     document.querySelectorAll('.cat-item').forEach(el => el.classList.remove('active'));
     const activeItem = document.querySelector(`.cat-item[data-key="${key}"]`);
@@ -1009,9 +1027,24 @@ document.addEventListener('DOMContentLoaded', () => {
       filterDiffSel.classList.toggle('active', Boolean(activeFilters.diff));
     }
 
-    const anyActive = activeFilters.unbuilt || activeFilters.rated || activeFilters.sensor || activeFilters.mech || activeFilters.diff || (hasSpecificCat && activeFilters.inCat);
+    const activeCount = (activeFilters.unbuilt ? 1 : 0) + (activeFilters.rated ? 1 : 0) + (activeFilters.sensor ? 1 : 0) + (activeFilters.mech ? 1 : 0) + (activeFilters.diff ? 1 : 0) + ((hasSpecificCat && activeFilters.inCat) ? 1 : 0);
+    const anyActive = activeCount > 0;
     if (filterResetBtn) filterResetBtn.classList.toggle('hidden', !anyActive);
-    if (filterResultCount) filterResultCount.textContent = count + ' ' + t('models_count');
+    const countText = count + ' ' + t('models_count');
+    if (filterResultCount) filterResultCount.textContent = countText;
+    if (filterMobileCount) filterMobileCount.textContent = countText;
+    if (filterActiveBadge) {
+      filterActiveBadge.textContent = String(activeCount);
+      filterActiveBadge.classList.toggle('hidden', !anyActive);
+    }
+    if (filterToggleBtn) filterToggleBtn.classList.toggle('has-active', anyActive);
+  }
+
+  if (filterToggleBtn && filterBar) {
+    filterToggleBtn.addEventListener('click', () => {
+      const isOpen = filterBar.classList.toggle('is-open');
+      filterToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
   }
 
   [filterUnbuiltBtn, filterRatedBtn, filterInCatBtn].forEach(btn => {

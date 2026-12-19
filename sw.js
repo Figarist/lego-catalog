@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261219e-mobile-ux';
+const CACHE_NAME = 'wedo-catalog-v20261219f-mobile-clean';
 const ASSETS = [
   './',
   './index.html',
@@ -29,7 +29,7 @@ self.addEventListener('install', event => {
     caches.open(CACHE_NAME).then(cache => {
       console.log('[Service Worker] Caching App Shell');
       return cache.addAll(ASSETS.map(url => new Request(url, { cache: 'no-cache' })));
-    })
+    }).then(() => self.skipWaiting())
   );
 });
 
