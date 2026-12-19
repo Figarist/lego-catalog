@@ -2928,3 +2928,13 @@ body{
 .model-specs strong{color:var(--text)}
 .model-specs a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){.model-hero{grid-template-columns:1fr;padding:16px}}
+
+/* WeDo 2.0 / Scratch 3.0 sample program block */
+.wedo-program-box{margin:0 0 32px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--surface2)}
+.wedo-program-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.wedo-program-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:var(--r-pill);background:rgba(15,189,140,.16);border:1px solid rgba(15,189,140,.45);color:#34d399;font-size:.82rem;font-weight:800}
+.wedo-copy-btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:var(--r-pill);border:1px solid var(--surface2);background:rgba(255,255,255,.06);color:var(--text);font-weight:700;font-size:.85rem;cursor:pointer;transition:background .15s,border-color .15s}
+.wedo-copy-btn:hover{border-color:var(--green);background:rgba(255,255,255,.12)}
+.wedo-blocks-svg{overflow-x:auto;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.94);border:1px solid var(--surface2)}
+.wedo-blocks-svg svg{display:block;max-width:100%;height:auto}
+.wedo-blocks-raw{margin:0;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.35);font-size:.88rem;line-height:1.5;overflow-x:auto}
