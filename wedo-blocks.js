@@ -11,12 +11,18 @@
 
   var script = document.currentScript;
   var vendor = (script && script.getAttribute('data-vendor')) || '/lego-catalog/vendor/scratchblocks/';
+  var ver = (script && script.getAttribute('data-ver')) || '';
   var loading = null;
+
+  function withVer(src) {
+    if (!ver) return src;
+    return src + (src.indexOf('?') === -1 ? '?' : '&') + 'v=' + encodeURIComponent(ver);
+  }
 
   function loadScript(src) {
     return new Promise(function (resolve, reject) {
       var s = document.createElement('script');
-      s.src = src;
+      s.src = withVer(src);
       s.onload = resolve;
       s.onerror = reject;
       document.head.appendChild(s);

@@ -141,6 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- SW Update Toast ---
   function showUpdateToast(reg) {
+    if (document.querySelector('.update-toast')) return;
     const toast = document.createElement('div');
     toast.className = 'update-toast';
     toast.innerHTML = `
@@ -151,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
     document.body.appendChild(toast);
 
-    document.getElementById('updateNow').addEventListener('click', () => {
+    toast.querySelector('#updateNow').addEventListener('click', () => {
       if (reg.waiting) {
         reg.waiting.postMessage('SKIP_WAITING');
       }
