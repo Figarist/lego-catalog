@@ -333,7 +333,7 @@ body{
 }
 
 /* Badges */
-.trend-badge, .new-badge{
+.new-badge{
   position:absolute;top:12px;left:12px;z-index:10;
   padding:5px 12px;border-radius:var(--r-sm);
   font-size:.75rem;font-weight:900;
@@ -342,7 +342,6 @@ body{
   text-transform:uppercase;
   pointer-events:none;
 }
-.trend-badge{background:linear-gradient(135deg,#c02937,#9b1d20);color:#fff}
 .new-badge{background:linear-gradient(135deg,var(--cyan),var(--blue));left:auto;right:12px;color:#061e38}
 /* Offset if fav button is there */
 .fav-btn + .new-badge{top:58px}
@@ -533,16 +532,6 @@ body{
 .genre-name{font-size:1.1rem;font-weight:900;margin-bottom:6px;color:#fff;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
 .genre-count{font-size:.8rem;font-weight:700;color:var(--text2);text-transform:uppercase}
-
-/* Trend Badge */
-.trend-badge{
-  position:absolute;top:12px;left:12px;
-  background:linear-gradient(135deg,#c02937,#9b1d20);color:#fff;
-  padding:6px 14px;border-radius:var(--r-sm);
-  font-size:.75rem;font-weight:900;
-  box-shadow:0 4px 12px rgba(0,0,0,.4);
-  z-index:5;letter-spacing:1px;
-}
 
 /* === MODAL (Fullscreen model preview) === */
 .modal-overlay{
