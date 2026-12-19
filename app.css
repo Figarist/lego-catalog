@@ -2,6 +2,7 @@
 :root{
   /* Токени Friendly Arcade підключаються з vendor/friendly-arcade/tokens.css (до цього файлу).
      Тут лише власні назви каталогу, змаплені на токени. Значення палітри сюди не копіювати. */
+  color-scheme:dark;
   --radius-xs:var(--r-xs);
   --radius-sm:var(--r-sm);
   --radius:var(--r-md);
@@ -10,6 +11,7 @@
   --radius-pill:var(--r-pill);
   --shadow:0 8px 32px rgba(0,0,0,.5);
 }
+[data-theme="light"]{color-scheme:light}
 
 html{scroll-behavior:smooth}
 body{
@@ -300,17 +302,16 @@ body{
 
 /* Modal Favorite Button */
 .modal-fav-btn{
-  background:var(--surface2);color:#fff;
-  border:none;padding:8px 16px;border-radius:var(--r-md);
-  font-size:.9rem;font-weight:700;cursor:pointer;
-  display:flex;align-items:center;gap:8px;
-  transition:all .2s;
-  border:2px solid transparent;
-  margin-left:auto; /* Push to right in the tags row */
+  background:var(--surface2);color:var(--text);
+  padding:8px 16px;border-radius:var(--r-md);
+  font-size:.88rem;font-weight:700;font-family:inherit;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+  border:2px solid var(--border);
 }
 .modal-fav-btn:hover{background:var(--card-hover);border-color:var(--red-bright)}
-.modal-fav-btn.active{background:var(--red-bright);border-color:transparent;box-shadow:0 4px 15px rgba(255,71,87,.3)}
-.modal-fav-btn span{font-size:1.1rem}
+.modal-fav-btn.active{background:var(--red-bright);color:#fff;border-color:transparent;box-shadow:0 4px 15px rgba(255,71,87,.3)}
+.modal-fav-btn span{font-size:1.05rem}
 
 /* Flying Heart Animation */
 .flying-heart {
@@ -1787,36 +1788,39 @@ body{
   box-shadow: 0 0 15px rgba(0,210,106,0.4);
 }
 
-/* Modal Share Button */
+/* Modal Share Button & Model Page Link */
 .modal-share-btn {
-  background: linear-gradient(135deg, var(--blue), var(--cyan));
-  color: var(--on-cyan);
-  border: none;
-  padding: 8px 20px;
-  border-radius: var(--r-pill);
-  font-size: .85rem;
-  font-weight: 900;
+  background: var(--surface2);
+  color: var(--text);
+  border: 2px solid var(--border);
+  padding: 8px 16px;
+  border-radius: var(--r-md);
+  font-size: .88rem;
+  font-weight: 700;
+  font-family: inherit;
   cursor: pointer;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 0 4px 15px rgba(30, 144, 255, 0.3);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  justify-content: center;
+  gap: 8px;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+  box-shadow: none;
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .modal-share-btn:hover {
-  transform: translateY(-2px) scale(1.05);
-  box-shadow: 0 8px 25px rgba(0, 210, 255, 0.5);
-  filter: brightness(1.1);
+  background: var(--card-hover);
+  border-color: var(--cyan);
+  transform: translateY(-1px);
 }
 
 .modal-share-btn:active {
-  transform: translateY(0) scale(0.95);
+  transform: scale(0.98);
 }
 
-.modal-share-btn span { font-size: 1.2rem; }
+.modal-share-btn span { font-size: 1.05rem; }
 
 /* === Achievement System === */
 .achievement-toast {
@@ -3020,6 +3024,9 @@ body{
 [data-theme="light"] .hero-content .hero-h1{color:var(--yellow);text-shadow:0 2px 8px rgba(0,0,0,.5)}
 [data-theme="light"] .search-wrap input::placeholder{color:var(--text-muted)}
 [data-theme="light"] .modal-unavailable{border-color:var(--border-strong);color:var(--text2)}
+[data-theme="light"] .modal-actions-row{background:var(--surface)}
+[data-theme="light"] .modal-cat-tag{border-color:var(--border)}
+[data-theme="light"] .star{color:var(--border-strong)}
 [data-theme="light"] .about-legal-disclaimer p{color:var(--text-muted)}
 [data-theme="light"] .roulette-title{color:var(--warn-text);text-shadow:none}
 [data-theme="light"] .build-timer-badge{color:var(--info-text)}
@@ -3245,4 +3252,61 @@ body{
   .lp-header-actions{width:100%;justify-content:space-between;gap:8px}
   .lp-header-actions .lp-app-btn{flex:1 1 auto;justify-content:center;font-size:.86rem;padding:8px 14px}
   .lp-header .lang-dropdown .lang-menu{left:0;right:auto;transform:none}
+
+  /* Bottom-sheet model preview modal */
+  .modal-overlay{align-items:flex-end;padding:0}
+  .modal{
+    width:100%;max-width:none;max-height:92vh;
+    border-radius:18px 18px 0 0;
+    border-width:2px 0 0 0;
+    box-shadow:0 -12px 40px rgba(0,0,0,.45);
+    transform:translateY(28px);
+  }
+  .modal-overlay.active .modal{transform:translateY(0)}
+  .modal-close{top:10px;right:10px}
+  .modal-img{
+    height:28vh;min-height:150px;max-height:220px;
+    padding:14px;border-radius:16px 16px 0 0;
+  }
+  .modal-info{
+    padding:14px 16px calc(18px + env(safe-area-inset-bottom));
+    gap:10px;
+  }
+  .modal-title{order:1;font-size:1.35rem;line-height:1.2}
+  .modal-meta-row{display:contents}
+  .modal-cats{order:2;gap:6px}
+  .modal-cat-tag{padding:4px 12px;font-size:.78rem}
+  .modal-open-btn,.modal-unavailable{order:3;margin-top:2px}
+  .modal-open-btn{
+    width:100%;min-height:48px;padding:12px 18px;
+    font-size:1rem;letter-spacing:0;text-transform:none;
+    box-shadow:none;background:var(--green);color:var(--on-green);
+  }
+  .modal-open-btn .btn-icon{font-size:1.25rem}
+  .modal-unavailable{padding:12px 16px;font-size:.92rem}
+  .modal-item-actions{
+    order:4;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;width:100%;margin-left:0;
+  }
+  .modal-item-actions .modal-fav-btn,
+  .modal-item-actions .modal-share-btn{
+    width:100%;min-height:44px;padding:8px 10px;
+    font-size:.84rem;gap:6px;margin-left:0;
+    justify-content:center;
+  }
+  .modal-item-actions a.modal-share-btn{grid-column:1 / -1}
+  .modal-actions-row{
+    order:5;
+    flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:8px 10px;padding:10px 12px;margin-top:2px;
+  }
+  .rating-label{display:none}
+  .star-rating{gap:2px}
+  .star{font-size:1.38rem;min-width:24px;text-align:center}
+  .built-toggle{gap:8px;flex-shrink:0}
+  .toggle-slider{width:44px;height:24px}
+  .toggle-slider::before{width:16px;height:16px;left:3px;top:2px}
+  .built-toggle input:checked + .toggle-slider::before{left:21px}
+  .toggle-label{font-size:.82rem;line-height:1.2}
 }
