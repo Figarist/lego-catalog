@@ -1,17 +1,19 @@
-// Disclaimer check
+// Disclaimer check (non-blocking bottom notice so catalog content is immediately visible)
 (function() {
   const accepted = localStorage.getItem('lego_disclaimer_ok');
   const overlay = document.getElementById('disclaimerOverlay');
+  if (!overlay) return;
   if (accepted) {
     overlay.classList.add('hidden');
   } else {
-    document.body.style.overflow = 'hidden';
-    document.getElementById('disclaimerAccept').addEventListener('click', function() {
-      localStorage.setItem('lego_disclaimer_ok', '1');
-      overlay.classList.add('hidden');
-      document.body.style.overflow = '';
-      if (typeof triggerLegoConfetti === 'function') triggerLegoConfetti();
-    });
+    const acceptBtn = document.getElementById('disclaimerAccept');
+    if (acceptBtn) {
+      acceptBtn.addEventListener('click', function() {
+        localStorage.setItem('lego_disclaimer_ok', '1');
+        overlay.classList.add('hidden');
+        if (typeof triggerLegoConfetti === 'function') triggerLegoConfetti();
+      });
+    }
   }
 })();
 
@@ -166,12 +168,15 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         reg.addEventListener('updatefound', () => {
           const newWorker = reg.installing;
+          if (!newWorker) return;
           newWorker.addEventListener('statechange', () => {
             if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
               showUpdateToast(reg);
             }
           });
         });
+      }).catch(() => {
+        // Service Worker unavailable (e.g. search engine inspection tools or restricted contexts)
       });
 
       navigator.serviceWorker.addEventListener('controllerchange', () => {

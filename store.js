@@ -83,7 +83,7 @@ window.LegoStore = (function() {
     }
     // Auto-detection logic for first-time visitors (priority-ordered, bot-safe, non-persisted)
     else if (!currentLang) {
-        const isBot = navigator.webdriver || /bot|crawl|spider|slurp|facebookexternalhit|lighthouse|headless|bingpreview|yandex|baidu|duckduckbot|applebot|semrush|ahrefs/i.test(navigator.userAgent || '');
+        const isBot = navigator.webdriver || /bot|crawl|spider|slurp|inspectiontool|googleother|adsbot|mediapartners|apis-google|google-read-aloud|feedfetcher|storebot|facebookexternalhit|lighthouse|pagespeed|headless|bingpreview|yandex|baidu|duckduckbot|applebot|semrush|ahrefs|gtmetrix|prerender/i.test(navigator.userAgent || '');
         if (isBot) {
             currentLang = 'uk';
         } else {
