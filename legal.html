@@ -21,58 +21,90 @@
     <meta name="twitter:image" content="https://sivochka.com/lego-catalog/icons/social-card.png">
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css">
-    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css?v=20261219e">
+    <link rel="stylesheet" href="app.css?v=20261219e">
     <!-- Cookieless anonymous visit counter (GoatCounter): no personal data, no consent banner needed -->
     <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
     <style>
         body{background:var(--bg);color:var(--text);font-family:var(--font-sans);margin:0;padding:0}
         .legal-page{max-width:860px;margin:0 auto;padding:40px 24px 80px}
         .legal-back{
-            display:inline-flex;align-items:center;gap:10px;
-            background:var(--surface2);color:#fff;
-            padding:12px 24px;border-radius:var(--r-pill);border:2px solid var(--green);
+            display:inline-flex;align-items:center;gap:10px;min-height:44px;
+            background:var(--surface2);color:var(--text);
+            padding:10px 22px;border-radius:var(--r-pill);border:2px solid var(--green);
             text-decoration:none;font-weight:800;font-size:1rem;
-            transition:all .2s;margin-bottom:32px;
+            transition:all .2s;margin-bottom:24px;
             box-shadow:0 4px 14px rgba(0,210,106,.2);
         }
         .legal-back:hover{background:var(--green);color:var(--on-green);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,210,106,.4)}
         .legal-hero{
-            text-align:center;padding:48px 32px;margin-bottom:40px;
-            background:linear-gradient(160deg,#1a1a2e,#0f3460);
+            text-align:center;padding:40px 28px;margin-bottom:32px;
+            background:var(--header-bg);
             border-radius:var(--r-lg);border:3px solid var(--yellow);
-            box-shadow:0 15px 50px rgba(0,0,0,.4);
+            box-shadow:var(--shadow-lg);
         }
-        .legal-hero-icon{font-size:4rem;margin-bottom:12px}
-        .legal-hero h1{font-size:2.2rem;font-weight:900;color:var(--yellow);margin:0 0 12px}
-        .legal-hero p{color:var(--text2);font-size:1.1rem;margin:0}
+        .legal-hero-icon{font-size:3.5rem;margin-bottom:10px}
+        .legal-hero h1{font-size:2.1rem;font-weight:900;color:var(--yellow);margin:0 0 12px}
+        .legal-hero p{color:var(--text2);font-size:1.05rem;margin:0}
         .legal-updated{
-            text-align:center;color:var(--text2);font-size:.85rem;
-            margin-bottom:40px;padding:12px;
+            text-align:center;color:var(--text2);font-size:.88rem;
+            margin-bottom:32px;padding:12px;
             background:var(--surface);border-radius:var(--r-md);border:1px solid var(--border);
         }
-        .legal-section{margin-bottom:36px}
+        .legal-section{margin-bottom:32px}
         .legal-section h2{
-            font-size:1.4rem;font-weight:900;color:var(--green);
-            margin-bottom:16px;padding-bottom:10px;
+            font-size:1.35rem;font-weight:900;color:var(--green);
+            margin-bottom:14px;padding-bottom:10px;
             border-bottom:2px solid var(--border);
             display:flex;align-items:center;gap:12px;
         }
-        .legal-section h2 span{font-size:1.6rem}
+        .legal-section h2 span{font-size:1.5rem}
         .legal-section p,.legal-section li{
-            color:var(--text2);line-height:1.85;font-size:.95rem;margin-bottom:10px;
+            color:var(--text2);line-height:1.8;font-size:.95rem;margin-bottom:10px;
         }
-        .legal-section strong{color:#fff}
+        .legal-section strong{color:var(--text)}
+        .legal-link{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
         .legal-contact{
-            background:var(--surface);border-radius:var(--r-lg);padding:32px;
-            border:2px solid var(--border);text-align:center;margin-top:40px;
+            background:var(--surface);border-radius:var(--r-lg);padding:28px 20px;
+            border:2px solid var(--border);text-align:center;margin-top:36px;
         }
         .legal-contact h3{color:var(--green);font-size:1.2rem;margin-bottom:12px}
         .legal-contact p{color:var(--text2);font-size:.95rem;line-height:1.7}
+        .legal-author-wrap{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+        .legal-author-box{text-align:left}
+        .legal-author-label{color:var(--text);font-weight:900;font-size:1.05rem;margin:0}
+        .legal-author-name{color:var(--green);font-weight:800;font-size:1.15rem;margin:4px 0}
+        .legal-author-site{color:var(--text2);font-size:.9rem;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+        .legal-contact-actions{margin-top:14px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+        .legal-contact-btn{
+            color:var(--green);font-weight:900;font-size:1rem;text-decoration:none;
+            border:2px solid var(--green);padding:10px 20px;border-radius:var(--r-sm);
+            display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+        }
+        .legal-contact-btn--site{color:var(--yellow);border-color:var(--yellow)}
         .legal-footer{
-            text-align:center;padding:32px 0;margin-top:48px;
+            text-align:center;padding:28px 0;margin-top:40px;
             border-top:2px solid var(--border);
             color:var(--text2);font-size:.85rem;
+        }
+        .legal-footer-links{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+        .legal-footer-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);text-decoration:none;font-weight:700}
+        .legal-footer-links a.legal-badge-link{background:var(--surface2);color:var(--text);border:1px solid var(--border);padding:6px 14px;font-size:.82rem;border-radius:var(--r-pill)}
+        [data-theme="light"] .legal-hero h1{color:var(--warn-text)}
+        [data-theme="light"] .legal-section h2,
+        [data-theme="light"] .legal-contact h3,
+        [data-theme="light"] .legal-link,
+        [data-theme="light"] .legal-author-name,
+        [data-theme="light"] .legal-contact-btn,
+        [data-theme="light"] .legal-footer-links a:not(.legal-badge-link){color:var(--ok-text);border-color:var(--ok-text)}
+        [data-theme="light"] .legal-contact-btn--site{color:var(--warn-text);border-color:var(--warn-text)}
+        @media(max-width:600px){
+            .legal-page{padding:20px 14px 64px}
+            .legal-hero{padding:26px 16px;margin-bottom:24px}
+            .legal-hero h1{font-size:1.55rem}
+            .legal-hero p{font-size:.95rem}
+            .legal-section h2{font-size:1.18rem}
+            .legal-contact-btn{width:100%}
         }
     </style>
 </head>
@@ -132,7 +164,7 @@
 
         <section class="legal-section" id="dmca">
             <h2 data-i18n="legal_section_6"><span>🗑️</span> 6. Процедура видалення (DMCA)</h2>
-            <p><span data-i18n="legal_section_6_prefix">Якщо ви є правовласником і бажаєте видалити свій матеріал, надішліть обґрунтований запит на електронну пошту:</span> <a href="mailto:igorsivoch@gmail.com" style="color:var(--green);font-weight:700">igorsivoch@gmail.com</a><span data-i18n="legal_section_6_suffix">. Запит буде розглянуто протягом 7 робочих днів.</span></p>
+            <p><span data-i18n="legal_section_6_prefix">Якщо ви є правовласником і бажаєте видалити свій матеріал, надішліть обґрунтований запит на електронну пошту:</span> <a href="mailto:igorsivoch@gmail.com" class="legal-link">igorsivoch@gmail.com</a><span data-i18n="legal_section_6_suffix">. Запит буде розглянуто протягом 7 робочих днів.</span></p>
         </section>
 
         <section class="legal-section">
@@ -143,38 +175,38 @@
         <section class="legal-section">
             <h2 data-i18n="legal_section_8"><span>🔒</span> 8. Конфіденційність</h2>
             <p data-i18n="legal_section_8_text">Каталог не збирає та не передає жодних персональних даних користувачів. Для статистики використовується анонімний лічильник відвідувань GoatCounter без cookie: він рахує лише перегляди сторінок і не зберігає персональних даних. Обране, оцінки та вибір мови зберігаються лише локально у вашому браузері.</p>
-            <p><span data-i18n="legal_privacy_link">Повний текст політики конфіденційності:</span> <a href="https://sivochka.com/uk/privacy/" data-i18n="footer_privacy" data-i18n-href="footer_privacy_url" style="color:var(--green);font-weight:700">Політика конфіденційності</a></p>
+            <p><span data-i18n="legal_privacy_link">Повний текст політики конфіденційності:</span> <a href="https://sivochka.com/uk/privacy/" data-i18n="footer_privacy" data-i18n-href="footer_privacy_url" class="legal-link">Політика конфіденційності</a></p>
         </section>
 
         <div class="legal-contact">
-            <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:20px;flex-wrap:wrap">
-                <div style="text-align:left">
-                    <p style="color:#fff;font-weight:900;font-size:1.1rem;margin:0" data-i18n="legal_author_label">🏛️ Освітній архів</p>
-                    <p style="color:var(--green);font-weight:700;font-size:1.2rem;margin:4px 0">BrickBot Study Archive</p>
-                    <a href="https://sivochka.com/?ref=lego-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="lego-hub" style="color:var(--text2);font-size:.9rem;text-decoration:none;opacity:.8">🌐 sivochka.com</a>
+            <div class="legal-author-wrap">
+                <div class="legal-author-box">
+                    <p class="legal-author-label" data-i18n="legal_author_label">🏛️ Освітній архів</p>
+                    <p class="legal-author-name">BrickBot Study Archive</p>
+                    <a href="https://sivochka.com/?ref=lego-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="lego-hub" class="legal-author-site">🌐 sivochka.com</a>
                 </div>
             </div>
             <h3 data-i18n="legal_contact_title">📬 Зворотний зв'язок</h3>
             <p data-i18n="legal_contact_text">Якщо у вас є питання або запити на видалення матеріалів, будь ласка, напишіть нам на електронну пошту:</p>
-            <p style="margin-top:12px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-                <a href="mailto:igorsivoch@gmail.com" style="color:var(--green);font-weight:900;font-size:1.1rem;text-decoration:none;border:2px solid var(--green);padding:8px 20px;border-radius:var(--r-sm);display:inline-block">✉️ igorsivoch@gmail.com</a>
-                <a href="https://sivochka.com/?ref=lego-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="lego-hub" style="color:var(--yellow);font-weight:900;font-size:1.1rem;text-decoration:none;border:2px solid var(--yellow);padding:8px 20px;border-radius:var(--r-sm);display:inline-block">🌐 sivochka.com</a>
+            <p class="legal-contact-actions">
+                <a href="mailto:igorsivoch@gmail.com" class="legal-contact-btn">✉️ igorsivoch@gmail.com</a>
+                <a href="https://sivochka.com/?ref=lego-catalog" target="_blank" rel="noopener noreferrer" data-goatcounter-click="lego-hub" class="legal-contact-btn legal-contact-btn--site">🌐 sivochka.com</a>
             </p>
         </div>
 
         <div class="legal-footer">
             <p data-i18n="footer_copy_1">© 2024–2026 LEGO WeDo 2.0 — Каталог інструкцій.</p>
             <p data-i18n="lego_fair_play_disclaimer">LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site. / LEGO® є торговою маркою LEGO Group, яка не спонсорує, не авторизує та не підтримує цей сайт.</p>
-            <p style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap">
-                <span><span data-i18n="legal_archive_label">Архів:</span> <a href="https://sivochka.com/lego-catalog/?ref=lego-catalog" target="_blank" rel="noopener noreferrer" style="color:var(--green);text-decoration:none;font-weight:700">BrickBot Study Archive (sivochka.com ↗)</a></span>
-                <a href="https://sivochka.com/uk/privacy/" data-i18n="footer_privacy" data-i18n-href="footer_privacy_url" style="color:var(--green);text-decoration:none;font-weight:700">Політика конфіденційності</a>
-                <a href="https://github.com/Figarist/friendly-arcade" target="_blank" rel="noopener noreferrer" class="badge" style="background:var(--surface2);color:var(--cyan);border:1px solid var(--border);text-decoration:none;padding:4px 10px;font-size:.78rem">🎮 Friendly Arcade UI ↗</a>
+            <p class="legal-footer-links">
+                <span><span data-i18n="legal_archive_label">Архів:</span> <a href="https://sivochka.com/lego-catalog/?ref=lego-catalog" target="_blank" rel="noopener noreferrer">BrickBot Study Archive (sivochka.com ↗)</a></span>
+                <a href="https://sivochka.com/uk/privacy/" data-i18n="footer_privacy" data-i18n-href="footer_privacy_url">Політика конфіденційності</a>
+                <a href="https://github.com/Figarist/friendly-arcade" target="_blank" rel="noopener noreferrer" class="legal-badge-link">🎮 Friendly Arcade UI ↗</a>
             </p>
         </div>
     </div>
 
-    <script src="store.js"></script>
-    <script src="translations.js"></script>
+    <script src="store.js?v=20261219e"></script>
+    <script src="translations.js?v=20261219e"></script>
     <script>
         function updateLegalUI() {
             const lang = LegoStore.getLang();
