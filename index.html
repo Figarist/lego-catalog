@@ -38,8 +38,8 @@
     <meta name="twitter:creator" content="@figarist">
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css?v=20261219e">
-    <link rel="stylesheet" href="app.css?v=20261219e">
+    <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css?v=20261219f">
+    <link rel="stylesheet" href="app.css?v=20261219f">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#1a1a2e">
     
@@ -311,7 +311,15 @@
                     </div>
                 </div>
                 <div class="filter-bar" id="filterBar">
-                    <div class="filter-chips">
+                    <div class="filter-mobile-bar">
+                        <button type="button" class="chip filter-toggle-btn" id="filterToggleBtn" aria-expanded="false" aria-controls="filterChipsWrap">
+                            <span aria-hidden="true">🎛️</span>
+                            <span data-i18n="filter_toggle_btn">Фільтри</span>
+                            <span class="filter-active-badge hidden" id="filterActiveBadge">0</span>
+                        </button>
+                        <span class="filter-count" id="filterMobileCount"></span>
+                    </div>
+                    <div class="filter-chips" id="filterChipsWrap">
                         <select class="chip filter-select" id="filterSensor" aria-label="Sensors">
                             <option value="" data-i18n="filter_sensor_all">📡 Датчики: усі</option>
                             <option value="motion" data-i18n="filter_sensor_motion">📡 Датчик руху</option>
@@ -710,13 +718,13 @@
     <button id="scrollTop" class="scroll-top hidden" aria-label="Нагору" data-i18n-aria="scroll_top">↑</button>
     <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
 
-    <script src="data_localized.js?v=20261219e"></script>
-    <script src="wedo-programs.js?v=20261219e"></script>
-    <script src="store.js?v=20261219e"></script>
-    <script src="translations.js?v=20261219e"></script>
-    <script src="roulette.js?v=20261219e"></script>
-    <script src="wedy-bot.js?v=20261219e"></script>
-    <script src="app.js?v=20261219e"></script>
+    <script src="data_localized.js?v=20261219f"></script>
+    <script src="wedo-programs.js?v=20261219f"></script>
+    <script src="store.js?v=20261219f"></script>
+    <script src="translations.js?v=20261219f"></script>
+    <script src="roulette.js?v=20261219f"></script>
+    <script src="wedy-bot.js?v=20261219f"></script>
+    <script src="app.js?v=20261219f"></script>
     <script src="snow.js" defer></script>
 </body>
 </html>
