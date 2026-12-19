@@ -28,6 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
+const ASSET_VER = '20261219d';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',
@@ -978,8 +979,8 @@ ${ogAlternates}
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="${relRoot}favicon.svg">
     <link rel="apple-touch-icon" href="${relRoot}icons/icon-192x192.png">
-    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css">
-    <link rel="stylesheet" href="${relRoot}app.css">
+    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css?v=${ASSET_VER}">
+    <link rel="stylesheet" href="${relRoot}app.css?v=${ASSET_VER}">
     ${GOATCOUNTER}
     <script type="application/ld+json">
 ${jsonText}
@@ -1308,7 +1309,7 @@ function renderModelPage(item, ctx, lang) {
             </div>
             <pre class="wedo-blocks-raw">${esc(prog.code)}</pre>
         </section>\n\n` : '';
-  const programScript = prog ? `    <script defer src="${relRoot}wedo-blocks.js" data-vendor="${relRoot}vendor/scratchblocks/"></script>\n` : '';
+  const programScript = prog ? `    <script defer src="${relRoot}wedo-blocks.js?v=${ASSET_VER}" data-vendor="${relRoot}vendor/scratchblocks/" data-ver="${ASSET_VER}"></script>\n` : '';
 
   return `<!DOCTYPE html>
 ${GENERATED_MARK}
@@ -1340,8 +1341,8 @@ ${ogAlternates}
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="${relRoot}favicon.svg">
     <link rel="apple-touch-icon" href="${relRoot}icons/icon-192x192.png">
-    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css">
-    <link rel="stylesheet" href="${relRoot}app.css">
+    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css?v=${ASSET_VER}">
+    <link rel="stylesheet" href="${relRoot}app.css?v=${ASSET_VER}">
     ${GOATCOUNTER}
     <script type="application/ld+json">
 ${jsonText}
@@ -1574,8 +1575,8 @@ ${ogAlternates}
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="${relRoot}favicon.svg">
     <link rel="apple-touch-icon" href="${relRoot}icons/icon-192x192.png">
-    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css">
-    <link rel="stylesheet" href="${relRoot}app.css">
+    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css?v=${ASSET_VER}">
+    <link rel="stylesheet" href="${relRoot}app.css?v=${ASSET_VER}">
     ${GOATCOUNTER}
     <script type="application/ld+json">
 ${jsonText}

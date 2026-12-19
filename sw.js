@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261219c-wedo-122';
+const CACHE_NAME = 'wedo-catalog-v20261219d-wedo-122';
 const ASSETS = [
   './',
   './index.html',
@@ -28,7 +28,7 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache => {
       console.log('[Service Worker] Caching App Shell');
-      return cache.addAll(ASSETS);
+      return cache.addAll(ASSETS.map(url => new Request(url, { cache: 'no-cache' })));
     })
   );
 });
@@ -45,13 +45,39 @@ self.addEventListener('activate', event => {
   );
 });
 
-// Fetch Event - Stale-While-Revalidate with offline safety
+// Fetch Event - Network-first for HTML/CSS/JS, Stale-While-Revalidate for other assets
 self.addEventListener('fetch', event => {
-  // Skip external Google Drive links and other non-local requests
-  if (!event.request.url.startsWith(self.location.origin)) {
+  // Skip non-GET requests, external Google Drive links and other non-local requests
+  if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) {
     return;
   }
-  if (/(^|\/lego-catalog)(\/(en|ru|pl|ko))?\/(m|c)\//.test(new URL(event.request.url).pathname)) {
+  const url = new URL(event.request.url);
+  if (/(^|\/lego-catalog)(\/(en|ru|pl|ko))?\/(m|c)\//.test(url.pathname)) {
+    return;
+  }
+
+  const isNavigate = event.request.mode === 'navigate';
+  const isCodeAsset = !isNavigate && /\.(css|js|html)$/i.test(url.pathname);
+
+  if (isNavigate || isCodeAsset) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(cache => {
+        const networkPromise = (isNavigate ? fetch(event.request) : fetch(event.request, { cache: 'no-cache' }))
+          .then(networkResponse => {
+            if (networkResponse && networkResponse.status === 200 && (networkResponse.type === 'basic' || networkResponse.type === 'cors')) {
+              cache.put(event.request, networkResponse.clone());
+            }
+            return networkResponse;
+          });
+        return networkPromise.catch(() => {
+          return cache.match(event.request).then(cached => {
+            if (cached) return cached;
+            if (isNavigate) return cache.match('./index.html');
+            return cache.match(event.request, { ignoreSearch: true });
+          });
+        });
+      })
+    );
     return;
   }
 
