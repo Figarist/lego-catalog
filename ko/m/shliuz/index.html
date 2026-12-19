@@ -163,7 +163,7 @@
                     <li><strong>세트:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>형식:</strong> 무료 단계별 PDF 가이드 (Google Drive)</li>
                     <li><strong>메커니즘:</strong> 기어 / 지레 / 도르래</li>
-                    <li><strong>전자 부품:</strong> 스마트허브 + 모터 (기본 조립)</li>
+                    <li><strong>전자 부품:</strong> 스마트허브 + 모터 + 기울기 센서</li>
                     <li><strong>난이도 및 시간:</strong> 중급 · ~30–45분</li>
                     <li><strong>카테고리:</strong> <a href="../../../ko/c/mekhanizmy/">⚙️ 메커니즘</a></li>
                     <li><strong>블로그 가이드:</strong> <a href="https://sivochka.com/ko/blog/lego-wedo-2-0-projects/">수업 가이드와 코드 보기 →</a></li>
@@ -171,7 +171,28 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ko" data-editor="https://sivochka.com/pyScratch/ko/" data-slug="shliuz" data-open-label="pyScratch에서 열기" data-dl-label=".sb3 다운로드" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">예제 프로그램 (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when tilted [up v]
+set light color to (50)
+set [motor v] direction to [this way v]
+set [motor v] power to (55)
+turn [motor v] on for (1.2) seconds
+
+when tilted [down v]
+set light color to (0)
+set [motor v] direction to [that way v]
+set [motor v] power to (55)
+turn [motor v] on for (1.2) seconds</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">⚙️ 「메커니즘」 관련 모델</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -255,7 +276,7 @@
             <p class="lp-next-lead">기본 모델 조립을 마쳤다면 다음 세 가지 단계를 살펴보세요:</p>
             <ol class="lp-next-list">
                 <li>WeDo 2.0 확장을 활용한 무료 Scratch 프로젝트 — 블록 코딩으로 모터와 센서를 제어합니다.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-ko-model-shliuz">pyScratch</a> — Scratch에서 Python으로 넘어갈 때 쓰는 무료 변환기입니다.</li>
+                <li><a href="https://sivochka.com/pyScratch/ko/?ref=lego-ko-model-shliuz">pyScratch</a> — Scratch에서 Python으로 넘어갈 때 쓰는 무료 변환기입니다.</li>
                 <li><a href="https://sivochka.com/ko/tutoring/scratch/?ref=lego-ko-model-shliuz" data-goatcounter-click="lego-tutoring-scratch">이호르와의 1:1 수업</a> — 나만의 게임을 만들 준비가 된 학생을 위한 온라인 Scratch 수업입니다.</li>
             </ol>
         </aside>
@@ -309,6 +330,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

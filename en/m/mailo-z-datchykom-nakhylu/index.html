@@ -170,7 +170,26 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="en" data-editor="https://sivochka.com/pyScratch/en/" data-slug="mailo-z-datchykom-nakhylu" data-open-label="Open in pyScratch" data-dl-label="Download .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Sample Program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when tilted [up v]
+set light color to (33)
+set [motor v] direction to [this way v]
+set [motor v] power to (65)
+turn [motor v] on
+
+when tilted [down v]
+set light color to (0)
+turn [motor v] off</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">📋 More &quot;Official LEGO Instructions&quot; models</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -254,7 +273,7 @@
             <p class="lp-next-lead">Once the core models are built, here are three next steps:</p>
             <ol class="lp-next-list">
                 <li>Free Scratch projects with the WeDo 2.0 extension — block coding for motors and sensors.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-en-model-mailo-z-datchykom-nakhylu">pyScratch</a> — free converter for moving from Scratch to Python.</li>
+                <li><a href="https://sivochka.com/pyScratch/en/?ref=lego-en-model-mailo-z-datchykom-nakhylu">pyScratch</a> — free converter for moving from Scratch to Python.</li>
                 <li><a href="https://sivochka.com/tutoring/scratch/?ref=lego-en-model-mailo-z-datchykom-nakhylu" data-goatcounter-click="lego-tutoring-scratch">1-on-1 lessons with Ihor</a> — online Scratch lessons for students ready to build their own games.</li>
             </ol>
         </aside>
@@ -308,6 +327,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

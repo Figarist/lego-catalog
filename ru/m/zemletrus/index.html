@@ -171,7 +171,28 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ru" data-editor="https://sivochka.com/pyScratch/ru/" data-slug="zemletrus" data-open-label="Открыть в pyScratch" data-dl-label="Скачать .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Пример программы (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (18)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set light color to (10)
+set [motor v] power to (75)
+turn [motor v] on for (2) seconds
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">⚙️ Похожие модели из категории «Механизмы»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -255,7 +276,7 @@
             <p class="lp-next-lead">Когда базовые модели собраны, вот три следующих шага:</p>
             <ol class="lp-next-list">
                 <li>Бесплатные проекты в Scratch с расширением WeDo 2.0 — программирование моторов и датчиков блоками.</li>
-                <li><a href="https://sivochka.com/pyScratch/?ref=lego-ru-model-zemletrus">pyScratch</a> — бесплатный конвертер для перехода со Scratch на Python.</li>
+                <li><a href="https://sivochka.com/pyScratch/ru/?ref=lego-ru-model-zemletrus">pyScratch</a> — бесплатный конвертер для перехода со Scratch на Python.</li>
                 <li><a href="https://sivochka.com/ru/tutoring/scratch/?ref=lego-ru-model-zemletrus" data-goatcounter-click="lego-tutoring-scratch">Индивидуальные занятия с Игорем</a> — онлайн-уроки по Scratch для учеников, готовых создавать собственные игры.</li>
             </ol>
         </aside>
@@ -309,6 +330,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js" data-vendor="../../../vendor/scratchblocks/"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
