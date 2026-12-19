@@ -1443,57 +1443,70 @@ body{
   .header-about-btn .about-btn-text{display:none}
 }
 
-/* === DISCLAIMER MODAL === */
+/* === DISCLAIMER NOTICE (NON-BLOCKING BOTTOM BANNER) === */
 .disclaimer-overlay{
-  position:fixed;inset:0;z-index:10000;
-  background:rgba(0,0,0,.85);
-  backdrop-filter:blur(12px);
-  display:flex;align-items:flex-start;justify-content:center;
-  padding:20px;
-  overflow-y:auto;
-  -webkit-overflow-scrolling:touch;
+  position:fixed;left:0;right:0;bottom:0;z-index:950;
+  background:transparent;
+  display:flex;align-items:flex-end;justify-content:center;
+  padding:12px;
+  pointer-events:none;
 }
 .disclaimer-overlay.hidden{display:none}
 .disclaimer-modal{
-  background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 50%,var(--surface) 100%);
-  border-radius:var(--r-lg);
-  padding:22px 24px;
-  max-width:520px;
+  pointer-events:auto;
+  background:var(--bg2);
+  border-radius:var(--r-md);
+  padding:14px 18px;
+  max-width:960px;
   width:100%;
-  border:3px solid var(--green);
-  box-shadow:var(--shadow-modal), var(--shadow-glow-green);
-  text-align:center;
-  animation:disclaimerIn .4s ease;
-  margin:auto;
+  border:2px solid var(--green);
+  box-shadow:var(--shadow-modal);
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-areas:
+    "icon title btn"
+    "icon text btn";
+  align-items:center;
+  column-gap:14px;
+  row-gap:4px;
+  text-align:left;
+  animation:disclaimerIn .3s ease;
 }
 @keyframes disclaimerIn{
-  from{transform:scale(.85);opacity:0}
-  to{transform:scale(1);opacity:1}
+  from{transform:translateY(16px);opacity:0}
+  to{transform:translateY(0);opacity:1}
 }
-.disclaimer-icon{font-size:2.8rem;margin-bottom:6px;line-height:1}
+.disclaimer-icon{grid-area:icon;line-height:0}
+.disclaimer-icon .wedy-disclaimer-img{width:52px;height:70px;object-fit:contain}
 .disclaimer-modal h2{
-  font-size:1.35rem;font-weight:900;color:var(--text);
-  margin-bottom:10px;
+  grid-area:title;
+  font-size:1rem;font-weight:900;color:var(--text);
+  margin:0;
 }
 .disclaimer-text{
+  grid-area:text;
   text-align:left;
   color:var(--text2);
-  font-size:.88rem;
-  line-height:1.5;
-  margin-bottom:14px;
+  font-size:.78rem;
+  line-height:1.4;
+  margin:0;
+  max-height:92px;
+  overflow-y:auto;
+  padding-right:4px;
 }
-.disclaimer-text p{margin-bottom:6px}
+.disclaimer-text p{margin:0 0 3px}
 .disclaimer-text strong{color:var(--text)}
 .disclaimer-text ul{
-  margin:8px 0;padding-left:0;
+  margin:4px 0;padding-left:0;
   list-style:none;
+  display:flex;flex-wrap:wrap;gap:4px 12px;
 }
 .disclaimer-text li{
-  position:relative;padding-left:0;margin-bottom:4px;
-  font-size:.88rem;color:var(--text);font-weight:600;
+  position:relative;padding-left:0;margin:0;
+  font-size:.76rem;color:var(--text);font-weight:600;
 }
 .disclaimer-legal-note{
-  text-align:center;margin-top:8px;font-size:.8rem;
+  text-align:left;margin:4px 0 0;font-size:.76rem;
 }
 .disclaimer-legal-note a{
   color:var(--text2);text-decoration:none;border-bottom:1px dashed var(--text2);
@@ -1501,22 +1514,42 @@ body{
 }
 .disclaimer-legal-note a:hover{color:var(--green);border-color:var(--green)}
 .disclaimer-accept{
+  grid-area:btn;
   background:linear-gradient(135deg,var(--green),#00c964);
   color:var(--on-green);border:none;
-  padding:16px 40px;border-radius:var(--r-md);
-  font-size:1.15rem;font-weight:900;
+  padding:12px 20px;min-height:44px;border-radius:var(--r-md);
+  font-size:.9rem;font-weight:900;
   cursor:pointer;
-  transition:all .25s;
-  box-shadow:0 6px 25px rgba(0,210,106,.4);
-  width:100%;
-  text-transform:uppercase;
-  letter-spacing:1px;
+  transition:all .2s;
+  box-shadow:0 4px 16px rgba(0,210,106,.35);
+  white-space:nowrap;
+  letter-spacing:.3px;
 }
 .disclaimer-accept:hover{
-  transform:translateY(-3px) scale(1.02);
-  box-shadow:0 10px 35px rgba(0,210,106,.5);
+  transform:translateY(-2px);
+  box-shadow:0 6px 22px rgba(0,210,106,.45);
 }
 .disclaimer-accept:active{transform:translateY(0) scale(.98)}
+@media (max-width:720px){
+  .disclaimer-overlay{padding:8px}
+  .disclaimer-modal{
+    padding:10px 12px;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:
+      "title"
+      "text"
+      "btn";
+    row-gap:6px;
+  }
+  .disclaimer-icon{display:none}
+  .disclaimer-modal h2{font-size:.92rem}
+  .disclaimer-text{font-size:.74rem;max-height:74px}
+  .disclaimer-text ul{flex-direction:column;gap:2px}
+  .disclaimer-accept{width:100%;font-size:.86rem;padding:10px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .disclaimer-modal{animation:none}
+}
 
 /* === FOOTER === */
 .site-footer{
