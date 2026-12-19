@@ -744,6 +744,9 @@ ${lis}
 const nameOf = (item, lang) => (item.t[lang] || (lang === 'ko' ? item.t.en : '') || item.t.uk).trim();
 const pageUrl = (lang, slug) => `${BASE_URL}${LOCALES[lang].prefix}c/${slug}/`;
 const pagePath = (lang, slug) => `${LOCALES[lang].prefix}c/${slug}/index.html`;
+const modelSlugOf = item => slugify(item.t.uk);
+const modelUrl = (lang, slug) => `${BASE_URL}${LOCALES[lang].prefix}m/${slug}/`;
+const modelPath = (lang, slug) => `${LOCALES[lang].prefix}m/${slug}/index.html`;
 // Always link to clean canonical URLs (no ?lang= query strings); store.js detects category locale via referrer.
 const appQuery = () => '';
 
@@ -751,10 +754,17 @@ const appQuery = () => '';
 function buildCategories(data) {
   const { LEGO_DATA, CATEGORY_MAP, CATEGORY_EMOJI, I18N_DATA } = data;
   const byCat = new Map();
+  const items = [];
+  const seenModelSlugs = new Set();
   LEGO_DATA.forEach((item, index) => {
+    const slug = modelSlugOf(item);
+    if (!slug || seenModelSlugs.has(slug)) throw new Error(`Empty or duplicate model slug "${slug}" for "${item.t.uk}"`);
+    seenModelSlugs.add(slug);
+    const enriched = { ...item, index, slug };
+    items.push(enriched);
     for (const c of item.ac) {
       if (!byCat.has(c)) byCat.set(c, []);
-      byCat.get(c).push({ ...item, index });
+      byCat.get(c).push(enriched);
     }
   });
 
@@ -768,7 +778,7 @@ function buildCategories(data) {
     if (!c.slug || seen.has(c.slug)) throw new Error(`Empty or duplicate slug "${c.slug}" for category ${c.key}`);
     seen.add(c.slug);
   }
-  return { cats, total: LEGO_DATA.length, i18n: I18N_DATA };
+  return { cats, items, total: LEGO_DATA.length, i18n: I18N_DATA };
 }
 
 // Items in display order for one language: localized collation, data order breaks ties.
@@ -871,7 +881,7 @@ function renderCategoryPage(cat, ctx, lang) {
         numberOfItems: linked.length,
         itemListOrder: 'https://schema.org/ItemListOrderAscending',
         itemListElement: linked.map((it, i) => {
-          const el = { '@type': 'ListItem', position: i + 1, name: nameOf(it, lang), url: instructionHref(it.p, BASE_URL) };
+          const el = { '@type': 'ListItem', position: i + 1, name: nameOf(it, lang), url: modelUrl(lang, it.slug) };
           if (it.i) el.image = absImg(it.i);
           return el;
         })
@@ -899,6 +909,7 @@ function renderCategoryPage(cat, ctx, lang) {
       ? `<img src="${esc(relRoot + encodeURI(it.i))}" alt="${label}" width="320" height="240" loading="lazy" decoding="async">`
       : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
     const href = instructionHref(it.p, relRoot);
+    const mHref = `${relRoot}${LOCALES[lang].prefix}m/${it.slug}/`;
     const note = href
       ? (others.length ? L.also + esc(others.join(', ')) : esc(t.label_instruction))
       : esc(t.instruction_unavailable);
@@ -910,7 +921,7 @@ function renderCategoryPage(cat, ctx, lang) {
             </div>`;
     return href
       ? `        <li class="lp-item">
-          <a class="card" href="${esc(href)}" target="_blank" rel="noopener">${inner}
+          <a class="card" href="${esc(mHref)}">${inner}
           </a>
         </li>`
       : `        <li class="lp-item">
@@ -1010,6 +1021,268 @@ ${siblings}
         </nav>
 
 ${renderNextAsides(L, `lego-${lang}-${cat.slug}`)}
+    </main>
+
+${renderFooter(L, t, appHref, legalHref)}
+${LANG_DROPDOWN_SCRIPT}
+    <script src="${relRoot}snow.js" defer></script>
+</body>
+</html>
+`;
+}
+
+const MODEL_LOCALE = {
+  uk: {
+    title: name => `${name} — LEGO WeDo 2.0 інструкція збірки (PDF)`,
+    desc: (name, catName) => `Безкоштовна PDF-інструкція зі збірки моделі «${name}» для LEGO® Education WeDo 2.0 (45300). Тема: ${catName}. Підходить для уроків робототехніки та самостійної збірки.`,
+    pdfBtn: '📄 Відкрити інструкцію PDF',
+    setLabel: 'Набір:',
+    setVal: 'LEGO® Education WeDo 2.0 (45300)',
+    formatLabel: 'Формат:',
+    formatVal: 'Безкоштовна покрокова PDF-схема (Google Drive)',
+    catLabel: 'Тематика:',
+    relatedTitle: catName => `Схожі моделі з категорії «${catName}»`,
+    allCatLink: catName => `Усі моделі категорії «${catName}» →`
+  },
+  en: {
+    title: name => `${name} — LEGO WeDo 2.0 Building Instructions (PDF)`,
+    desc: (name, catName) => `Free printable PDF building instructions for "${name}" using LEGO® Education WeDo 2.0 (45300). Category: ${catName}. Ready for STEM classrooms and home builds.`,
+    pdfBtn: '📄 Open PDF Instructions',
+    setLabel: 'Set:',
+    setVal: 'LEGO® Education WeDo 2.0 (45300)',
+    formatLabel: 'Format:',
+    formatVal: 'Free step-by-step PDF guide (Google Drive)',
+    catLabel: 'Category:',
+    relatedTitle: catName => `More "${catName}" models`,
+    allCatLink: catName => `View all ${catName} models →`
+  },
+  ru: {
+    title: name => `${name} — LEGO WeDo 2.0 инструкция сборки (PDF)`,
+    desc: (name, catName) => `Бесплатная PDF-инструкция по сборке модели «${name}» для LEGO® Education WeDo 2.0 (45300). Тема: ${catName}. Подходит для занятий робототехникой и дома.`,
+    pdfBtn: '📄 Открыть инструкцию PDF',
+    setLabel: 'Набор:',
+    setVal: 'LEGO® Education WeDo 2.0 (45300)',
+    formatLabel: 'Формат:',
+    formatVal: 'Бесплатная пошаговая PDF-схема (Google Drive)',
+    catLabel: 'Категория:',
+    relatedTitle: catName => `Похожие модели из категории «${catName}»`,
+    allCatLink: catName => `Все модели категории «${catName}» →`
+  },
+  pl: {
+    title: name => `${name} — LEGO WeDo 2.0 instrukcja budowy (PDF)`,
+    desc: (name, catName) => `Darmowa instrukcja budowy PDF dla modelu „${name}” z zestawu LEGO® Education WeDo 2.0 (45300). Kategoria: ${catName}. Na lekcje robotyki i do domu.`,
+    pdfBtn: '📄 Otwórz instrukcję PDF',
+    setLabel: 'Zestaw:',
+    setVal: 'LEGO® Education WeDo 2.0 (45300)',
+    formatLabel: 'Format:',
+    formatVal: 'Darmowy schemat krok po kroku PDF (Google Drive)',
+    catLabel: 'Kategoria:',
+    relatedTitle: catName => `Podobne modele z kategorii „${catName}”`,
+    allCatLink: catName => `Wszystkie modele: ${catName} →`
+  },
+  ko: {
+    title: name => `${name} — LEGO WeDo 2.0 조립 설명서 (PDF)`,
+    desc: (name, catName) => `LEGO® Education WeDo 2.0 (45300)용 "${name}" 무료 PDF 조립 설명서입니다. 카테고리: ${catName}. 코딩·로봇 수업 및 가정 학습용.`,
+    pdfBtn: '📄 PDF 조립 설명서 열기',
+    setLabel: '세트:',
+    setVal: 'LEGO® Education WeDo 2.0 (45300)',
+    formatLabel: '형식:',
+    formatVal: '무료 단계별 PDF 가이드 (Google Drive)',
+    catLabel: '카테고리:',
+    relatedTitle: catName => `「${catName}」 관련 모델`,
+    allCatLink: catName => `${catName} 전체 보기 →`
+  }
+};
+
+function renderModelPage(item, ctx, lang) {
+  const L = LOCALES[lang];
+  const ML = MODEL_LOCALE[lang];
+  const t = ctx.i18n[lang];
+  const relRoot = relRootFor(lang);
+  const appHref = relRoot + appQuery(lang);
+  const landingHref = L.landing ? '../../' : appHref;
+  const landingUrl = L.landing ? BASE_URL + L.prefix : BASE_URL + appQuery(lang);
+  const legalHref = `${relRoot}legal.html${appQuery(lang)}`;
+
+  const primaryCat = ctx.cats.find(c => c.key === item.c) || ctx.cats[0];
+  const catName = primaryCat.names[lang];
+  const catHref = `${relRoot}${L.prefix}c/${primaryCat.slug}/`;
+  const catUrl = pageUrl(lang, primaryCat.slug);
+
+  const name = nameOf(item, lang);
+  const url = modelUrl(lang, item.slug);
+  const title = ML.title(name);
+  const description = ML.desc(name, catName);
+  const pdfHref = instructionHref(item.p, relRoot);
+  const imgUrl = item.i ? absImg(item.i) : SOCIAL_IMAGE;
+
+  const jsonld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: title,
+        description,
+        inLanguage: L.htmlLang,
+        isPartOf: { '@id': 'https://sivochka.com#website' },
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+        mainEntity: { '@id': `${url}#work` }
+      },
+      {
+        '@type': 'CreativeWork',
+        '@id': `${url}#work`,
+        name,
+        description,
+        inLanguage: L.htmlLang,
+        isAccessibleForFree: true,
+        encodingFormat: 'application/pdf',
+        image: imgUrl,
+        about: { '@type': 'Thing', name: 'LEGO Education WeDo 2.0 (45300)' },
+        author: { '@id': 'https://sivochka.com#person' },
+        url: pdfHref || url
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'sivochka.com', item: L.hub },
+          { '@type': 'ListItem', position: 2, name: L.catalogCrumb, item: landingUrl },
+          { '@type': 'ListItem', position: 3, name: catName, item: catUrl },
+          { '@type': 'ListItem', position: 4, name, item: url }
+        ]
+      }
+    ]
+  };
+  const jsonText = JSON.stringify(jsonld, null, 2).replace(/</g, '\\u003c');
+
+  const tagChips = item.ac.map(key => {
+    const c = ctx.cats.find(x => x.key === key);
+    if (!c) return '';
+    return `                        <li><a class="lp-cat" href="${esc(`${relRoot}${L.prefix}c/${c.slug}/`)}">${c.emoji} ${esc(c.names[lang])}</a></li>`;
+  }).filter(Boolean).join('\n');
+
+  const related = sortedItems(primaryCat.items.filter(x => x.slug !== item.slug), lang).slice(0, 8);
+  const relatedCards = related.map(it => {
+    const rLabel = esc(nameOf(it, lang));
+    const rImg = it.i
+      ? `<img src="${esc(relRoot + encodeURI(it.i))}" alt="${rLabel}" width="320" height="240" loading="lazy" decoding="async">`
+      : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
+    return `        <li class="lp-item">
+          <a class="card" href="${esc(`${relRoot}${L.prefix}m/${it.slug}/`)}">
+            <div class="card-img">${rImg}</div>
+            <div class="card-body">
+              <div class="card-title" title="${rLabel}">${rLabel}</div>
+              <div class="card-cat">${esc(catName)}</div>
+            </div>
+          </a>
+        </li>`;
+  }).join('\n');
+
+  const alternates = LANGS.map(l => `    <link rel="alternate" hreflang="${LOCALES[l].htmlLang}" href="${modelUrl(l, item.slug)}">`).join('\n') +
+    `\n    <link rel="alternate" hreflang="x-default" href="${modelUrl('uk', item.slug)}">`;
+  const ogAlternates = LANGS.filter(l => l !== lang)
+    .map(l => `    <meta property="og:locale:alternate" content="${LOCALES[l].ogLocale}">`).join('\n');
+  const langDropdown = renderLangDropdown(L, lang, l => `${relRoot}${LOCALES[l].prefix}m/${item.slug}/`);
+
+  const mediaHtml = item.i
+    ? `<img src="${esc(relRoot + encodeURI(item.i))}" alt="${esc(name)}" width="640" height="480" decoding="async">`
+    : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
+
+  return `<!DOCTYPE html>
+${GENERATED_MARK}
+<html lang="${L.htmlLang}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${esc(title)}</title>
+    <meta name="description" content="${esc(description)}">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="BrickBot Study Archive">
+    <link rel="author" href="https://sivochka.com/">
+    <link rel="canonical" href="${url}">
+${alternates}
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="${esc(title)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:url" content="${url}">
+    <meta property="og:image" content="${esc(imgUrl)}">
+    <meta property="og:image:alt" content="${esc(name)}">
+    <meta property="og:locale" content="${L.ogLocale}">
+${ogAlternates}
+    <meta property="og:site_name" content="BrickBot Study Archive · sivochka.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${esc(title)}">
+    <meta name="twitter:description" content="${esc(description)}">
+    <meta name="twitter:image" content="${esc(imgUrl)}">
+    <meta name="twitter:image:alt" content="${esc(name)}">
+    <meta name="theme-color" content="#1a1a2e">
+    <link rel="icon" type="image/svg+xml" href="${relRoot}favicon.svg">
+    <link rel="apple-touch-icon" href="${relRoot}icons/icon-192x192.png">
+    <link rel="stylesheet" href="${relRoot}vendor/friendly-arcade/tokens.css">
+    <link rel="stylesheet" href="${relRoot}app.css">
+    ${GOATCOUNTER}
+    <script type="application/ld+json">
+${jsonText}
+    </script>
+</head>
+<body class="lp-body">
+    <header class="lp-header">
+        <a class="logo" href="${appHref}">
+            <div class="lego-dots" aria-hidden="true"><span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span><span class="dot-blue"></span></div>
+            <div class="logo-text">
+                <strong>🧱 LEGO WeDo 2.0</strong>
+                <small>${esc(L.catalogSmall)}</small>
+            </div>
+        </a>
+        <div class="lp-header-actions">
+            ${langDropdown}
+            <a class="lp-app-btn" href="${appHref}">${esc(L.appBtn)}</a>
+        </div>
+    </header>
+
+    <main class="lp-main">
+        <nav class="lp-breadcrumb" aria-label="${esc(L.breadcrumbLabel)}">
+            <ol>
+                <li><a href="${L.hub}" data-goatcounter-click="lego-hub">sivochka.com</a></li>
+                <li><a href="${landingHref}">${esc(L.catalogCrumb)}</a></li>
+                <li><a href="${esc(catHref)}">${esc(catName)}</a></li>
+                <li aria-current="page">${esc(name)}</li>
+            </ol>
+        </nav>
+
+        <section class="model-hero">
+            <div class="model-media">
+                ${mediaHtml}
+            </div>
+            <div class="model-info">
+                <h1>${esc(name)}</h1>
+                <p class="model-desc">${esc(description)}</p>
+                <ul class="model-tags">
+${tagChips}
+                </ul>
+                <div class="model-cta-row">
+                    ${pdfHref ? `<a class="model-pdf-btn" href="${esc(pdfHref)}" target="_blank" rel="noopener" data-goatcounter-click="lego-model-pdf">${esc(ML.pdfBtn)}</a>` : ''}
+                    <a class="lp-app-btn" href="${esc(appHref)}">${esc(L.appBtn)}</a>
+                </div>
+                <ul class="model-specs">
+                    <li><strong>${esc(ML.setLabel)}</strong> ${esc(ML.setVal)}</li>
+                    <li><strong>${esc(ML.formatLabel)}</strong> ${esc(ML.formatVal)}</li>
+                    <li><strong>${esc(ML.catLabel)}</strong> <a href="${esc(catHref)}">${primaryCat.emoji} ${esc(catName)}</a></li>
+                </ul>
+            </div>
+        </section>
+
+        ${related.length ? `<section aria-labelledby="relatedModelsTitle">
+            <h2 id="relatedModelsTitle" class="lp-section-title">${primaryCat.emoji} ${esc(ML.relatedTitle(catName))}</h2>
+            <ul class="grid lp-grid">
+${relatedCards}
+            </ul>
+            <p class="lp-hero-cta"><a class="lp-cat" href="${esc(catHref)}">${esc(ML.allCatLink(catName))}</a></p>
+        </section>` : ''}
+
+${renderNextAsides(L, `lego-${lang}-model-${item.slug}`)}
     </main>
 
 ${renderFooter(L, t, appHref, legalHref)}
@@ -1282,6 +1555,7 @@ const pagesLastmod = lastmodFor(pageInputs);
 
 for (const lang of LANGS) {
   for (const cat of ctx.cats) outputs.set(pagePath(lang, cat.slug), renderCategoryPage(cat, ctx, lang));
+  for (const item of ctx.items) outputs.set(modelPath(lang, item.slug), renderModelPage(item, ctx, lang));
   if (LOCALES[lang].landing) outputs.set(`${LOCALES[lang].prefix}index.html`, renderLandingPage(ctx, lang));
 }
 
@@ -1312,19 +1586,25 @@ for (const lang of LANGS) {
   for (const c of ctx.cats) {
     sitemapEntries.push({ loc: pageUrl(lang, c.slug), lastmod: pagesLastmod, priority: lang === 'uk' ? '0.8' : '0.7', alternates: withAlt(l => pageUrl(l, c.slug)) });
   }
+  for (const item of ctx.items) {
+    sitemapEntries.push({ loc: modelUrl(lang, item.slug), lastmod: pagesLastmod, priority: lang === 'uk' ? '0.7' : '0.6', alternates: withAlt(l => modelUrl(l, item.slug)) });
+  }
 }
 outputs.set('sitemap.xml', renderSitemap(sitemapEntries));
 
-// Generated category folders that no longer exist in the data.
+// Generated category and model folders that no longer exist in the data.
 const stale = [];
 const wanted = new Set(ctx.cats.map(c => c.slug));
+const wantedModels = new Set(ctx.items.map(it => it.slug));
 for (const lang of LANGS) {
-  const rel = `${LOCALES[lang].prefix}c`;
-  const cDir = join(ROOT, rel);
-  if (!existsSync(cDir)) continue;
-  for (const d of readdirSync(cDir)) {
-    const f = join(cDir, d, 'index.html');
-    if (!wanted.has(d) && existsSync(f) && readFileSync(f, 'utf8').includes(GENERATED_MARK)) stale.push(join(rel, d));
+  for (const [sub, keep] of [['c', wanted], ['m', wantedModels]]) {
+    const rel = `${LOCALES[lang].prefix}${sub}`;
+    const cDir = join(ROOT, rel);
+    if (!existsSync(cDir)) continue;
+    for (const d of readdirSync(cDir)) {
+      const f = join(cDir, d, 'index.html');
+      if (!keep.has(d) && existsSync(f) && readFileSync(f, 'utf8').includes(GENERATED_MARK)) stale.push(join(rel, d));
+    }
   }
 }
 
@@ -1344,6 +1624,6 @@ for (const rel of stale) {
   else rmSync(join(ROOT, rel), { recursive: true });
 }
 
-const pages = ctx.cats.length * LANGS.length + LANGS.filter(l => LOCALES[l].landing).length;
-console.log(`${pages} generated pages (${ctx.cats.length} categories × ${LANGS.join('/')} + landing pages), ${ctx.total} models, sitemap ${sitemapEntries.length} URLs, ${changed} file(s) ${CHECK ? 'out of date' : 'updated'}.`);
+const pages = (ctx.cats.length + ctx.items.length) * LANGS.length + LANGS.filter(l => LOCALES[l].landing).length;
+console.log(`${pages} generated pages ((${ctx.cats.length} categories + ${ctx.items.length} models) × ${LANGS.join('/')} + landing pages), ${ctx.total} models, sitemap ${sitemapEntries.length} URLs, ${changed} file(s) ${CHECK ? 'out of date' : 'updated'}.`);
 if (CHECK && changed) process.exit(1);
