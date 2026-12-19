@@ -2938,3 +2938,7 @@ body{
 .wedo-blocks-svg{overflow-x:auto;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.94);border:1px solid var(--surface2)}
 .wedo-blocks-svg svg{display:block;max-width:100%;height:auto}
 .wedo-blocks-raw{margin:0;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.35);font-size:.88rem;line-height:1.5;overflow-x:auto}
+
+/* Engineering filter dropdown chips (Option A) */
+.filter-select{appearance:auto;min-height:38px;padding:6px 12px;font-family:inherit;font-size:.84rem;font-weight:700;cursor:pointer}
+.filter-select option{background:var(--surface);color:var(--text)}
