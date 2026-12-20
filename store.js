@@ -340,6 +340,17 @@ window.LegoStore = (function() {
                         }
                     }
                 }
+                const seen = new Set();
+                let writeIdx = 0;
+                for (let i = 0; i < arr.length; i++) {
+                    if (!seen.has(arr[i])) {
+                        seen.add(arr[i]);
+                        arr[writeIdx++] = arr[i];
+                    } else {
+                        changed = true;
+                    }
+                }
+                arr.length = writeIdx;
             };
 
             healArray(favorites);
@@ -352,7 +363,9 @@ window.LegoStore = (function() {
                     const oldSlug = getSlug(oldId);
                     const match = slugToItem.get(oldSlug);
                     if (match) {
-                        ratings[match.p] = ratings[oldId];
+                        if (!(match.p in ratings)) {
+                            ratings[match.p] = ratings[oldId];
+                        }
                         delete ratings[oldId];
                         changed = true;
                     }
@@ -362,6 +375,7 @@ window.LegoStore = (function() {
             if (changed) {
                 saveFavs();
                 saveBuilt();
+                saveRecent();
                 saveRatings();
             }
             return changed;
