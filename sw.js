@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261220k-audit-fixes';
+const CACHE_NAME = 'wedo-catalog-v20261220l-wedo-programs-batch7';
 const ASSETS = [
   './',
   './index.html',

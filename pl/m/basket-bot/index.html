@@ -163,14 +163,39 @@
                     <li><strong>Zestaw:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Format:</strong> Darmowy schemat krok po kroku PDF (Google Drive)</li>
                     <li><strong>Mechanizm:</strong> Zębatki / dźwignia / przekładnia</li>
-                    <li><strong>Elektronika:</strong> SmartHub + silnik (podstawa)</li>
+                    <li><strong>Elektronika:</strong> SmartHub + silnik + czujnik ruchu</li>
                     <li><strong>Trudność i czas:</strong> Średni · ~30–45 min</li>
                     <li><strong>Kategoria:</strong> <a href="../../../pl/c/sport/">⚽ Sport</a></li>
                 </ul>
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="pl" data-editor="https://sivochka.com/pyScratch/pl/" data-slug="basket-bot" data-open-label="Otwórz w pyScratch" data-dl-label="Pobierz .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Przykładowy program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (10)
+set [motor v] power to (90)
+forever
+  if &lt;(distance) &lt; (15)&gt; then
+    set light color to (33)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.4) seconds
+    play note (76) for (0.25) beats
+    wait (0.8) seconds
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.4) seconds
+    set light color to (10)
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">⚽ Podobne modele z kategorii „Sport”</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -308,6 +333,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
