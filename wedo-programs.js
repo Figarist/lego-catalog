@@ -1,6 +1,6 @@
 // Scratch 3.0 LEGO WeDo 2.0 programs keyed by model slug (slugifyUk(item.t.uk)).
 // Zero-BS policy: no programs for brick-only / no-SmartHub models; distance/tilt sensors only on confirmed models.
-// Official Scratch 3.0 sound names verified against docs/scratch-sounds.json.
+// Official Scratch 3.0 sound names verified against scripts/scratch-sounds.json.
 const WEDO_PROGRAMS = {
   "vizok-santy": { code: "when green flag clicked\nset light color to (0)\nset [motor v] power to (60)\nforever\n  turn [motor v] on for (1.5) seconds\n  set [motor v] direction to [that way v]\n  turn [motor v] on for (1.5) seconds\n  set [motor v] direction to [this way v]\nend" },
   "lyzhnyk-santa": { code: "when green flag clicked\nset [motor v] power to (70)\nforever\n  turn [motor v] on for (1) seconds\n  set light color to (66)\n  wait (0.3) seconds\n  set light color to (0)\nend" },

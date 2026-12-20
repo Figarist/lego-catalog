@@ -11,7 +11,7 @@ const rawApp = readFileSync(join(ROOT, 'app.js'), 'utf8');
 const rawWb = readFileSync(join(ROOT, 'wedo-blocks.js'), 'utf8');
 const rawGen = readFileSync(join(ROOT, 'scripts', 'generate-pages.mjs'), 'utf8');
 const rawSb = readFileSync(join(ROOT, 'vendor', 'scratchblocks', 'scratchblocks.min.js'), 'utf8');
-const soundDoc = JSON.parse(readFileSync(join(ROOT, 'docs', 'scratch-sounds.json'), 'utf8'));
+const soundDoc = JSON.parse(readFileSync(join(ROOT, 'scripts', 'scratch-sounds.json'), 'utf8'));
 const validSounds = new Set((soundDoc.sounds || []).map(s => s.name));
 
 const errors = [];
@@ -155,7 +155,7 @@ for (const [slug, obj] of Object.entries(progs)) {
       const snd = (isSoundLine[1] || isSoundLine[2]).trim();
       totalSoundsUsed++;
       if (!validSounds.has(snd)) {
-        errors.push(`Unknown Scratch 3.0 sound "[${snd} v]" in "${slug}" (not in docs/scratch-sounds.json)`);
+        errors.push(`Unknown Scratch 3.0 sound "[${snd} v]" in "${slug}" (not in scripts/scratch-sounds.json)`);
       }
       continue; // Scratch 3.0 sound asset names are universal English in all locales
     }
