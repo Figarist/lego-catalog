@@ -1,4 +1,4 @@
-// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (322 models: Holiday 13/13, Robots, Dinosaurs 24/24, Official LEGO 39/39, Drawing 7/7, Competition 12/12, Star Wars 4/4, Special Equipment 39/39, Cars 54/54, Space 38/38, Animals 64/64).
+// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (357 models: Holiday 13/13, Robots, Dinosaurs 24/24, Official LEGO 39/39, Drawing 7/7, Competition 12/12, Star Wars 4/4, Special Equipment 39/39, Cars 54/54, Space 38/38, Animals 64/64, Aircraft 35/35).
 // Written in native Scratch 3.0 WeDo 2.0 syntax (Scratch Hue 0-100, [motor v], [< v], no :: wedo overrides).
 // wedo-blocks.js renders localized SVGs (uk/en/ru/pl/ko) and generates direct pyScratch + .sb3 links.
 const WEDO_PROGRAMS = {
@@ -4302,6 +4302,444 @@ repeat (3)
   wait (1.2) seconds
   set light color to (33)
 end`
+  },
+
+  // ===== AIRCRAFT & HELICOPTERS (35/35) =====
+  "aeroplan-na-pidstavtsi": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (45)
+turn [motor v] on for (1.5) seconds
+set [motor v] power to (80)
+turn [motor v] on for (3) seconds
+set [motor v] power to (45)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "biplan": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (60)
+turn [motor v] on
+
+when tilted [up v]
+set light color to (33)
+set [motor v] power to (90)
+
+when tilted [down v]
+set light color to (18)
+set [motor v] power to (50)`
+  },
+  "vertolit-ka-32": {
+    code: `when green flag clicked
+set light color to (10)
+set [motor v] power to (40)
+turn [motor v] on for (1.5) seconds
+set light color to (33)
+set [motor v] power to (85)
+turn [motor v] on for (4) seconds
+set light color to (18)
+set [motor v] power to (45)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "vynyshchuvach": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (70)
+turn [motor v] on
+forever
+  if <tilted [up v]?> then
+    set light color to (0)
+    set [motor v] power to (100)
+    play note (76) for (0.2) beats
+    wait (1.5) seconds
+    set [motor v] power to (70)
+    set light color to (66)
+  end
+end`
+  },
+  "hidroplan-z-dovhymy-krylamy": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+set light color to (66)
+set [motor v] power to (85)
+turn [motor v] on for (3.5) seconds
+set light color to (50)
+turn [motor v] off`
+  },
+  "dvokhvyntovyi-vertolit": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (50)
+turn [motor v] on for (1.5) seconds
+set [motor v] power to (90)
+turn [motor v] on
+wait until <(distance) < (18)>
+set light color to (18)
+set [motor v] power to (45)
+wait (1.5) seconds
+turn [motor v] off`
+  },
+  "kvadrokopter": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (75)
+turn [motor v] on
+
+when tilted [up v]
+set light color to (33)
+set [motor v] power to (100)
+
+when tilted [down v]
+set light color to (18)
+set [motor v] power to (45)
+
+when tilted [left v]
+set light color to (0)
+turn [motor v] off`
+  },
+  "malenkyi-konvertoplan": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (55)
+turn [motor v] on for (2) seconds
+set light color to (33)
+set [motor v] power to (90)
+turn [motor v] on for (2.5) seconds
+set light color to (18)
+turn [motor v] off`
+  },
+  "litak-na-virazhakh": {
+    code: `when green flag clicked
+set light color to (0)
+set [motor v] power to (75)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (2) seconds
+  set light color to (18)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (2) seconds
+  set light color to (0)
+end`
+  },
+  "litak-z-dovhym-krylom": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (60)
+turn [motor v] on
+forever
+  if <(distance) < (20)> then
+    set light color to (18)
+    set [motor v] power to (90)
+    wait (1.5) seconds
+    set [motor v] power to (60)
+    set light color to (66)
+  end
+end`
+  },
+  "velykyi-vertolit": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (35)
+turn [motor v] on for (1.2) seconds
+set [motor v] power to (65)
+turn [motor v] on for (1.5) seconds
+set light color to (33)
+set [motor v] power to (95)
+turn [motor v] on for (3.5) seconds
+set [motor v] power to (40)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
+  },
+  "konvertoplan-z-dovhymy-hvyntamy": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (50)
+turn [motor v] on for (2) seconds
+play note (67) for (0.2) beats
+set light color to (50)
+set [motor v] power to (85)
+turn [motor v] on for (3) seconds
+set light color to (66)
+turn [motor v] off`
+  },
+  "vertolit-na-kolesakh": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+set light color to (18)
+wait (0.8) seconds
+set [motor v] direction to [that way v]
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "vertolit-z-vantazhem-na-trosi": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (45)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+set light color to (33)
+play note (72) for (0.2) beats
+wait (1.5) seconds
+set light color to (10)
+set [motor v] direction to [that way v]
+turn [motor v] on for (2.5) seconds
+turn [motor v] off`
+  },
+  "aeroplan-z-antenoiu": {
+    code: `when green flag clicked
+set light color to (50)
+play note (76) for (0.15) beats
+play note (80) for (0.15) beats
+set [motor v] power to (75)
+turn [motor v] on for (3.5) seconds
+turn [motor v] off`
+  },
+  "plaskyi-vertolit": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (70)
+forever
+  turn [motor v] on for (2.5) seconds
+  set light color to (50)
+  wait (0.5) seconds
+  set light color to (33)
+end`
+  },
+  "hidroplan-na-poplavkakh": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (65)
+turn [motor v] on
+
+when distance [< v] (20)
+set light color to (33)
+set [motor v] power to (40)
+wait (1.5) seconds
+turn [motor v] off`
+  },
+  "litak-biplan-na-poplavkakh": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (55)
+turn [motor v] on for (1.8) seconds
+set light color to (18)
+set [motor v] power to (85)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
+  },
+  "litak-iz-shasi": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2.5) seconds
+set light color to (50)
+set [motor v] power to (95)
+turn [motor v] on for (2) seconds
+turn [motor v] off`
+  },
+  "litak-na-pidstavtsi": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (65)
+forever
+  if <tilted [up v]?> then
+    set light color to (33)
+    set [motor v] power to (95)
+    turn [motor v] on for (1.5) seconds
+  else
+    set light color to (66)
+    set [motor v] power to (55)
+    turn [motor v] on for (1) seconds
+  end
+end`
+  },
+  "boiovyi-vertolit": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (85)
+turn [motor v] on
+forever
+  if <(distance) < (22)> then
+    set light color to (0)
+    repeat (2)
+      play note (74) for (0.15) beats
+      wait (0.15) seconds
+    end
+    set light color to (33)
+  end
+end`
+  },
+  "litak-na-stovpi": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (60)
+forever
+  turn [motor v] on for (3) seconds
+  set light color to (18)
+  wait (0.6) seconds
+  set light color to (50)
+end`
+  },
+  "aeroplan-na-shchohli": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (55)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (2.2) seconds
+  wait (0.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (2.2) seconds
+  wait (0.4) seconds
+end`
+  },
+  "litak-shcho-zlitaie": {
+    code: `when green flag clicked
+set light color to (18)
+play note (60) for (0.2) beats
+set [motor v] power to (45)
+turn [motor v] on for (1.2) seconds
+set light color to (33)
+set [motor v] power to (75)
+turn [motor v] on for (1.2) seconds
+set light color to (50)
+set [motor v] power to (100)
+turn [motor v] on for (2.5) seconds
+turn [motor v] off`
+  },
+  "vertolit-z-raketamy": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (80)
+turn [motor v] on
+
+when [space v] key pressed
+set light color to (0)
+play note (79) for (0.15) beats
+play note (64) for (0.2) beats
+wait (0.5) seconds
+set light color to (33)`
+  },
+  "litak-vynyshchuvach": {
+    code: `when green flag clicked
+set light color to (66)
+play note (64) for (0.2) beats
+set [motor v] power to (100)
+turn [motor v] on for (3) seconds
+set light color to (0)
+turn [motor v] off`
+  },
+  "transportnyi-vertolit": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (55)
+turn [motor v] on for (2) seconds
+set light color to (33)
+set [motor v] power to (80)
+turn [motor v] on for (3.5) seconds
+set light color to (10)
+play note (69) for (0.25) beats
+turn [motor v] off`
+  },
+  "vertolit-z-zhovtoiu-kabinoiu": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (75)
+turn [motor v] on
+forever
+  if <(distance) < (18)> then
+    set light color to (10)
+    set [motor v] power to (45)
+    wait (2) seconds
+    set [motor v] power to (75)
+    set light color to (18)
+  end
+end`
+  },
+  "vertolit-z-ochyma": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (70)
+turn [motor v] on
+forever
+  if <(distance) < (20)> then
+    set light color to (18)
+    play note (72) for (0.2) beats
+    set [motor v] power to (95)
+    wait (1.2) seconds
+    set [motor v] power to (70)
+    set light color to (50)
+  end
+end`
+  },
+  "vertolit-z-krylamy": {
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (60)
+turn [motor v] on for (1.5) seconds
+set light color to (50)
+set [motor v] power to (95)
+turn [motor v] on for (3) seconds
+turn [motor v] off`
+  },
+  "vertolit-na-pidstavtsi": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (65)
+forever
+  turn [motor v] on for (2.5) seconds
+  set light color to (18)
+  wait (0.5) seconds
+  set light color to (33)
+end`
+  },
+  "malenkyi-vertolit": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] power to (75)
+turn [motor v] on for (3.5) seconds
+set light color to (33)
+turn [motor v] off`
+  },
+  "malenkyi-litak-na-stiitsi": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (60)
+forever
+  turn [motor v] on for (2) seconds
+  wait (0.5) seconds
+end`
+  },
+  "multiashnyi-vertolit": {
+    code: `when green flag clicked
+set light color to (92)
+set [motor v] power to (65)
+repeat (3)
+  turn [motor v] on for (1.2) seconds
+  play note (72) for (0.15) beats
+  play note (76) for (0.2) beats
+  wait (0.4) seconds
+end
+turn [motor v] off`
+  },
+  "vertolit-z-dovhym-hvyntom": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (40)
+turn [motor v] on for (1.5) seconds
+set [motor v] power to (75)
+turn [motor v] on for (3.5) seconds
+set [motor v] power to (35)
+turn [motor v] on for (1.5) seconds
+turn [motor v] off`
   }
 };
 
