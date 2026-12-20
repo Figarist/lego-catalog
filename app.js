@@ -463,6 +463,16 @@ document.addEventListener('DOMContentLoaded', () => {
       if (cntEl) a.appendChild(cntEl);
     });
 
+    // Localized SEO popular model links
+    document.querySelectorAll('.seo-popular-nav a.lp-model-link').forEach(a => {
+      const idx = Number(a.dataset.modelIdx);
+      const slug = a.dataset.modelSlug;
+      if (Number.isNaN(idx) || !slug || typeof LEGO_DATA === 'undefined' || !LEGO_DATA[idx]) return;
+      const item = LEGO_DATA[idx];
+      a.setAttribute('href', `${catPrefix}m/${slug}/`);
+      a.textContent = (item.t && (item.t[lang] || (lang === 'ko' ? item.t.en : '') || item.t.uk)) || a.textContent;
+    });
+
     // Update active language dropdown
     const langCurrentCode = $('langCurrentCode');
     if (langCurrentCode) langCurrentCode.textContent = lang.toUpperCase();

@@ -28,7 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
-const ASSET_VER = '20261220t';
+const ASSET_VER = '20261220u';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',
@@ -46,6 +46,23 @@ const SEASONAL_START = '<!-- GENERATED:seasonal:start (scripts/generate-pages.mj
 const SEASONAL_END = '<!-- GENERATED:seasonal:end -->';
 // Seasonal entry: remove after 2027-01-10 (set SEASONAL = null and regenerate)
 const SEASONAL = { slug: 'novorichni', goatcounter: 'lego-seasonal-novorichni' };
+// Curated popular, official & seasonal models linked directly from the 5 locale root pages
+const POPULAR_MODEL_SLUGS = [
+  'mailo-naukovyi-vsiudykhid',
+  'at-at',
+  'novorichna-yalynka',
+  'litaiuchyi-santa',
+  'olen-rudolf',
+  'krokuiuchyi-tyranozavr',
+  'krokodyl-z-biloiu-pashcheiu',
+  'voin-sumo',
+  'honochnyi-avtomobil-drahster',
+  'bashtovyi-kran-z-vantazhem',
+  'pavuk-iz-shesterniamy',
+  'dvokhvyntovyi-vertolit',
+  'tankbot',
+  'katapulta-z-datchykom'
+];
 
 // ---------- Load data ----------
 function loadData() {
@@ -93,6 +110,13 @@ const hasCyrillic = s => /[а-яіїєґё]/i.test(s);
 function slavicPlural(n, one, few, many) {
   const m10 = n % 10, m100 = n % 100;
   if (m10 === 1 && m100 !== 11) return one;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+  return many;
+}
+// Polish plural forms (only 1 takes 'one'; 2..4 except 12..14 take 'few'; everything else takes 'many').
+function polishPlural(n, one, few, many) {
+  if (n === 1) return one;
+  const m10 = n % 10, m100 = n % 100;
   if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
   return many;
 }
@@ -165,6 +189,7 @@ const LOCALES = {
       h1: (n, c) => `LEGO WeDo 2.0 building instructions — ${n} step-by-step models`,
       intro: (n, c) => `A free, non-commercial catalog of ${n} building guides for LEGO® Education WeDo 2.0 sets, sorted into ${c} categories for teachers, robotics clubs and parents. Pick a category below or open the interactive catalog to search all models, shuffle a random one and track what you have built.`,
       catsTitle: c => `📂 ${c} instruction categories`,
+      popularTitle: '⭐ Popular & Official LEGO WeDo 2.0 Models',
       faqTitle: '🧱 Frequently asked questions',
       faq: (n, c) => [
         [`How many models and categories does the LEGO WeDo 2.0 catalog contain?`, `The catalog covers ${n} models for the LEGO Education WeDo 2.0 core set (45300), grouped into ${c} categories: official LEGO instructions, animals, dinosaurs, robots, mechanisms, space, transport, walking machines and models without a smart hub.`],
@@ -213,14 +238,15 @@ const LOCALES = {
   ru: {
     prefix: 'ru/', htmlLang: 'ru', ogLocale: 'ru_RU', langName: 'Русский', short: 'RU',
     landing: {
-      title: (n, c) => `Инструкции LEGO WeDo 2.0 PDF — ${n} схем сборки`,
-      description: (n, c) => `Бесплатные инструкции LEGO® WeDo 2.0: ${n} схем сборки в ${c} категориях — роботы, динозавры, животные, механизмы, космос. Для уроков робототехники.`,
-      h1: (n, c) => `Инструкции LEGO WeDo 2.0 — ${n} пошаговых схем сборки`,
+      title: (n, c) => `Инструкции LEGO WeDo 2.0 PDF — ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} сборки`,
+      description: (n, c) => `Бесплатные инструкции LEGO® WeDo 2.0: ${n} ${slavicPlural(n, 'схема', 'схемы', 'схем')} сборки в ${c} категориях — роботы, динозавры, животные, механизмы, космос. Для уроков робототехники.`,
+      h1: (n, c) => `Инструкции LEGO WeDo 2.0 — ${n} ${slavicPlural(n, 'пошаговая схема', 'пошаговые схемы', 'пошаговых схем')} сборки`,
       intro: (n, c) => `Бесплатный некоммерческий каталог из ${n} схем сборки для наборов LEGO® Education WeDo 2.0, разложенных по ${c} категориям для учителей, кружков робототехники и родителей. Выберите категорию ниже или откройте интерактивный каталог: поиск по всем моделям, случайный выбор и отметки о собранных моделях.`,
-      catsTitle: c => `📂 ${c} категорий инструкций`,
+      catsTitle: c => `📂 ${c} ${slavicPlural(c, 'категория', 'категории', 'категорий')} инструкций`,
+      popularTitle: '⭐ Популярные и официальные модели LEGO WeDo 2.0',
       faqTitle: '🧱 Частые вопросы о каталоге',
       faq: (n, c) => [
-        [`Сколько моделей и категорий в каталоге инструкций LEGO WeDo 2.0?`, `Каталог объединяет ${n} моделей для базового набора LEGO Education WeDo 2.0 (45300), разложенных по ${c} тематическим категориям: официальные инструкции LEGO, животные, динозавры, роботы, механизмы, космос, транспорт, шагающие механизмы и модели без смартхаба.`],
+        [`Сколько моделей и категорий в каталоге инструкций LEGO WeDo 2.0?`, `Каталог объединяет ${n} ${slavicPlural(n, 'модель', 'модели', 'моделей')} для базового набора LEGO Education WeDo 2.0 (45300), разложенных по ${c} тематическим категориям: официальные инструкции LEGO, животные, динозавры, роботы, механизмы, космос, транспорт, шагающие механизмы и модели без смартхаба.`],
         [`Как искать модели и фильтровать их по темам или ключевым словам?`, `Используйте строку мгновенного поиска в шапке интерактивного каталога или боковую панель категорий. Названия моделей и интерфейс доступны на пяти языках (украинский, английский, польский, русский и корейский) с мгновенным переключением без перезагрузки страницы.`],
         [`Для чего нужны Рулетка инструкций и трекер «Я это собрал!»?`, `Рулетка случайно выбирает робота для сборки, когда детям трудно определиться. Отметка «Я это собрал!», оценки звёздами и избранное хранятся локально в браузере и открывают игровые достижения.`],
         [`Работает ли каталог бесплатно на планшетах, смарт-досках и офлайн?`, `Да. Веб-приложение не использует внешних зависимостей, адаптировано для сенсорных экранов и работает как PWA с кэшированием оболочки, поэтому стабильно на уроках. Внешние PDF-инструкции открываются отдельно в Google Drive или браузере.`],
@@ -266,14 +292,15 @@ const LOCALES = {
   pl: {
     prefix: 'pl/', htmlLang: 'pl', ogLocale: 'pl_PL', langName: 'Polski', short: 'PL',
     landing: {
-      title: (n, c) => `LEGO WeDo 2.0 instrukcje PDF — ${n} schematów budowy`,
-      description: (n, c) => `Darmowe instrukcje LEGO® WeDo 2.0 (PDF): ${n} schematów budowy krok po kroku w ${c} kategoriach — roboty, dinozaury, zwierzęta, mechanizmy, kosmos.`,
-      h1: (n, c) => `LEGO WeDo 2.0 instrukcje — ${n} schematów budowy krok po kroku`,
+      title: (n, c) => `LEGO WeDo 2.0 instrukcje PDF — ${n} ${polishPlural(n, 'schemat', 'schematy', 'schematów')} budowy`,
+      description: (n, c) => `Darmowe instrukcje LEGO® WeDo 2.0 (PDF): ${n} ${polishPlural(n, 'schemat', 'schematy', 'schematów')} budowy krok po kroku w ${c} kategoriach — roboty, dinozaury, zwierzęta, mechanizmy, kosmos.`,
+      h1: (n, c) => `LEGO WeDo 2.0 instrukcje — ${n} ${polishPlural(n, 'schemat', 'schematy', 'schematów')} budowy krok po kroku`,
       intro: (n, c) => `Darmowy, niekomercyjny katalog ${n} schematów budowy do zestawów LEGO® Education WeDo 2.0, podzielonych na ${c} kategorii dla nauczycieli, kółek robotyki i rodziców. Wybierz kategorię poniżej albo otwórz interaktywny katalog: wyszukiwarka wszystkich modeli, losowy wybór i oznaczanie zbudowanych modeli.`,
-      catsTitle: c => `📂 ${c} kategorii instrukcji`,
+      catsTitle: c => `📂 ${c} ${polishPlural(c, 'kategoria', 'kategorie', 'kategorii')} instrukcji`,
+      popularTitle: '⭐ Popularne i oficjalne modele LEGO WeDo 2.0',
       faqTitle: '🧱 Najczęstsze pytania o katalog',
       faq: (n, c) => [
-        [`Ile modeli i kategorii zawiera katalog instrukcji LEGO WeDo 2.0?`, `Katalog obejmuje ${n} modeli do podstawowego zestawu LEGO Education WeDo 2.0 (45300), podzielonych na ${c} kategorii tematycznych: oficjalne instrukcje LEGO, zwierzęta, dinozaury, roboty, mechanizmy, kosmos, transport, maszyny kroczące i modele bez smart huba.`],
+        [`Ile modeli i kategorii zawiera katalog instrukcji LEGO WeDo 2.0?`, `Katalog obejmuje ${n} ${polishPlural(n, 'model', 'modele', 'modeli')} do podstawowego zestawu LEGO Education WeDo 2.0 (45300), podzielonych na ${c} kategorii tematycznych: oficjalne instrukcje LEGO, zwierzęta, dinozaury, roboty, mechanizmy, kosmos, transport, maszyny kroczące i modele bez smart huba.`],
         [`Jak wyszukiwać modele i filtrować je według tematu lub słów kluczowych?`, `Skorzystaj z szybkiej wyszukiwarki w nagłówku interaktywnego katalogu lub z panelu kategorii. Nazwy modeli i interfejs są dostępne w pięciu językach (ukraiński, angielski, polski, rosyjski i koreański) i przełączają się natychmiast, bez przeładowania strony.`],
         [`Do czego służą Ruletka instrukcji i znacznik „Zbudowałem to!”?`, `Ruletka losuje robota do zbudowania, gdy dzieciom trudno wybrać. Oznaczenie „Zbudowałem to!”, oceny gwiazdkami i ulubione są zapisywane lokalnie w przeglądarce i odblokowują osiągnięcia.`],
         [`Czy katalog działa za darmo na tabletach, tablicach interaktywnych i offline?`, `Tak. Aplikacja nie ma zewnętrznych zależności, jest dostosowana do ekranów dotykowych i działa jako PWA z buforowaną powłoką, więc sprawdza się na lekcjach. Zewnętrzne instrukcje PDF otwierają się osobno w Google Drive lub przeglądarce.`],
@@ -324,6 +351,7 @@ const LOCALES = {
       h1: (n, c) => `LEGO WeDo 2.0 조립 설명서 — ${n}개 단계별 모델`,
       intro: (n, c) => `교사, 로봇 동아리 및 학부모를 위해 LEGO® Education WeDo 2.0 세트의 ${n}개 조립 가이드를 ${c}개 카테고리로 정리한 무료 비영리 카탈로그입니다. 아래에서 카테고리를 선택하거나 대화형 카탈로그를 열어 전체 모델 검색, 랜덤 뽑기 및 조립 기록을 이용해 보세요.`,
       catsTitle: c => `📂 ${c}개 설명서 카테고리`,
+      popularTitle: '⭐ 인기 및 공식 LEGO WeDo 2.0 모델',
       faqTitle: '🧱 자주 묻는 질문',
       faq: (n, c) => [
         [`LEGO WeDo 2.0 카탈로그에는 몇 개의 모델과 카테고리가 있나요?`, `카탈로그는 LEGO Education WeDo 2.0 코어 세트(45300)용 ${n}개 모델을 공식 LEGO 설명서, 동물, 공룡, 로봇, 메커니즘, 우주, 교통수단, 보행 기계, 스마트 허브 없는 모델 등 ${c}개 카테고리로 제공합니다.`],
@@ -1082,6 +1110,7 @@ function getModelFacets(item, prog) {
 
 const MODEL_LOCALE = {
   uk: {
+    h1Suffix: '— інструкція LEGO WeDo 2.0',
     title: name => `${name} — LEGO WeDo 2.0 інструкція збірки (PDF)`,
     desc: (name, catName) => `Безкоштовна PDF-інструкція зі збірки моделі «${name}» для LEGO® Education WeDo 2.0 (45300). Тема: ${catName}. Підходить для уроків робототехніки та самостійної збірки.`,
     pdfBtn: '📄 Відкрити інструкцію PDF',
@@ -1105,6 +1134,7 @@ const MODEL_LOCALE = {
     diffNames: { '1': 'Базовий · ~15–25 хв', '2': 'Середній · ~30–45 хв', '3': 'Просунутий · ~45–60 хв' }
   },
   en: {
+    h1Suffix: '— LEGO WeDo 2.0 Instructions',
     title: name => `${name} — LEGO WeDo 2.0 Building Instructions (PDF)`,
     desc: (name, catName) => `Free printable PDF building instructions for "${name}" using LEGO® Education WeDo 2.0 (45300). Category: ${catName}. Ready for STEM classrooms and home builds.`,
     pdfBtn: '📄 Open PDF Instructions',
@@ -1128,6 +1158,7 @@ const MODEL_LOCALE = {
     diffNames: { '1': 'Beginner · ~15–25 min', '2': 'Intermediate · ~30–45 min', '3': 'Advanced · ~45–60 min' }
   },
   ru: {
+    h1Suffix: '— инструкция LEGO WeDo 2.0',
     title: name => `${name} — LEGO WeDo 2.0 инструкция сборки (PDF)`,
     desc: (name, catName) => `Бесплатная PDF-инструкция по сборке модели «${name}» для LEGO® Education WeDo 2.0 (45300). Тема: ${catName}. Подходит для занятий робототехникой и дома.`,
     pdfBtn: '📄 Открыть инструкцию PDF',
@@ -1151,6 +1182,7 @@ const MODEL_LOCALE = {
     diffNames: { '1': 'Базовый · ~15–25 мин', '2': 'Средний · ~30–45 мин', '3': 'Продвинутый · ~45–60 мин' }
   },
   pl: {
+    h1Suffix: '— instrukcja LEGO WeDo 2.0',
     title: name => `${name} — LEGO WeDo 2.0 instrukcja budowy (PDF)`,
     desc: (name, catName) => `Darmowa instrukcja budowy PDF dla modelu „${name}” z zestawu LEGO® Education WeDo 2.0 (45300). Kategoria: ${catName}. Na lekcje robotyki i do domu.`,
     pdfBtn: '📄 Otwórz instrukcję PDF',
@@ -1174,6 +1206,7 @@ const MODEL_LOCALE = {
     diffNames: { '1': 'Podstawowy · ~15–25 min', '2': 'Średni · ~30–45 min', '3': 'Zaawansowany · ~45–60 min' }
   },
   ko: {
+    h1Suffix: '— LEGO WeDo 2.0 조립 설명서',
     title: name => `${name} — LEGO WeDo 2.0 조립 설명서 (PDF)`,
     desc: (name, catName) => `LEGO® Education WeDo 2.0 (45300)용 "${name}" 무료 PDF 조립 설명서입니다. 카테고리: ${catName}. 코딩·로봇 수업 및 가정 학습용.`,
     pdfBtn: '📄 PDF 조립 설명서 열기',
@@ -1378,7 +1411,7 @@ ${jsonText}
                 ${mediaHtml}
             </div>
             <div class="model-info">
-                <h1>${esc(name)}</h1>
+                <h1>${esc(name)} <span class="model-h1-suffix">${esc(ML.h1Suffix)}</span></h1>
                 <p class="model-desc">${esc(description)}</p>
                 <ul class="model-tags">
 ${tagChips}
@@ -1531,6 +1564,10 @@ function renderLandingPage(ctx, lang) {
   const catItems = cats.map(cat =>
     `                <li><a class="lp-cat" href="c/${cat.slug}/">${cat.emoji} ${esc(cat.names[lang])} <span class="lp-cnt">${cat.items.length}</span></a></li>`
   ).join('\n');
+  const bySlug = new Map(ctx.items.map(it => [it.slug, it]));
+  const popularItems = POPULAR_MODEL_SLUGS.map(s => bySlug.get(s)).filter(Boolean).map(it =>
+    `                <li><a class="lp-model-link" href="m/${it.slug}/">${esc(nameOf(it, lang))}</a></li>`
+  ).join('\n');
   const seasonalCat = SEASONAL ? cats.find(x => x.slug === SEASONAL.slug) : null;
   const seasonalLanding = seasonalCat
     ? `        <section class="lp-seasonal" aria-label="${esc(t.seasonal_novorichni_title)}">\n            <a class="lp-seasonal-link" href="c/${seasonalCat.slug}/" data-goatcounter-click="${SEASONAL.goatcounter}">\n                <span class="lp-seasonal-tree lp-seasonal-tree-left" aria-hidden="true">🎄</span>\n                <span class="lp-seasonal-body">\n                    <span class="lp-seasonal-badge">${esc(t.seasonal_novorichni_badge)}</span>\n                    <strong class="lp-seasonal-title">${esc(t.seasonal_novorichni_title)}</strong>\n                    <span class="lp-seasonal-sub">${esc(t.seasonal_novorichni_sub.replace('{n}', seasonalCat.items.length))}</span>\n                </span>\n                <span class="lp-seasonal-cta">${esc(t.seasonal_novorichni_cta)}</span>\n                <span class="lp-seasonal-tree lp-seasonal-tree-right" aria-hidden="true">🎄</span>\n            </a>\n        </section>\n\n`
@@ -1619,6 +1656,13 @@ ${catItems}
             </ul>
         </nav>
 
+        <nav class="lp-cats lp-popular-models" aria-labelledby="lpPopularTitle">
+            <h2 id="lpPopularTitle" class="lp-section-title">${esc(A.popularTitle)}</h2>
+            <ul>
+${popularItems}
+            </ul>
+        </nav>
+
         <section class="seo-faq-list lp-faq" aria-labelledby="lpFaqTitle">
             <h2 id="lpFaqTitle" class="lp-section-title">${esc(A.faqTitle)}</h2>
 ${faqItems}
@@ -1644,15 +1688,25 @@ function renderSeasonalRoot(cats, ctx) {
   return `${SEASONAL_START}${link}${SEASONAL_END}`;
 }
 
-function renderIndexBlock(cats) {
+function renderIndexBlock(cats, allItems) {
   const items = cats.map(c =>
     `                    <li><a class="lp-cat" href="c/${c.slug}/" data-cat-uk="${esc(c.names.uk)}" data-cat-slug="${esc(c.slug)}">${c.emoji} ${esc(c.names.uk)} <span class="lp-cnt">${c.items.length}</span></a></li>`
+  ).join('\n');
+  const bySlug = new Map(allItems.map(it => [it.slug, it]));
+  const popular = POPULAR_MODEL_SLUGS.map(s => bySlug.get(s)).filter(Boolean).map(it =>
+    `                    <li><a class="lp-model-link" href="m/${it.slug}/" data-model-idx="${it.index}" data-model-slug="${esc(it.slug)}">${esc(it.t.uk)}</a></li>`
   ).join('\n');
   return `${INDEX_START}
             <nav class="lp-cats seo-cat-nav" aria-labelledby="seoCatTitle">
                 <h2 id="seoCatTitle" class="seo-guide-title" data-i18n="seo_cat_title">📂 Категорії інструкцій LEGO WeDo 2.0</h2>
                 <ul>
 ${items}
+                </ul>
+            </nav>
+            <nav class="lp-cats seo-popular-nav" aria-labelledby="seoPopularTitle">
+                <h2 id="seoPopularTitle" class="seo-guide-title" data-i18n="seo_popular_title">⭐ Популярні та офіційні моделі LEGO WeDo 2.0</h2>
+                <ul>
+${popular}
                 </ul>
             </nav>
             ${INDEX_END}`;
@@ -1689,7 +1743,7 @@ const indexPath = join(ROOT, 'index.html');
 const indexHtml = readFileSync(indexPath, 'utf8');
 const s = indexHtml.indexOf(INDEX_START), e = indexHtml.indexOf(INDEX_END);
 if (s < 0 || e < s) throw new Error('index.html is missing the GENERATED:category-links markers');
-let rootHtml = indexHtml.slice(0, s) + renderIndexBlock(ctx.cats) + indexHtml.slice(e + INDEX_END.length);
+let rootHtml = indexHtml.slice(0, s) + renderIndexBlock(ctx.cats, ctx.items) + indexHtml.slice(e + INDEX_END.length);
 const ss = rootHtml.indexOf(SEASONAL_START), se = rootHtml.indexOf(SEASONAL_END);
 if (ss < 0 || se < ss) throw new Error('index.html is missing the GENERATED:seasonal markers');
 rootHtml = rootHtml.slice(0, ss) + renderSeasonalRoot(ctx.cats, ctx) + rootHtml.slice(se + SEASONAL_END.length);

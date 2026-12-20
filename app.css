@@ -2334,17 +2334,17 @@ body{
 .lp-item{display:flex}
 .lp-item .card{flex:1}
 .lp-cats ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.lp-cat{
+.lp-cat,.lp-model-link{
   display:inline-flex;align-items:center;gap:6px;min-height:40px;
   padding:8px 14px;border-radius:var(--r-pill);
   background:var(--surface);border:2px solid var(--border);
   color:var(--text);font-weight:700;font-size:.88rem;text-decoration:none;
   transition:border-color .16s ease,transform .16s ease;
 }
-.lp-cat:hover{border-color:var(--green);transform:translateY(-2px)}
+.lp-cat:hover,.lp-model-link:hover{border-color:var(--green);transform:translateY(-2px)}
 .lp-cat.is-current{border-color:var(--yellow)}
 .lp-cnt{font-size:.75rem;color:var(--text2);font-weight:800}
-.seo-cat-nav{display:flex;flex-direction:column;gap:12px}
+.seo-cat-nav,.seo-popular-nav{display:flex;flex-direction:column;gap:12px}
 .lp-seasonal{margin:0 0 22px}
 .lp-seasonal-link{
   position:relative;overflow:hidden;
@@ -2415,7 +2415,7 @@ body{
   .lp-seasonal-cta{grid-column:1 / -1;width:100%;min-height:44px;padding:9px 16px;font-size:.9rem}
 }
 @media(prefers-reduced-motion:reduce){
-  .lp-app-btn:hover,.lp-cat:hover,.lp-seasonal-link:hover,.lp-seasonal-link:hover .lp-seasonal-tree-left,.lp-seasonal-link:hover .lp-seasonal-tree-right,.modal-cat-tag:hover{transform:none}
+  .lp-app-btn:hover,.lp-cat:hover,.lp-model-link:hover,.lp-seasonal-link:hover,.lp-seasonal-link:hover .lp-seasonal-tree-left,.lp-seasonal-link:hover .lp-seasonal-tree-right,.modal-cat-tag:hover{transform:none}
 }
 .lp-item .card.is-unavailable{cursor:default;opacity:.7}
 .lp-item .card.is-unavailable:hover{transform:none;border-color:transparent;box-shadow:none}
@@ -3182,6 +3182,7 @@ body{
 .model-media{border-radius:14px;overflow:hidden;background:rgba(255,255,255,.04);border:1px solid var(--surface2);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
 .model-media img{width:100%;height:100%;object-fit:contain;display:block}
 .model-info h1{font-size:1.85rem;font-weight:900;line-height:1.2;margin:0 0 12px;text-shadow:0 3px 10px rgba(0,0,0,.3)}
+.model-h1-suffix{display:inline;font-size:.66em;font-weight:700;color:var(--text2);text-shadow:none}
 .model-desc{font-size:1rem;font-weight:600;line-height:1.6;color:var(--text2);margin:0 0 16px}
 .model-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
 .model-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
@@ -3224,7 +3225,7 @@ body{
 
 /* === PORTRAIT MOBILE UX, TOUCH TARGETS & LIGHT THEME CONTRAST === */
 .modal-close,.wedy-chat-close,.fav-btn,.scroll-btn{width:44px;height:44px;min-width:44px;min-height:44px}
-.nav-fav-btn,.stat-item,.header-about-btn,.modal-fav-btn,.modal-share-btn,.chip,.filter-reset-chip,.lp-cat,.lp-lang-link,.seo-eco-link{min-height:44px}
+.nav-fav-btn,.stat-item,.header-about-btn,.modal-fav-btn,.modal-share-btn,.chip,.filter-reset-chip,.lp-cat,.lp-model-link,.lp-lang-link,.seo-eco-link{min-height:44px}
 .footer-links a{display:inline-flex;align-items:center;min-height:44px}
 .lp-breadcrumb a{display:inline-flex;align-items:center;min-height:44px}
 .wedo-blocks-svg svg{padding-right:12px;box-sizing:content-box}
