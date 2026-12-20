@@ -2,18 +2,37 @@
  * Store.js - handles data persistence and state management
  */
 window.LegoStore = (function() {
+    function storageGet(key) {
+        try { return localStorage.getItem(key); } catch (_) { return null; }
+    }
+    function storageSet(key, value) {
+        try { localStorage.setItem(key, value); } catch (_) { /* ignore private mode / quota */ }
+    }
+    function storageRemove(key) {
+        try { localStorage.removeItem(key); } catch (_) { /* ignore */ }
+    }
+
     // Safe JSON.parse — prevents site crash if localStorage data is corrupted
     function safeGet(key, fallback) {
         try {
-            const raw = localStorage.getItem(key);
+            const raw = storageGet(key);
             if (raw === null) return fallback;
             const parsed = JSON.parse(raw);
-            // Validate expected type
-            if (fallback !== null && typeof parsed !== typeof fallback) return fallback;
-            return parsed !== null ? parsed : fallback;
+            if (parsed === null) return fallback;
+            // Validate expected shape (distinguish arrays from plain objects)
+            if (fallback !== null) {
+                if (Array.isArray(fallback)) {
+                    if (!Array.isArray(parsed)) return fallback;
+                } else if (typeof fallback === 'object') {
+                    if (Array.isArray(parsed) || typeof parsed !== 'object') return fallback;
+                } else if (typeof parsed !== typeof fallback) {
+                    return fallback;
+                }
+            }
+            return parsed;
         } catch (e) {
             console.warn('[LegoStore] Corrupted localStorage key "' + key + '", resetting.');
-            localStorage.removeItem(key);
+            storageRemove(key);
             return fallback;
         }
     }
@@ -28,10 +47,8 @@ window.LegoStore = (function() {
 
     // Theme persistence ('dark' | 'light')
     let currentTheme = 'dark';
-    try {
-        const savedTheme = localStorage.getItem('lego_theme');
-        if (savedTheme === 'light' || savedTheme === 'dark') currentTheme = savedTheme;
-    } catch (_) { /* ignore */ }
+    const savedTheme = storageGet('lego_theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') currentTheme = savedTheme;
     if (currentTheme === 'light') {
         document.documentElement.setAttribute('data-theme', 'light');
     } else {
@@ -42,7 +59,7 @@ window.LegoStore = (function() {
     const urlLang = urlParams.get('lang');
     const supportedLangs = ['uk', 'en', 'ru', 'pl', 'ko'];
 
-    let currentLang = localStorage.getItem('app_lang');
+    let currentLang = storageGet('app_lang');
     let refLang = null;
     try {
         if (document.referrer) {
@@ -55,7 +72,7 @@ window.LegoStore = (function() {
     // If URL has a valid language, use it, save it, and strip ?lang= from the address bar
     if (urlLang && supportedLangs.includes(urlLang)) {
         currentLang = urlLang;
-        localStorage.setItem('app_lang', currentLang);
+        storageSet('app_lang', currentLang);
         // On a catalog home page, send ?lang=xx to that locale's own static URL (/lego-catalog/xx/),
         // stripping any existing locale segment(s) so redirects are loop-proof.
         const home = window.location.pathname.match(/^((?:\/lego-catalog)?\/)((?:(?:en|ru|pl|ko)\/)*)(?:index\.html)?$/);
@@ -79,7 +96,7 @@ window.LegoStore = (function() {
         }
     } else if (!currentLang && refLang && supportedLangs.includes(refLang)) {
         currentLang = refLang;
-        localStorage.setItem('app_lang', currentLang);
+        storageSet('app_lang', currentLang);
     }
     // Auto-detection logic for first-time visitors (priority-ordered, bot-safe, non-persisted)
     else if (!currentLang) {
@@ -103,32 +120,32 @@ window.LegoStore = (function() {
 
 
     function saveFavs() {
-        localStorage.setItem('lego_favs', JSON.stringify(favorites));
+        storageSet('lego_favs', JSON.stringify(favorites));
     }
 
     function saveBuilt() {
-        localStorage.setItem('lego_built', JSON.stringify(builtItems));
+        storageSet('lego_built', JSON.stringify(builtItems));
     }
 
     function saveRatings() {
-        localStorage.setItem('lego_ratings', JSON.stringify(ratings));
+        storageSet('lego_ratings', JSON.stringify(ratings));
     }
 
     function saveAchievements() {
-        localStorage.setItem('lego_achievements', JSON.stringify(unlockedAchievements));
+        storageSet('lego_achievements', JSON.stringify(unlockedAchievements));
     }
 
     function saveRecent() {
-        localStorage.setItem('lego_recent', JSON.stringify(recentItems));
+        storageSet('lego_recent', JSON.stringify(recentItems));
     }
 
     function saveBuildTimes() {
-        localStorage.setItem('lego_build_times', JSON.stringify(buildTimes));
+        storageSet('lego_build_times', JSON.stringify(buildTimes));
     }
 
     function saveActiveBuild() {
-        if (activeBuild) localStorage.setItem('lego_active_build', JSON.stringify(activeBuild));
-        else localStorage.removeItem('lego_active_build');
+        if (activeBuild) storageSet('lego_active_build', JSON.stringify(activeBuild));
+        else storageRemove('lego_active_build');
     }
 
     function checkAchievements(allData) {
@@ -252,7 +269,7 @@ window.LegoStore = (function() {
 
         setLang: (lang) => {
             currentLang = lang;
-            localStorage.setItem('app_lang', lang);
+            storageSet('app_lang', lang);
         },
 
         toggleFavorite: (id) => {
