@@ -250,6 +250,11 @@
 
     var scale = box.clientWidth >= 600 ? 0.85 : 0.78;
     var svg = sb.newView(doc, { style: 'scratch3', scale: scale }).render();
+    if (!svg.getAttribute('viewBox')) {
+      var w = parseFloat(svg.getAttribute('width'));
+      var h = parseFloat(svg.getAttribute('height'));
+      if (w > 0 && h > 0) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    }
     svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', rawText);
 
