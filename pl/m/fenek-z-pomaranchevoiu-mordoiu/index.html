@@ -37,8 +37,8 @@
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
     <link rel="apple-touch-icon" href="../../../icons/icon-192x192.png">
-    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220k">
-    <link rel="stylesheet" href="../../../app.css?v=20261220k">
+    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220s">
+    <link rel="stylesheet" href="../../../app.css?v=20261220s">
     <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
     <script type="application/ld+json">
 {
@@ -164,7 +164,7 @@
                     <li><strong>Zestaw:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Format:</strong> Darmowy schemat krok po kroku PDF (Google Drive)</li>
                     <li><strong>Mechanizm:</strong> Zębatki / dźwignia / przekładnia</li>
-                    <li><strong>Elektronika:</strong> SmartHub + silnik + czujnik ruchu</li>
+                    <li><strong>Elektronika:</strong> SmartHub + silnik (podstawa)</li>
                     <li><strong>Trudność i czas:</strong> Średni · ~30–45 min</li>
                     <li><strong>Kategoria:</strong> <a href="../../../pl/c/tvaryny/">🐾 Zwierzęta</a></li>
                     <li><strong>Poradnik na blogu:</strong> <a href="https://sivochka.com/pl/blog/lego-wedo-2-0-animals/">Przeczytaj artykuł i zobacz kod →</a></li>
@@ -181,22 +181,19 @@
                 <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set light color to (10)
-set [motor v] power to (75)
-turn [motor v] on
-forever
-  if &lt;(distance) &lt; (20)&gt; then
-    turn [motor v] off
-    set light color to (18)
-    play note (78) for (0.15) beats
-    wait (0.8) seconds
-    set [motor v] direction to [that way v]
-    turn [motor v] on for (1) seconds
-    set [motor v] direction to [this way v]
-    set light color to (10)
-    turn [motor v] on
-  end
-end</pre>
+set light color to (45)
+set [motor v] power to (70)
+repeat (2)
+  start sound [Coin v]
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
+  set light color to (80)
+  wait (0.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+  set light color to (45)
+end
+turn [motor v] off</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">
@@ -337,7 +334,7 @@ end</pre>
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
-    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
+    <script defer src="../../../wedo-blocks.js?v=20261220s" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220s"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

@@ -37,8 +37,8 @@
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="apple-touch-icon" href="../../icons/icon-192x192.png">
-    <link rel="stylesheet" href="../../vendor/friendly-arcade/tokens.css?v=20261220k">
-    <link rel="stylesheet" href="../../app.css?v=20261220k">
+    <link rel="stylesheet" href="../../vendor/friendly-arcade/tokens.css?v=20261220s">
+    <link rel="stylesheet" href="../../app.css?v=20261220s">
     <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
     <script type="application/ld+json">
 {
@@ -163,7 +163,7 @@
                     <li><strong>Набір:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Формат:</strong> Безкоштовна покрокова PDF-схема (Google Drive)</li>
                     <li><strong>Механізм:</strong> Шестерні / важіль / передача</li>
-                    <li><strong>Електроніка:</strong> SmartHub + мотор + датчик руху</li>
+                    <li><strong>Електроніка:</strong> SmartHub + мотор (базова збірка)</li>
                     <li><strong>Складність і час:</strong> Середній · ~30–45 хв</li>
                     <li><strong>Тематика:</strong> <a href="../../c/roslyny/">🌱 Рослини</a></li>
                 </ul>
@@ -179,24 +179,19 @@
                 <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set light color to (33)
-turn [motor v] off
-forever
-  wait until &lt;(distance) &lt; (4)&gt;
-  set light color to (0)
-  set [motor v] power to (95)
+set light color to (25)
+set [motor v] power to (85)
+repeat (4)
+  start sound [Crickets v]
   set [motor v] direction to [this way v]
-  play note (60) for (0.15) beats
-  turn [motor v] on for (0.45) seconds
-  turn [motor v] off
-  wait (2) seconds
-  set light color to (33)
-  set [motor v] power to (40)
+  turn [motor v] on for (0.6) seconds
+  set light color to (40)
+  wait (0.7) seconds
   set [motor v] direction to [that way v]
   turn [motor v] on for (0.6) seconds
-  turn [motor v] off
-  wait (0.5) seconds
-end</pre>
+  set light color to (25)
+end
+turn [motor v] off</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">
@@ -319,7 +314,7 @@ end</pre>
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
-    <script defer src="../../wedo-blocks.js?v=20261220k" data-vendor="../../vendor/scratchblocks/" data-ver="20261220k"></script>
+    <script defer src="../../wedo-blocks.js?v=20261220s" data-vendor="../../vendor/scratchblocks/" data-ver="20261220s"></script>
     <script src="../../snow.js" defer></script>
 </body>
 </html>

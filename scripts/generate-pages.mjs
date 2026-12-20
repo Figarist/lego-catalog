@@ -28,7 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
-const ASSET_VER = '20261220k';
+const ASSET_VER = '20261220s';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',
@@ -1053,14 +1053,12 @@ function getModelFacets(item, prog) {
   const progCode = (prog && prog.code) || '';
 
   let sensor = 'motor';
-  if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
+  if (cats.includes('Моделі без смартхаба') || cats.includes('Міні-моделі') || /без смартхаба|без мотора/.test(lower)) {
     sensor = 'none';
-  } else if (/when tilted/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+  } else if (/\btilted\b/.test(progCode)) {
     sensor = 'tilt';
-  } else if (/distance/.test(progCode) || /переміщ|руху|радар|датчик|sensor|motion|radar|distance|сортувальник|по лінії|line follow|сумо|sumo|охоронець|шпигун|пошук|guard|spy|seeker|alarm|сигнал|воротар|goalkeeper|автоматичні ворота|automatic gate|шлагбаум|barrier|каса|cash register/.test(lower)) {
+  } else if (/distance/.test(progCode)) {
     sensor = 'motion';
-  } else if (cats.includes('Міні-моделі') || cats.includes('Рослини')) {
-    sensor = 'none';
   }
 
   let mech = 'gears';

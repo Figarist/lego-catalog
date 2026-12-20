@@ -294,7 +294,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Комахи",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1HVaiAv4n6xWdGm8loPisU6vevsRNFaWx/preview",
   "i": "Моделі/інструкції/зображення/babka-512.jpg"
@@ -401,7 +402,8 @@ const LEGO_DATA = [
   "c": "Автомобілі, мотоцикли",
   "ac": [
    "Автомобілі, мотоцикли",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1TKVo8kF_RVxPV8EmKi9v39ODo6PM2ixk/preview",
   "i": "Моделі/інструкції/зображення/betmobil-207.jpg"
@@ -417,7 +419,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1iX_FPhpSjphnHCDdP94igiUd2L7xCmpU/preview",
   "i": "Моделі/інструкції/зображення/byk-505.jpg"
@@ -510,7 +513,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/19kddCAB37h4iM_JJqxiSOTlnzupti9JB/preview",
   "i": "Моделі/інструкції/зображення/buldoh-504.jpg"
@@ -695,7 +699,8 @@ const LEGO_DATA = [
   "c": "Механізми",
   "ac": [
    "Механізми",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1zLdB7co4K4W55WlZVtp2MVc7lDJlHWDS/preview",
   "i": "Моделі/інструкції/зображення/velosyped-3-kh-kolisnyy-518.jpg"
@@ -792,7 +797,8 @@ const LEGO_DATA = [
    "Літаки, вертольоти",
    "Міні-моделі",
    "Нові інструкції",
-   "Офіційні інструкції LEGO"
+   "Офіційні інструкції LEGO",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1oRsC2CMklImDG-uSzXd-sWkZqw5UyZiO/preview",
   "i": "Моделі/інструкції/зображення/vertolit-496.jpg"
@@ -901,7 +907,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/15zrGMbNgbjH-KXQvwrJqRkwxEBoGu4Xk/preview",
   "i": "Моделі/інструкції/зображення/vosmynih-499.jpg"
@@ -962,7 +969,8 @@ const LEGO_DATA = [
   "c": "Кораблі",
   "ac": [
    "Кораблі",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/12fDCq8XwaI_9OcTGv65slWg4xACN6Uv7/preview",
   "i": "Моделі/інструкції/зображення/vitrylnyk-508.jpg"
@@ -1485,7 +1493,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1jyqHovCIZJHjZKur3j-w_ZWc5yg8W8X8/preview",
   "i": "Моделі/інструкції/зображення/zhaba-498.jpg"
@@ -1505,20 +1514,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/1YJYXUmK-KqPWRbNCVli2yv5CUQa1MXAR/preview",
   "i": "Моделі/інструкції/зображення/zhabenya-547.jpg"
- },
- {
-  "t": {
-   "uk": "Жабенятко",
-   "en": "Little Frog",
-   "ru": "Маленький лягушонок",
-   "pl": "Mała żabka"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/zhabenyatko-716.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -1627,20 +1622,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Захват",
-   "en": "Grabber",
-   "ru": "Захват",
-   "pl": "Chwytak"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/zakhvat-85.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Захоплення",
    "en": "Capture",
    "ru": "Захват",
@@ -1699,20 +1680,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/1Tp_E2ir6-Vfnf2pBHMHKfUITqlVyQP49/preview",
   "i": "Моделі/інструкції/зображення/zbyralna-mashyna-294.jpg"
- },
- {
-  "t": {
-   "uk": "Згинання",
-   "en": "Bending",
-   "ru": "Сгибание",
-   "pl": "Zginanie"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/zhynannya-946.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -1989,7 +1956,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Птахи"
+   "Птахи",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1c-LQ4vkVD0moGry9Vkr0xiOMZ41uy9Qt/preview",
   "i": "Моделі/інструкції/зображення/kachka-516.jpg"
@@ -2058,20 +2026,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Квітка і бджола",
-   "en": "Flower and Bee",
-   "ru": "Цветок и пчела",
-   "pl": "Kwiat i pszczoła"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/kvitka-i-bdzhola-505.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Кенгуру",
    "en": "Kangaroo",
    "ru": "Кенгуру",
@@ -2086,20 +2040,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/1bR63rfNu1lSKSP71vswepV5SFbG2fQzD/preview",
   "i": "Моделі/інструкції/зображення/kenhuru-542.jpg"
- },
- {
-  "t": {
-   "uk": "Кермування",
-   "en": "Steering",
-   "ru": "Рулевое управление",
-   "pl": "Kierowanie"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/kermuvannya-991.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -2175,34 +2115,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/1SY9dWOVazU-IyIXbTFmcGbCEJrWkwDAd/preview",
   "i": "Моделі/інструкції/зображення/kodi-447.png"
- },
- {
-  "t": {
-   "uk": "Коді з датчиком нахилу",
-   "en": "Kodi with Tilt Sensor",
-   "ru": "Коди с датчиком наклона",
-   "pl": "Kodi z czujnikiem przechylenia"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/kodi-z-datchykom-nakhylu-10.pdf",
-  "i": ""
- },
- {
-  "t": {
-   "uk": "Коді з датчиком руху",
-   "en": "Kodi with Motion Sensor",
-   "ru": "Коди с датчиком движения",
-   "pl": "Kodi z czujnikiem ruchu"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/kodi-z-datchykom-rukhu-46.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -2321,7 +2233,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1tjRNGnxuqhe5dyrE7fDhEcWO5XI2bu3E/preview",
   "i": "Моделі/інструкції/зображення/konyachka-506.jpg"
@@ -2468,20 +2381,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Космічний корабель Схід",
-   "en": "Vostok Spacecraft",
-   "ru": "Космический корабль \"Восток\"",
-   "pl": "Statek kosmiczny Wostok"
-  },
-  "c": "Космос",
-  "ac": [
-   "Космос"
-  ],
-  "p": "Моделі/instructions/kosmicheskiy-korabl-vostok-231.pdf",
-  "i": "Моделі/інструкції/зображення/kosmichnyy-korabel-skhid-231.jpg"
- },
- {
-  "t": {
    "uk": "Космічні перегони",
    "en": "Space Race",
    "ru": "Космические гонки",
@@ -2552,7 +2451,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1SKTIKvk6sZH4Bw6wRX2TBOK1YOSJzMy3/preview",
   "i": "Моделі/інструкції/зображення/krokodyl-497.jpg"
@@ -3054,20 +2954,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Майло з датчиком переміщення (мод.)",
-   "en": "Milo with Motion Sensor (mod.)",
-   "ru": "Майло с датчиком перемещения (мод.)",
-   "pl": "Milo z czujnikiem ruchu (mod.)"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/maylo-z-datchykom-peremishchennya-mod-544.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Майло спільна робота",
    "en": "Milo Collaboration",
    "ru": "Майло: совместная работа",
@@ -3080,34 +2966,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/18AtlGuCkDcMHDFBziuSgdp4RhxiVhrW_/preview",
   "i": "Моделі/інструкції/зображення/maylo-spilna-robota-454.png"
- },
- {
-  "t": {
-   "uk": "Майло — науковий всюдихід",
-   "en": "Milo — Science Rover",
-   "ru": "Майло — научный вездеход",
-   "pl": "Milo — łazik naukowy"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/maylo-naukovyy-vsyudykhid-666.pdf",
-  "i": ""
- },
- {
-  "t": {
-   "uk": "Майло — спільна робота",
-   "en": "Milo — Collaboration",
-   "ru": "Майло — совместная работа",
-   "pl": "Milo — współpraca"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/maylo-spilna-robota-717.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -3273,7 +3131,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Комахи"
+   "Комахи",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1NMN4ptQTn94bdjihICF-P6ulpcUkoa_t/preview",
   "i": "Моделі/інструкції/зображення/metelyk-510.jpg"
@@ -3337,7 +3196,8 @@ const LEGO_DATA = [
   "ac": [
    "Автомобілі, мотоцикли",
    "Міні-моделі",
-   "Нові інструкції"
+   "Нові інструкції",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1w39I0RM3bwizyf5FgkdcW_4k_-FBKcFb/preview",
   "i": "Моделі/інструкції/зображення/motoroler-519.jpg"
@@ -3353,7 +3213,8 @@ const LEGO_DATA = [
   "c": "Автомобілі, мотоцикли",
   "ac": [
    "Автомобілі, мотоцикли",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1_C5xwBBPzHqpdJDKFTeBe5ZyXEXosav2/preview",
   "i": "Моделі/інструкції/зображення/mototsykl-291.jpg"
@@ -3416,7 +3277,8 @@ const LEGO_DATA = [
   "ac": [
    "Комахи",
    "Міні-моделі",
-   "Нові інструкції"
+   "Нові інструкції",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1mUe80DXbKLnzYr4cVHuaZynYYR0lXUTj/preview",
   "i": "Моделі/інструкції/зображення/mukha-511.jpg"
@@ -3695,7 +3557,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1p6Yqp6-Epw0c4zWfAArWIq7fI5B0K1A3/preview",
   "i": "Моделі/інструкції/зображення/panda-503.jpg"
@@ -4159,20 +4022,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Підйом",
-   "en": "Lifting",
-   "ru": "Подъем",
-   "pl": "Podnoszenie"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/pidyom-377.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Підйомний кран на опорах",
    "en": "Crane on Outriggers",
    "ru": "Подъёмный кран на опорах",
@@ -4258,7 +4107,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1y78mx575pl_THS_TRc0BKxXfP4gmO5cB/preview",
   "i": "Моделі/інструкції/зображення/ravlyk-501.jpg"
@@ -4292,7 +4142,8 @@ const LEGO_DATA = [
    "Військова техніка",
    "Космос",
    "Механізми",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1WBXFvrj_baNulGqasmpiK9OTtQnindyr/preview",
   "i": "Моделі/інструкції/зображення/radar-227.jpg"
@@ -4323,7 +4174,8 @@ const LEGO_DATA = [
   "c": "Автомобілі, мотоцикли",
   "ac": [
    "Автомобілі, мотоцикли",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1oNUznV434FLtJRONDYB95eC9HbkATdFM/preview",
   "i": "Моделі/інструкції/зображення/retromobil-524.jpg"
@@ -4354,7 +4206,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1eSXFCVXJJ-R7kztOwDmsnHk1b6JYAMXE/preview",
   "i": "Моделі/інструкції/зображення/rybka-500.jpg"
@@ -4818,20 +4671,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Сміттєвоз",
-   "en": "Garbage Truck",
-   "ru": "Мусоровоз",
-   "pl": "Śmieciarka"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/smittyevoz-309.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Сноубордист",
    "en": "Snowboarder",
    "ru": "Сноубордист",
@@ -4887,7 +4726,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Птахи"
+   "Птахи",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1xZGgCqRMQbP-YnDSwx1D9QsBm-FOdNsc/preview",
   "i": "Моделі/інструкції/зображення/sova-514.jpg"
@@ -5281,7 +5121,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Спецтехніка"
+   "Спецтехніка",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1Ikqz5vt9BPJlxD3b1nmvGXHUMS9WwOAF/preview",
   "i": "Моделі/інструкції/зображення/traktor-525.jpg"
@@ -5327,7 +5168,8 @@ const LEGO_DATA = [
   "c": "Автомобілі, мотоцикли",
   "ac": [
    "Автомобілі, мотоцикли",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1JTHri5eEDI5OVHZfeR_Nyd4jombPr0U6/preview",
   "i": "Моделі/інструкції/зображення/trytsykl-520.jpg"
@@ -5358,7 +5200,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Птахи"
+   "Птахи",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1kRiJO6vsnmxqIPGm0_M3SckYEGsfX74T/preview",
   "i": "Моделі/інструкції/зображення/tukan-515.jpg"
@@ -5426,20 +5269,6 @@ const LEGO_DATA = [
   ],
   "p": "https://drive.google.com/file/d/1OCQOqma9Jq4ghISCnIVnRFp1do4qkc0G/preview",
   "i": "Моделі/інструкції/зображення/tyahach-5.jpg"
- },
- {
-  "t": {
-   "uk": "Тягнучий робот",
-   "en": "Pulling Robot",
-   "ru": "Тянущий робот",
-   "pl": "Robot holownik"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/tyahnuchyy-robot-649.pdf",
-  "i": ""
  },
  {
   "t": {
@@ -5586,20 +5415,6 @@ const LEGO_DATA = [
  },
  {
   "t": {
-   "uk": "Хитання",
-   "en": "Wobble",
-   "ru": "Качание",
-   "pl": "Kołysanie"
-  },
-  "c": "Офіційні інструкції LEGO",
-  "ac": [
-   "Офіційні інструкції LEGO"
-  ],
-  "p": "Офіційні/khytannya-269.pdf",
-  "i": ""
- },
- {
-  "t": {
    "uk": "Ходьба",
    "en": "Walking",
    "ru": "Ходьба",
@@ -5700,7 +5515,8 @@ const LEGO_DATA = [
   "c": "Міні-моделі",
   "ac": [
    "Міні-моделі",
-   "Тварини"
+   "Тварини",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/140bTOyWzdQ6m9C-DvR_4dBUJJ0hg0FIW/preview",
   "i": "Моделі/інструкції/зображення/cherepakha-502.jpg"
@@ -5731,7 +5547,8 @@ const LEGO_DATA = [
   "c": "Автомобілі, мотоцикли",
   "ac": [
    "Автомобілі, мотоцикли",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1q0Q0IjAo2K_14PRGCYbsPc55A9vFsV38/preview",
   "i": "Моделі/інструкції/зображення/choper-521.jpg"
@@ -5855,7 +5672,8 @@ const LEGO_DATA = [
   "c": "Кораблі",
   "ac": [
    "Кораблі",
-   "Міні-моделі"
+   "Міні-моделі",
+   "Моделі без смартхаба"
   ],
   "p": "https://drive.google.com/file/d/1QAfrRCYxvbjKtPOIyx2xiK06C0mHbinD/preview",
   "i": "Моделі/інструкції/зображення/yakhta-225.jpg"
@@ -9407,10 +9225,3 @@ const LEGO_DATA = [
   "i": "Моделі/інструкції/зображення/snihokhid-298.jpg"
  }
 ];
-
-
-
-
-// Hidden until a PDF is published online: cards whose "p" is not an http(s) link
-// (repo-relative paths are never deployed). Entries stay above so a link can be added later.
-LEGO_DATA.splice(0, LEGO_DATA.length, ...LEGO_DATA.filter(m => /^https?:\/\//i.test(m.p || '')));
