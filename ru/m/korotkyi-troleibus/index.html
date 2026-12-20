@@ -163,14 +163,38 @@
                     <li><strong>Набор:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Формат:</strong> Бесплатная пошаговая PDF-схема (Google Drive)</li>
                     <li><strong>Механизм:</strong> Колёсный привод</li>
-                    <li><strong>Электроника:</strong> SmartHub + мотор (базовая сборка)</li>
+                    <li><strong>Электроника:</strong> SmartHub + мотор + датчик движения</li>
                     <li><strong>Сложность и время:</strong> Средний · ~30–45 мин</li>
                     <li><strong>Категория:</strong> <a href="../../../ru/c/transport/">🚌 Транспорт</a></li>
                 </ul>
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ru" data-editor="https://sivochka.com/pyScratch/ru/" data-slug="korotkyi-troleibus" data-open-label="Открыть в pyScratch" data-dl-label="Скачать .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Пример программы (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (50)
+set [motor v] power to (55)
+set [motor v] direction to [this way v]
+forever
+  turn [motor v] on
+  if &lt;(distance) &lt; (5)&gt; then
+    turn [motor v] off
+    set light color to (15)
+    play note (67) for (0.2) beats
+    wait (1.5) seconds
+    set light color to (50)
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🚌 Похожие модели из категории «Транспорт»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -308,6 +332,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

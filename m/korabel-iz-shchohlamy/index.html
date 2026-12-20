@@ -164,14 +164,38 @@
                     <li><strong>Набір:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Формат:</strong> Безкоштовна покрокова PDF-схема (Google Drive)</li>
                     <li><strong>Механізм:</strong> Шестерні / важіль / передача</li>
-                    <li><strong>Електроніка:</strong> SmartHub + мотор (базова збірка)</li>
+                    <li><strong>Електроніка:</strong> SmartHub + мотор + датчик руху</li>
                     <li><strong>Складність і час:</strong> Середній · ~30–45 хв</li>
                     <li><strong>Тематика:</strong> <a href="../../c/korabli/">🚢 Кораблі</a></li>
                 </ul>
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="uk" data-editor="https://sivochka.com/pyScratch/" data-slug="korabel-iz-shchohlamy" data-open-label="Відкрити в pyScratch" data-dl-label="Завантажити .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Приклад програми (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (62)
+set [motor v] power to (50)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.3) seconds
+  if &lt;(distance) &lt; (5)&gt; then
+    set light color to (15)
+    play note (48) for (0.45) beats
+    set light color to (62)
+  end
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.3) seconds
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🚢 Схожі моделі з категорії «Кораблі»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -309,6 +333,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../wedo-blocks.js?v=20261220k" data-vendor="../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../snow.js" defer></script>
 </body>
 </html>

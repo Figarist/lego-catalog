@@ -164,14 +164,40 @@
                     <li><strong>Set:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Format:</strong> Free step-by-step PDF guide (Google Drive)</li>
                     <li><strong>Mechanism:</strong> Wheeled drivetrain</li>
-                    <li><strong>Electronics:</strong> SmartHub + motor (core build)</li>
+                    <li><strong>Electronics:</strong> SmartHub + motor + motion sensor</li>
                     <li><strong>Difficulty &amp; time:</strong> Intermediate · ~30–45 min</li>
                     <li><strong>Category:</strong> <a href="../../../en/c/transport/">🚌 Transport</a></li>
                 </ul>
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="en" data-editor="https://sivochka.com/pyScratch/en/" data-slug="monorels-z-vahonom" data-open-label="Open in pyScratch" data-dl-label="Download .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Sample Program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (48)
+set [motor v] power to (60)
+set [motor v] direction to [this way v]
+forever
+  turn [motor v] on
+  if &lt;(distance) &lt; (4)&gt; then
+    turn [motor v] off
+    set light color to (18)
+    play note (76) for (0.2) beats
+    wait (1.5) seconds
+    set [motor v] direction to [reverse v]
+    set light color to (48)
+    turn [motor v] on for (0.8) seconds
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🚌 More &quot;Transport&quot; models</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -309,6 +335,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

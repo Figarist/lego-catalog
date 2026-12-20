@@ -172,7 +172,34 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="en" data-editor="https://sivochka.com/pyScratch/en/" data-slug="pomaranchevyi-litak" data-open-label="Open in pyScratch" data-dl-label="Download .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Sample Program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (10)
+set [motor v] direction to [this way v]
+set [motor v] power to (40)
+turn [motor v] on for (0.7) seconds
+set [motor v] power to (90)
+forever
+  turn [motor v] on
+  if &lt;tilted [left v]?&gt; then
+    set light color to (18)
+    set [motor v] direction to [this way v]
+  end
+  if &lt;tilted [right v]?&gt; then
+    set light color to (0)
+    set [motor v] direction to [that way v]
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🪖 More &quot;Military Equipment&quot; models</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -310,6 +337,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
