@@ -182,15 +182,17 @@
             <pre class="wedo-blocks-raw">when green flag clicked
 set light color to (33)
 set [motor v] power to (75)
+turn [motor v] on
 forever
-  turn [motor v] on for (2.5) seconds
-  wait (0.5) seconds
-end
-
-when distance [&lt; v] (20)
-set light color to (0)
-turn [motor v] off
-play note (60) for (0.3) beats</pre>
+  if &lt;(distance) &lt; (20)&gt; then
+    set light color to (0)
+    turn [motor v] off
+    play note (60) for (0.3) beats
+    wait (2) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">

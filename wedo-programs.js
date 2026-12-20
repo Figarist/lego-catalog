@@ -739,20 +739,19 @@ end`
 set [motor v] power to (65)
 turn [motor v] on
 forever
-  set light color to (0)
-  wait (0.3) seconds
-  set light color to (10)
-  wait (0.3) seconds
-  set light color to (18)
-  wait (0.3) seconds
-end
-
-when distance [< v] (20)
-set light color to (0)
-play note (46) for (0.4) beats
-set [motor v] power to (95)
-wait (1.5) seconds
-set [motor v] power to (65)`
+  if <(distance) < (20)> then
+    set light color to (0)
+    play note (46) for (0.4) beats
+    set [motor v] power to (95)
+    wait (1.5) seconds
+    set [motor v] power to (65)
+  else
+    set light color to (10)
+    wait (0.3) seconds
+    set light color to (18)
+    wait (0.3) seconds
+  end
+end`
   },
   "krokuiuchyi-drakon": {
     code: `when green flag clicked
@@ -1792,7 +1791,7 @@ set light color to (18)
 set [motor v] power to (80)
 turn [motor v] on
 forever
-  if <tilted [up v]> then
+  if <tilted [up v]?> then
     set light color to (10)
     set [motor v] power to (100)
     wait (1.5) seconds
@@ -1922,14 +1921,16 @@ turn [motor v] off`
     code: `when green flag clicked
 set light color to (33)
 set [motor v] power to (90)
+turn [motor v] on
 forever
-  turn [motor v] on for (2.5) seconds
-  wait (0.4) seconds
-end
-
-when distance [< v] (20)
-turn [motor v] off
-set light color to (0)`
+  if <(distance) < (20)> then
+    turn [motor v] off
+    set light color to (0)
+    wait (1.5) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end`
   },
   "betmobil-z-antenamy": {
     code: `when green flag clicked
@@ -2997,15 +2998,17 @@ turn [motor v] off`
     code: `when green flag clicked
 set light color to (33)
 set [motor v] power to (75)
+turn [motor v] on
 forever
-  turn [motor v] on for (2.5) seconds
-  wait (0.5) seconds
-end
-
-when distance [< v] (20)
-set light color to (0)
-turn [motor v] off
-play note (60) for (0.3) beats`
+  if <(distance) < (20)> then
+    set light color to (0)
+    turn [motor v] off
+    play note (60) for (0.3) beats
+    wait (2) seconds
+    set light color to (33)
+    turn [motor v] on
+  end
+end`
   },
   "traktor-z-kovshem": {
     code: `when green flag clicked
@@ -3035,6 +3038,7 @@ forever
 end
 
 when distance [< v] (20)
+stop [other scripts in sprite v]
 turn [motor v] off
 set light color to (0)`
   },
@@ -3096,6 +3100,7 @@ forever
 end
 
 when distance [< v] (22)
+stop [other scripts in sprite v]
 turn [motor v] off
 set light color to (0)
 play note (64) for (0.4) beats`
@@ -3147,7 +3152,11 @@ turn [motor v] on for (2.5) seconds
 turn [motor v] off`
   },
   "dzhoistyk-upravlinnia": {
-    code: `when tilted [up v]
+    code: `when green flag clicked
+set light color to (66)
+set [motor v] power to (75)
+
+when tilted [up v]
 set light color to (33)
 set [motor v] direction to [this way v]
 set [motor v] power to (80)
