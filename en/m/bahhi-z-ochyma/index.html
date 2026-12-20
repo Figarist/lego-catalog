@@ -164,7 +164,7 @@
                     <li><strong>Set:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Format:</strong> Free step-by-step PDF guide (Google Drive)</li>
                     <li><strong>Mechanism:</strong> Wheeled drivetrain</li>
-                    <li><strong>Electronics:</strong> SmartHub + motor (core build)</li>
+                    <li><strong>Electronics:</strong> SmartHub + motor + motion sensor</li>
                     <li><strong>Difficulty &amp; time:</strong> Intermediate · ~30–45 min</li>
                     <li><strong>Category:</strong> <a href="../../../en/c/avtomobili-mototsykly/">🚗 Cars, Motorcycles</a></li>
                     <li><strong>Classroom guide:</strong> <a href="https://sivochka.com/blog/lego-wedo-2-0-car-models/">Read the blog guide &amp; code ideas →</a></li>
@@ -172,7 +172,31 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="en" data-editor="https://sivochka.com/pyScratch/en/" data-slug="bahhi-z-ochyma" data-open-label="Open in pyScratch" data-dl-label="Download .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Sample Program (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (18)
+set [motor v] power to (85)
+turn [motor v] on
+forever
+  if &lt;(distance) &lt; (20)&gt; then
+    set light color to (0)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (1) seconds
+    set [motor v] direction to [this way v]
+    set light color to (18)
+    turn [motor v] on
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🚗 More &quot;Cars, Motorcycles&quot; models</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -310,6 +334,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220a" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220a"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

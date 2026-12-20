@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wedo-catalog-v20261220d-wedo-programs-batch2';
+const CACHE_NAME = 'wedo-catalog-v20261220f-wedo-programs-batch3';
 const ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,8 @@ const ASSETS = [
   './app.js',
   './wedy-bot.js',
   './data_localized.js',
+  './wedo-programs.js',
+  './wedo-blocks.js',
   './store.js',
   './translations.js',
   './roulette.js',

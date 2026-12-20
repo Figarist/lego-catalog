@@ -164,7 +164,7 @@
                     <li><strong>Набор:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Формат:</strong> Бесплатная пошаговая PDF-схема (Google Drive)</li>
                     <li><strong>Механизм:</strong> Колёсный привод</li>
-                    <li><strong>Электроника:</strong> SmartHub + мотор (базовая сборка)</li>
+                    <li><strong>Электроника:</strong> SmartHub + мотор + датчик наклона</li>
                     <li><strong>Сложность и время:</strong> Средний · ~30–45 мин</li>
                     <li><strong>Категория:</strong> <a href="../../../ru/c/avtomobili-mototsykly/">🚗 Автомобили, мотоциклы</a></li>
                     <li><strong>Гайд и код в блоге:</strong> <a href="https://sivochka.com/ru/blog/lego-wedo-2-0-car-models/">Читать статью с идеями для урока →</a></li>
@@ -172,7 +172,29 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ru" data-editor="https://sivochka.com/pyScratch/ru/" data-slug="vidkrytyi-pozashliakhovyk" data-open-label="Открыть в pyScratch" data-dl-label="Скачать .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Пример программы (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (33)
+set [motor v] power to (80)
+turn [motor v] on
+
+when tilted [up v]
+set light color to (18)
+set [motor v] power to (100)
+
+when tilted [right v]
+set light color to (0)
+turn [motor v] off</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🚗 Похожие модели из категории «Автомобили, мотоциклы»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -310,6 +332,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220a" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220a"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
