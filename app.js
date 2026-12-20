@@ -26,12 +26,15 @@ function debounce(func, delay) {
   };
 }
 
-// Utility: Escape HTML to prevent XSS
+// Utility: Escape HTML (including quotes for safe attribute interpolation)
 function escapeHTML(str) {
   if (!str) return '';
-  const div = document.createElement('div');
-  div.textContent = str;
-  return div.innerHTML;
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
 // Category key constants (avoid hardcoded Ukrainian strings in logic)
@@ -482,6 +485,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !langMenu.hidden) {
+        e.stopImmediatePropagation();
         closeLangMenu();
         langToggle.focus();
       }
@@ -933,13 +937,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const topCats = [...sortedCats].sort((a, b) => catCounts[b] - catCounts[a]).slice(0, 8);
     genreGrid.innerHTML = '';
     topCats.forEach(cat => {
-      const div = document.createElement('div');
-      div.className = 'genre-card';
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'genre-card';
       const emoji = CATEGORY_EMOJI[cat] || '📁';
       const catTitle = getLocalizedCat(cat);
-      div.innerHTML = `<div class="genre-emoji">${emoji}</div><div class="genre-name">${catTitle}</div><div class="genre-count">${catCounts[cat]} ${I18N_DATA[LegoStore.getLang()].models_count}</div>`;
-      div.addEventListener('click', () => switchView(cat, cat, emoji));
-      genreGrid.appendChild(div);
+      btn.innerHTML = `<div class="genre-emoji" aria-hidden="true">${emoji}</div><div class="genre-name">${escapeHTML(catTitle)}</div><div class="genre-count">${catCounts[cat]} ${escapeHTML(I18N_DATA[LegoStore.getLang()].models_count)}</div>`;
+      btn.addEventListener('click', () => switchView(cat, cat, emoji));
+      genreGrid.appendChild(btn);
     });
 
     renderSimpleGrid(recommendedGrid, getRecommended(10));
@@ -1373,6 +1378,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !tagPickerPanel.hidden) {
+        e.stopImmediatePropagation();
         closeTagPicker(true);
       }
     });
