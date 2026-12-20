@@ -28,7 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
-const ASSET_VER = '20261219g';
+const ASSET_VER = '20261220a';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',
@@ -1535,7 +1535,7 @@ function renderLandingPage(ctx, lang) {
   ).join('\n');
   const seasonalCat = SEASONAL ? cats.find(x => x.slug === SEASONAL.slug) : null;
   const seasonalLanding = seasonalCat
-    ? `        <p class="lp-seasonal"><a class="lp-seasonal-link" href="c/${seasonalCat.slug}/" data-goatcounter-click="${SEASONAL.goatcounter}">${esc(t.seasonal_novorichni.replace('{n}', seasonalCat.items.length))}</a></p>\n\n`
+    ? `        <section class="lp-seasonal" aria-label="${esc(t.seasonal_novorichni_title)}">\n            <a class="lp-seasonal-link" href="c/${seasonalCat.slug}/" data-goatcounter-click="${SEASONAL.goatcounter}">\n                <span class="lp-seasonal-tree lp-seasonal-tree-left" aria-hidden="true">🎄</span>\n                <span class="lp-seasonal-body">\n                    <span class="lp-seasonal-badge">${esc(t.seasonal_novorichni_badge)}</span>\n                    <strong class="lp-seasonal-title">${esc(t.seasonal_novorichni_title)}</strong>\n                    <span class="lp-seasonal-sub">${esc(t.seasonal_novorichni_sub.replace('{n}', seasonalCat.items.length))}</span>\n                </span>\n                <span class="lp-seasonal-cta">${esc(t.seasonal_novorichni_cta)}</span>\n                <span class="lp-seasonal-tree lp-seasonal-tree-right" aria-hidden="true">🎄</span>\n            </a>\n        </section>\n\n`
     : '';
   const faqItems = faq.map(([q, a], i) => `            <details class="seo-faq-item"${i === 0 ? ' open' : ''}>
                 <summary class="seo-faq-summary">${esc(q)}</summary>
@@ -1639,8 +1639,9 @@ ${LANG_DROPDOWN_SCRIPT}
 
 function renderSeasonalRoot(cats, ctx) {
   const cat = SEASONAL ? cats.find(x => x.slug === SEASONAL.slug) : null;
+  const u = ctx.i18n.uk;
   const link = cat
-    ? `\n                <p class="lp-seasonal"><a class="lp-seasonal-link" href="c/${cat.slug}/" data-goatcounter-click="${SEASONAL.goatcounter}" data-n="${cat.items.length}" data-i18n="seasonal_novorichni" data-i18n-href="seasonal_novorichni_url">${esc(ctx.i18n.uk.seasonal_novorichni.replace('{n}', cat.items.length))}</a></p>\n                `
+    ? `\n                <section class="lp-seasonal" aria-label="${esc(u.seasonal_novorichni_title)}" data-i18n-aria="seasonal_novorichni_title">\n                    <a class="lp-seasonal-link" href="c/${cat.slug}/" data-goatcounter-click="${SEASONAL.goatcounter}" data-i18n-href="seasonal_novorichni_url">\n                        <span class="lp-seasonal-tree lp-seasonal-tree-left" aria-hidden="true">🎄</span>\n                        <span class="lp-seasonal-body">\n                            <span class="lp-seasonal-badge" data-i18n="seasonal_novorichni_badge">${esc(u.seasonal_novorichni_badge)}</span>\n                            <strong class="lp-seasonal-title" data-i18n="seasonal_novorichni_title">${esc(u.seasonal_novorichni_title)}</strong>\n                            <span class="lp-seasonal-sub" data-n="${cat.items.length}" data-i18n="seasonal_novorichni_sub">${esc(u.seasonal_novorichni_sub.replace('{n}', cat.items.length))}</span>\n                        </span>\n                        <span class="lp-seasonal-cta" data-i18n="seasonal_novorichni_cta">${esc(u.seasonal_novorichni_cta)}</span>\n                        <span class="lp-seasonal-tree lp-seasonal-tree-right" aria-hidden="true">🎄</span>\n                    </a>\n                </section>\n                `
     : '\n                ';
   return `${SEASONAL_START}${link}${SEASONAL_END}`;
 }
