@@ -37,8 +37,8 @@
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
     <link rel="apple-touch-icon" href="../../../icons/icon-192x192.png">
-    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220k">
-    <link rel="stylesheet" href="../../../app.css?v=20261220k">
+    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220s">
+    <link rel="stylesheet" href="../../../app.css?v=20261220s">
     <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
     <script type="application/ld+json">
 {
@@ -165,7 +165,7 @@
                     <li><strong>Set:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Format:</strong> Free step-by-step PDF guide (Google Drive)</li>
                     <li><strong>Mechanism:</strong> Gears / lever / pulley</li>
-                    <li><strong>Electronics:</strong> SmartHub + motor + motion sensor</li>
+                    <li><strong>Electronics:</strong> SmartHub + motor (core build)</li>
                     <li><strong>Difficulty &amp; time:</strong> Intermediate · ~30–45 min</li>
                     <li><strong>Category:</strong> <a href="../../../en/c/mekhanizmy/">⚙️ Mechanisms</a></li>
                 </ul>
@@ -181,27 +181,19 @@
                 <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set light color to (52)
-set [motor v] power to (45)
-set [motor v] direction to [this way v]
-turn [motor v] on for (1.4) seconds
-turn [motor v] off
-forever
-  wait until &lt;(distance) &lt; (4)&gt;
-  set light color to (33)
-  play note (74) for (0.15) beats
-  play note (79) for (0.2) beats
-  set [motor v] power to (65)
-  set [motor v] direction to [that way v]
-  turn [motor v] on for (1.4) seconds
-  turn [motor v] off
-  wait (1.5) seconds
-  set light color to (52)
-  set [motor v] power to (45)
+set light color to (85)
+set [motor v] power to (65)
+repeat (5)
+  start sound [Bell Toll v]
   set [motor v] direction to [this way v]
-  turn [motor v] on for (1.4) seconds
-  turn [motor v] off
-end</pre>
+  turn [motor v] on for (1.2) seconds
+  set light color to (50)
+  wait (0.4) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.2) seconds
+  set light color to (85)
+end
+turn [motor v] off</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">
@@ -342,7 +334,7 @@ end</pre>
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
-    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
+    <script defer src="../../../wedo-blocks.js?v=20261220s" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220s"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>

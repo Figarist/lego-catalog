@@ -1449,14 +1449,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const progCode = (typeof WEDO_PROGRAMS !== 'undefined' && WEDO_PROGRAMS[slug] && WEDO_PROGRAMS[slug].code) || '';
 
     let sensor = 'motor';
-    if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
+    if (cats.includes('Моделі без смартхаба') || cats.includes('Міні-моделі') || /без смартхаба|без мотора/.test(lower)) {
       sensor = 'none';
-    } else if (/\btilted\b/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+    } else if (/\btilted\b/.test(progCode)) {
       sensor = 'tilt';
-    } else if (/distance/.test(progCode) || /переміщ|руху|радар|датчик|sensor|motion|radar|distance|сортувальник|по лінії|line follow|сумо|sumo|охоронець|шпигун|пошук|guard|spy|seeker|alarm|сигнал|воротар|goalkeeper|автоматичні ворота|automatic gate|шлагбаум|barrier|каса|cash register/.test(lower)) {
+    } else if (/distance/.test(progCode)) {
       sensor = 'motion';
-    } else if (cats.includes('Міні-моделі') || cats.includes('Рослини')) {
-      sensor = 'none';
     }
 
     let mech = 'gears';

@@ -37,8 +37,8 @@
     <meta name="theme-color" content="#1a1a2e">
     <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
     <link rel="apple-touch-icon" href="../../../icons/icon-192x192.png">
-    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220k">
-    <link rel="stylesheet" href="../../../app.css?v=20261220k">
+    <link rel="stylesheet" href="../../../vendor/friendly-arcade/tokens.css?v=20261220s">
+    <link rel="stylesheet" href="../../../app.css?v=20261220s">
     <script data-goatcounter="/m/e" async src="/m/v1.js"></script>
     <script type="application/ld+json">
 {
@@ -166,7 +166,7 @@
                     <li><strong>Набор:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>Формат:</strong> Бесплатная пошаговая PDF-схема (Google Drive)</li>
                     <li><strong>Механизм:</strong> Шагающий механизм</li>
-                    <li><strong>Электроника:</strong> SmartHub + мотор + датчик движения</li>
+                    <li><strong>Электроника:</strong> SmartHub + мотор (базовая сборка)</li>
                     <li><strong>Сложность и время:</strong> Продвинутый · ~45–60 мин</li>
                     <li><strong>Категория:</strong> <a href="../../../ru/c/zoriani-viiny/">⭐ Звездные войны</a></li>
                 </ul>
@@ -182,20 +182,19 @@
                 <div class="wedo-program-actions" hidden></div>
             </div>
             <pre class="wedo-blocks-raw">when green flag clicked
-set light color to (66)
-set [motor v] power to (55)
-turn [motor v] on
-forever
-  if &lt;(distance) &lt; (22)&gt; then
-    turn [motor v] off
-    set light color to (0)
-    play note (76) for (0.2) beats
-    play note (64) for (0.2) beats
-    wait (0.8) seconds
-    set light color to (66)
-    turn [motor v] on
-  end
-end</pre>
+set light color to (85)
+set [motor v] power to (60)
+repeat (4)
+  start sound [Space Noise v]
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.6) seconds
+  set light color to (50)
+  wait (0.5) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.6) seconds
+  set light color to (85)
+end
+turn [motor v] off</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">
@@ -336,7 +335,7 @@ end</pre>
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
-    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
+    <script defer src="../../../wedo-blocks.js?v=20261220s" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220s"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
