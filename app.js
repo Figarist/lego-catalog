@@ -68,8 +68,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalImg = $('modalImg');
   const modalTitle = $('modalTitle');
   const modalCats = $('modalCats');
+  const modalFacets = $('modalFacets');
   const modalItemActions = $('modalItemActions');
+  const modalCtaGroup = $('modalCtaGroup');
   const modalOpenBtn = $('modalOpenBtn');
+  const modalScratchBtn = $('modalScratchBtn');
   const modalUnavailable = $('modalUnavailable');
   const modalClose = $('modalClose');
 
@@ -1627,6 +1630,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     modalTitle.textContent = getLocalized(item.t);
     modalCats.innerHTML = '';
+    if (modalFacets) modalFacets.innerHTML = '';
     if (modalItemActions) modalItemActions.innerHTML = '';
     item.ac.forEach(cat => {
       const catEmoji = CATEGORY_EMOJI[cat] || '📁';
@@ -1641,39 +1645,76 @@ document.addEventListener('DOMContentLoaded', () => {
       modalCats.appendChild(tag);
     });
 
+    // Read-only electronics, mechanism & difficulty badges
+    if (modalFacets) {
+      const modelIdx = LEGO_DATA.indexOf(item);
+      const facets = modelIdx >= 0 ? modelFacets[modelIdx] : getModelFacets(item);
+      const facetEntries = [
+        { key: `filter_sensor_${facets.sensor}`, mod: 'sensor' },
+        { key: `filter_mech_${facets.mech}`, mod: 'mech' },
+        { key: `filter_diff_${facets.diff}`, mod: 'diff' }
+      ];
+      facetEntries.forEach(({ key, mod }) => {
+        const label = t(key);
+        if (!label) return;
+        const badge = document.createElement('span');
+        badge.className = `modal-facet-badge modal-facet-badge--${mod}`;
+        badge.textContent = label;
+        modalFacets.appendChild(badge);
+      });
+    }
+
     // Add Heart to Modal
     const modalFavBtn = document.createElement('button');
-    modalFavBtn.className = 'modal-fav-btn' + (LegoStore.isFavorite(item.p) ? ' active' : '');
+    modalFavBtn.type = 'button';
     const isFav = LegoStore.isFavorite(item.p);
-    modalFavBtn.innerHTML = '<span>❤️</span> ' + (isFav ? I18N_DATA[lang].view_favorites : I18N_DATA[lang].nav_favorites);
-    
+    modalFavBtn.className = 'modal-fav-btn' + (isFav ? ' active' : '');
+    modalFavBtn.setAttribute('aria-pressed', String(isFav));
+    modalFavBtn.innerHTML = `<span aria-hidden="true">${isFav ? '❤️' : '🤍'}</span> ${escapeHTML(t(isFav ? 'btn_fav_added' : 'btn_fav_add'))}`;
+
     modalFavBtn.onclick = (e) => {
       handleToggleFavorite(item.p, e);
       const nowFav = LegoStore.isFavorite(item.p);
       modalFavBtn.classList.toggle('active', nowFav);
-      modalFavBtn.innerHTML = '<span>❤️</span> ' + (nowFav ? I18N_DATA[lang].view_favorites : I18N_DATA[lang].nav_favorites);
+      modalFavBtn.setAttribute('aria-pressed', String(nowFav));
+      modalFavBtn.innerHTML = `<span aria-hidden="true">${nowFav ? '❤️' : '🤍'}</span> ${escapeHTML(t(nowFav ? 'btn_fav_added' : 'btn_fav_add'))}`;
     };
     if (modalItemActions) modalItemActions.appendChild(modalFavBtn);
 
     // Add Share to Modal
     const modalShareBtn = document.createElement('button');
+    modalShareBtn.type = 'button';
     modalShareBtn.className = 'modal-share-btn';
-    modalShareBtn.innerHTML = `<span>🔗</span> ${t('btn_share')}`;
+    modalShareBtn.innerHTML = `<span aria-hidden="true">🔗</span> ${escapeHTML(t('btn_share'))}`;
     modalShareBtn.onclick = () => handleShare(item);
     if (modalItemActions) modalItemActions.appendChild(modalShareBtn);
 
-    // Link to static model page (+ Scratch only when a Scratch program exists)
-    if (modalItemActions && hasOnlineInstruction(item)) {
+    const online = hasOnlineInstruction(item);
+    const modelSlug = slugifyUk(item && item.t && item.t.uk);
+    const hasScratch = typeof WEDO_PROGRAMS !== 'undefined' && Boolean(WEDO_PROGRAMS[modelSlug]);
+    const modelPageUrl = online ? getModelPageUrl(item) : '';
+
+    // Prominent Scratch CTA next to PDF when a Scratch program exists; compact details link otherwise
+    if (modalScratchBtn) {
+      const showScratchCta = online && hasScratch;
+      modalScratchBtn.classList.toggle('hidden', !showScratchCta);
+      if (showScratchCta) {
+        modalScratchBtn.href = modelPageUrl;
+        const scratchLabel = modalScratchBtn.querySelector('.modal-scratch-label');
+        if (scratchLabel) scratchLabel.textContent = t('btn_model_page');
+      } else {
+        modalScratchBtn.removeAttribute('href');
+      }
+    }
+    if (modalItemActions && online && !hasScratch) {
       const modalPageLink = document.createElement('a');
-      modalPageLink.className = 'modal-share-btn';
-      modalPageLink.href = getModelPageUrl(item);
-      const modelSlug = slugifyUk(item && item.t && item.t.uk);
-      const hasScratch = typeof WEDO_PROGRAMS !== 'undefined' && Boolean(WEDO_PROGRAMS[modelSlug]);
-      modalPageLink.innerHTML = `<span>📄</span> ${t(hasScratch ? 'btn_model_page' : 'btn_model_page_plain')}`;
+      modalPageLink.className = 'modal-share-btn modal-details-link';
+      modalPageLink.href = modelPageUrl;
+      modalPageLink.target = '_self';
+      modalPageLink.innerHTML = `<span aria-hidden="true">📋</span> ${escapeHTML(t('btn_model_page_plain'))} <span aria-hidden="true">↗</span>`;
       modalItemActions.appendChild(modalPageLink);
     }
 
-    const online = hasOnlineInstruction(item);
     if (online) {
       modalOpenBtn.href = item.p;
       modalOpenBtn.onclick = () => {
@@ -1687,6 +1728,7 @@ document.addEventListener('DOMContentLoaded', () => {
       modalOpenBtn.onclick = null;
     }
     modalOpenBtn.classList.toggle('hidden', !online);
+    if (modalCtaGroup) modalCtaGroup.classList.toggle('hidden', !online);
     if (modalUnavailable) modalUnavailable.classList.toggle('hidden', online);
 
     // Built toggle in modal

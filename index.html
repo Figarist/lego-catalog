@@ -39,7 +39,7 @@
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css?v=20261220a">
-    <link rel="stylesheet" href="app.css?v=20261220k">
+    <link rel="stylesheet" href="app.css?v=20261220p">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#1a1a2e">
     <meta name="color-scheme" content="dark light">
@@ -412,6 +412,7 @@
                 <div class="modal-title" id="modalTitle"></div>
                 <div class="modal-meta-row">
                     <div class="modal-cats" id="modalCats"></div>
+                    <div class="modal-facets" id="modalFacets" aria-label="Характеристики моделі" data-i18n-aria="aria_model_facets"></div>
                     <div class="modal-item-actions" id="modalItemActions"></div>
                 </div>
                 <div class="modal-actions-row">
@@ -431,10 +432,17 @@
                         <span class="toggle-label" data-i18n="modal_built_checkbox">Я це зібрав! ✅</span>
                     </label>
                 </div>
-                <a class="modal-open-btn" id="modalOpenBtn" href="#" target="_blank" rel="noopener noreferrer">
-                    <span class="btn-icon">📖</span>
-                    <span data-i18n="modal_open_btn">Відкрити інструкцію</span>
-                </a>
+                <div class="modal-cta-group" id="modalCtaGroup">
+                    <a class="modal-open-btn" id="modalOpenBtn" href="#" target="_blank" rel="noopener noreferrer">
+                        <span class="btn-icon" aria-hidden="true">📖</span>
+                        <span data-i18n="modal_open_btn">Відкрити інструкцію</span>
+                    </a>
+                    <a class="modal-scratch-btn hidden" id="modalScratchBtn" href="#" target="_self">
+                        <span class="btn-icon" aria-hidden="true">🧩</span>
+                        <span class="modal-scratch-label" data-i18n="btn_model_page">Програма Scratch 3.0 + .sb3</span>
+                        <span class="modal-cta-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
                 <p class="modal-unavailable hidden" id="modalUnavailable" role="status">
                     <span class="btn-icon" aria-hidden="true">📋</span>
                     <span data-i18n="instruction_unavailable">Інструкція поки недоступна онлайн</span>
@@ -753,12 +761,12 @@
     <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
 
     <script src="data_localized.js?v=20261220a"></script>
-    <script src="wedo-programs.js?v=20261220n"></script>
+    <script src="wedo-programs.js?v=20261220o"></script>
     <script src="store.js?v=20261220k"></script>
-    <script src="translations.js?v=20261220k"></script>
+    <script src="translations.js?v=20261220p"></script>
     <script src="roulette.js?v=20261220a"></script>
     <script src="wedy-bot.js?v=20261220k"></script>
-    <script src="app.js?v=20261220k"></script>
+    <script src="app.js?v=20261220p"></script>
     <script src="snow.js" defer></script>
 </body>
 </html>
