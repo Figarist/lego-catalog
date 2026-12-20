@@ -171,7 +171,25 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="uk" data-editor="https://sivochka.com/pyScratch/" data-slug="vedmid" data-open-label="Відкрити в pyScratch" data-dl-label="Завантажити .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Приклад програми (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (10)
+set [motor v] power to (60)
+forever
+  turn [motor v] on for (2) seconds
+  play note (45) for (0.4) beats
+  wait (0.6) seconds
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🐾 Схожі моделі з категорії «Тварини»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -309,6 +327,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../wedo-blocks.js?v=20261220a" data-vendor="../../vendor/scratchblocks/" data-ver="20261220a"></script>
     <script src="../../snow.js" defer></script>
 </body>
 </html>
