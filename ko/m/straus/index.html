@@ -163,14 +163,44 @@
                     <li><strong>세트:</strong> LEGO® Education WeDo 2.0 (45300)</li>
                     <li><strong>형식:</strong> 무료 단계별 PDF 가이드 (Google Drive)</li>
                     <li><strong>메커니즘:</strong> 날개 / 프로펠러 / 로터</li>
-                    <li><strong>전자 부품:</strong> 스마트허브 + 모터 (기본 조립)</li>
+                    <li><strong>전자 부품:</strong> 스마트허브 + 모터 + 모션 센서</li>
                     <li><strong>난이도 및 시간:</strong> 중급 · ~30–45분</li>
                     <li><strong>카테고리:</strong> <a href="../../../ko/c/ptakhy/">🐦 새</a></li>
                 </ul>
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="ko" data-editor="https://sivochka.com/pyScratch/ko/" data-slug="straus" data-open-label="pyScratch에서 열기" data-dl-label=".sb3 다운로드" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">예제 프로그램 (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (12)
+set [motor v] power to (90)
+set [motor v] direction to [this way v]
+forever
+  turn [motor v] on
+  if &lt;(distance) &lt; (4)&gt; then
+    turn [motor v] off
+    set light color to (0)
+    play note (55) for (0.2) beats
+    set [motor v] power to (65)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.9) seconds
+    turn [motor v] off
+    wait (0.8) seconds
+    set [motor v] direction to [this way v]
+    set [motor v] power to (90)
+    set light color to (12)
+  end
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">🐦 「새」 관련 모델</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -308,6 +338,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../../wedo-blocks.js?v=20261220k" data-vendor="../../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../../snow.js" defer></script>
 </body>
 </html>
