@@ -44,6 +44,26 @@ const CAT_KEY_OFFICIAL = 'Офіційні інструкції LEGO';
 document.addEventListener('DOMContentLoaded', () => {
   const $ = id => document.getElementById(id);
   const t = key => (I18N_DATA[LegoStore.getLang()] && I18N_DATA[LegoStore.getLang()][key]) || key;
+  const formatModelsCount = n => {
+    const num = Math.abs(Number(n) || 0);
+    const lang = LegoStore.getLang();
+    const mod10 = num % 10;
+    const mod100 = num % 100;
+    let form = 'many';
+    if (lang === 'ko') {
+      form = 'many';
+    } else if (lang === 'en') {
+      form = num === 1 ? 'one' : 'many';
+    } else if (lang === 'pl') {
+      if (num === 1) form = 'one';
+      else if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) form = 'few';
+    } else {
+      if (mod10 === 1 && mod100 !== 11) form = 'one';
+      else if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) form = 'few';
+    }
+    const label = t('models_count_' + form);
+    return lang === 'ko' ? `${n}${label}` : `${n} ${label}`;
+  };
   const gridView = $('gridView');
   const homeView = $('homeView');
   const recentSection = $('recentSection');
@@ -948,7 +968,7 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.className = 'genre-card';
       const emoji = CATEGORY_EMOJI[cat] || '📁';
       const catTitle = getLocalizedCat(cat);
-      btn.innerHTML = `<div class="genre-emoji" aria-hidden="true">${emoji}</div><div class="genre-name">${escapeHTML(catTitle)}</div><div class="genre-count">${catCounts[cat]} ${escapeHTML(I18N_DATA[LegoStore.getLang()].models_count)}</div>`;
+      btn.innerHTML = `<div class="genre-emoji" aria-hidden="true">${emoji}</div><div class="genre-name">${escapeHTML(catTitle)}</div><div class="genre-count">${escapeHTML(formatModelsCount(catCounts[cat]))}</div>`;
       btn.addEventListener('click', () => switchView(cat, cat, emoji));
       genreGrid.appendChild(btn);
     });
@@ -1331,7 +1351,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const activeCount = activeFilters.tags.length + (activeFilters.scratch ? 1 : 0) + (activeFilters.unbuilt ? 1 : 0) + (activeFilters.rated ? 1 : 0) + (activeFilters.sensor ? 1 : 0) + (activeFilters.mech ? 1 : 0) + (activeFilters.diff ? 1 : 0) + ((hasSpecificCat && activeFilters.inCat) ? 1 : 0);
     const anyActive = activeCount > 0;
     if (filterResetBtn) filterResetBtn.classList.toggle('hidden', !anyActive);
-    const countText = count + ' ' + t('models_count');
+    const countText = formatModelsCount(count);
     if (filterResultCount) filterResultCount.textContent = countText;
     if (filterMobileCount) filterMobileCount.textContent = countText;
     if (filterActiveBadge) {

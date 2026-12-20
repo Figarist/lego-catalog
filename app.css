@@ -3215,6 +3215,7 @@ body{
   .wedo-program-actions{width:100%}
   .wedo-action-btn{flex:1 1 auto}
   .wedo-blocks-svg{padding:12px}
+  .wedo-blocks-svg svg{max-width:100%;height:auto;padding-right:0;box-sizing:border-box}
 }
 
 /* Engineering filter dropdown chips (Option A) */

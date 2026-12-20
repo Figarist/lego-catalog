@@ -28,7 +28,7 @@ import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE_URL = 'https://sivochka.com/lego-catalog/';
-const ASSET_VER = '20261220s';
+const ASSET_VER = '20261220t';
 const SOCIAL_IMAGE = BASE_URL + 'icons/social-card.png'; // 1200x630, rendered from scripts/social-card.svg
 const SOCIAL_ALT = {
   uk: 'LEGO® WeDo 2.0 — 582 інструкції зі збірки',
@@ -1033,7 +1033,7 @@ ${renderNextAsides(L, `lego-${lang}-${cat.slug}`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
-    <script src="${relRoot}snow.js" defer></script>
+    <script src="${relRoot}snow.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>
 `;
@@ -1411,7 +1411,7 @@ ${renderNextAsides(L, `lego-${lang}-model-${item.slug}`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
-${programScript}    <script src="${relRoot}snow.js" defer></script>
+${programScript}    <script src="${relRoot}snow.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>
 `;
@@ -1629,7 +1629,7 @@ ${renderNextAsides(L, `lego-${lang}-root`)}
 
 ${renderFooter(L, t, appHref, legalHref)}
 ${LANG_DROPDOWN_SCRIPT}
-    <script src="${relRoot}snow.js" defer></script>
+    <script src="${relRoot}snow.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>
 `;
