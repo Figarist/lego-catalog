@@ -1,4 +1,4 @@
-// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (524 models: Holiday 13/13, Robots, Dinosaurs 24/24, Official LEGO 39/39, Drawing 7/7, Competition 12/12, Star Wars 4/4, Special Equipment 39/39, Cars 54/54, Space 38/38, Animals 64/64, Aircraft 35/35, People 31/31, Sports 14/14, Insects 23/23, Birds 18/18, Ships 17/17, Transport 16/16, Military 5/5, Walking 5/5, Mini-Models 18/18, Plants 3/3, Mechanisms 27/83).
+// Sample LEGO WeDo 2.0 / Scratch 3.0 programs (560 models: Holiday 13/13, Robots, Dinosaurs 24/24, Official LEGO 39/39, Drawing 7/7, Competition 12/12, Star Wars 4/4, Special Equipment 39/39, Cars 54/54, Space 38/38, Animals 64/64, Aircraft 35/35, People 31/31, Sports 14/14, Insects 23/23, Birds 18/18, Ships 17/17, Transport 16/16, Military 5/5, Walking 5/5, Mini-Models 18/18, Plants 3/3, Mechanisms 63/83).
 // Written in native Scratch 3.0 WeDo 2.0 syntax (Scratch Hue 0-100, [motor v], [< v], no :: wedo overrides).
 // wedo-blocks.js renders localized SVGs (uk/en/ru/pl/ko) and generates direct pyScratch + .sb3 links.
 const WEDO_PROGRAMS = {
@@ -7506,6 +7506,721 @@ forever
   set light color to (33)
   wait (0.5) seconds
 end`
+  },
+
+  // ===== MECHANISMS PART 2 (+36 -> 63/83) =====
+  "katapulta-na-reitsi": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (45)
+set [motor v] direction to [this way v]
+turn [motor v] on for (0.8) seconds
+turn [motor v] off
+
+when [space v] key pressed
+set light color to (0)
+set [motor v] power to (100)
+set [motor v] direction to [that way v]
+play note (64) for (0.15) beats
+turn [motor v] on for (0.6) seconds
+turn [motor v] off
+set light color to (33)`
+  },
+  "katapulta-dlia-ptakhiv": {
+    code: `when green flag clicked
+set light color to (33)
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (0)
+  set [motor v] power to (100)
+  set [motor v] direction to [this way v]
+  play note (81) for (0.15) beats
+  play note (86) for (0.2) beats
+  turn [motor v] on for (0.45) seconds
+  turn [motor v] off
+  wait (1) seconds
+  set [motor v] power to (35)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.5) seconds
+  turn [motor v] off
+  set light color to (33)
+end`
+  },
+  "korobka-peredach": {
+    code: `when green flag clicked
+set [motor v] direction to [this way v]
+forever
+  set light color to (33)
+  set [motor v] power to (30)
+  turn [motor v] on for (1.8) seconds
+  set light color to (18)
+  set [motor v] power to (60)
+  turn [motor v] on for (1.8) seconds
+  set light color to (0)
+  set [motor v] power to (100)
+  turn [motor v] on for (1.8) seconds
+end`
+  },
+  "kpp": {
+    code: `when green flag clicked
+set light color to (0)
+turn [motor v] off
+forever
+  wait until <(distance) < (5)>
+  repeat (2)
+    set light color to (15)
+    play note (69) for (0.15) beats
+    wait (0.2) seconds
+    set light color to (0)
+    wait (0.2) seconds
+  end
+  set light color to (33)
+  set [motor v] power to (50)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
+  turn [motor v] off
+  wait (2.2) seconds
+  set light color to (15)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+  turn [motor v] off
+  set light color to (0)
+end`
+  },
+  "kriper": {
+    code: `when green flag clicked
+set light color to (33)
+set [motor v] power to (55)
+set [motor v] direction to [this way v]
+forever
+  turn [motor v] on
+  if <(distance) < (5)> then
+    turn [motor v] off
+    repeat (3)
+      set light color to (0)
+      play note (90) for (0.1) beats
+      wait (0.15) seconds
+      set light color to (33)
+      wait (0.15) seconds
+    end
+    set light color to (0)
+    play note (36) for (0.4) beats
+    set [motor v] power to (95)
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.7) seconds
+    turn [motor v] off
+    wait (1) seconds
+    set [motor v] direction to [this way v]
+    set [motor v] power to (55)
+    set light color to (33)
+  end
+end`
+  },
+  "manipuliator-iz-zakhvatom": {
+    code: `when green flag clicked
+set light color to (54)
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (18)
+  set [motor v] power to (55)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.7) seconds
+  turn [motor v] off
+  play note (72) for (0.2) beats
+  wait (1.5) seconds
+  set light color to (33)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.7) seconds
+  turn [motor v] off
+  set light color to (54)
+  wait (0.8) seconds
+end`
+  },
+  "marna-mashynka": {
+    code: `when green flag clicked
+set light color to (60)
+turn [motor v] off
+forever
+  wait until <tilted [any v]?>
+  set light color to (0)
+  set [motor v] power to (85)
+  set [motor v] direction to [this way v]
+  play note (62) for (0.15) beats
+  turn [motor v] on for (0.45) seconds
+  wait (0.2) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.45) seconds
+  turn [motor v] off
+  set light color to (60)
+  wait (0.8) seconds
+end`
+  },
+  "mlyn": {
+    code: `when green flag clicked
+set light color to (35)
+set [motor v] direction to [this way v]
+forever
+  if <(distance) < (6)> then
+    set light color to (52)
+    set [motor v] power to (80)
+    turn [motor v] on
+  else
+    set light color to (35)
+    set [motor v] power to (35)
+    turn [motor v] on
+  end
+  wait (0.2) seconds
+end`
+  },
+  "mikser": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] direction to [this way v]
+set [motor v] power to (40)
+turn [motor v] on for (1.5) seconds
+set light color to (18)
+set [motor v] power to (70)
+turn [motor v] on for (2) seconds
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on for (2) seconds
+turn [motor v] off
+set light color to (33)
+play note (79) for (0.25) beats`
+  },
+  "malenkyi-naftovyi-nasos": {
+    code: `when green flag clicked
+set light color to (14)
+set [motor v] power to (42)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.9) seconds
+  wait (0.2) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.9) seconds
+  wait (0.2) seconds
+end`
+  },
+  "penalti": {
+    code: `when green flag clicked
+set light color to (33)
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (0)
+  set [motor v] power to (100)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.4) seconds
+  play note (76) for (0.15) beats
+  play note (84) for (0.3) beats
+  set [motor v] power to (40)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.5) seconds
+  turn [motor v] off
+  set light color to (33)
+  wait (1) seconds
+end`
+  },
+  "potentsiometr": {
+    code: `when green flag clicked
+set [motor v] direction to [this way v]
+forever
+  if <tilted [left v]?> then
+    set light color to (33)
+    set [motor v] power to (30)
+    turn [motor v] on
+  else
+    if <tilted [right v]?> then
+      set light color to (0)
+      set [motor v] power to (95)
+      turn [motor v] on
+    else
+      set light color to (18)
+      set [motor v] power to (60)
+      turn [motor v] on
+    end
+  end
+  wait (0.15) seconds
+end`
+  },
+  "pres": {
+    code: `when green flag clicked
+set light color to (15)
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (0)
+  set [motor v] power to (75)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.8) seconds
+  turn [motor v] off
+  play note (48) for (0.25) beats
+  wait (0.7) seconds
+  set light color to (33)
+  set [motor v] power to (55)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.8) seconds
+  turn [motor v] off
+  set light color to (15)
+  wait (0.8) seconds
+end`
+  },
+  "prynter": {
+    code: `when green flag clicked
+set light color to (55)
+set [motor v] power to (45)
+repeat (4)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.7) seconds
+  play note (78) for (0.1) beats
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.7) seconds
+  play note (74) for (0.1) beats
+end
+turn [motor v] off
+set light color to (33)
+play note (84) for (0.25) beats`
+  },
+  "puhalo": {
+    code: `when green flag clicked
+set light color to (16)
+turn [motor v] off
+forever
+  wait until <(distance) < (6)>
+  set light color to (0)
+  set [motor v] power to (90)
+  repeat (3)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.35) seconds
+    play note (60) for (0.15) beats
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.35) seconds
+  end
+  turn [motor v] off
+  set light color to (16)
+  wait (0.8) seconds
+end`
+  },
+  "radio": {
+    code: `when green flag clicked
+set light color to (58)
+forever
+  if <tilted [left v]?> then
+    set light color to (33)
+    set [motor v] power to (35)
+    turn [motor v] on for (0.4) seconds
+    play note (64) for (0.25) beats
+    play note (67) for (0.25) beats
+  else
+    if <tilted [right v]?> then
+      set light color to (90)
+      set [motor v] power to (35)
+      turn [motor v] on for (0.4) seconds
+      play note (72) for (0.25) beats
+      play note (76) for (0.25) beats
+    else
+      turn [motor v] off
+      wait (0.2) seconds
+    end
+  end
+end`
+  },
+  "sverdlylnyi-verstat": {
+    code: `when green flag clicked
+set light color to (50)
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (0)
+  set [motor v] power to (95)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.6) seconds
+  turn [motor v] off
+  set light color to (33)
+  play note (76) for (0.2) beats
+  wait (1.2) seconds
+  set light color to (50)
+end`
+  },
+  "svitlofor-ta-shlahbaum": {
+    code: `when green flag clicked
+set light color to (0)
+turn [motor v] off
+forever
+  wait until <(distance) < (5)>
+  set light color to (16)
+  play note (67) for (0.2) beats
+  wait (0.7) seconds
+  set light color to (33)
+  set [motor v] power to (55)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1) seconds
+  turn [motor v] off
+  wait (2.5) seconds
+  set light color to (16)
+  wait (0.6) seconds
+  set light color to (0)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1) seconds
+  turn [motor v] off
+end`
+  },
+  "seif": {
+    code: `when green flag clicked
+set light color to (0)
+turn [motor v] off
+
+when [space v] key pressed
+set light color to (18)
+play note (72) for (0.15) beats
+play note (76) for (0.15) beats
+play note (79) for (0.25) beats
+set light color to (33)
+set [motor v] power to (45)
+set [motor v] direction to [this way v]
+turn [motor v] on for (1) seconds
+turn [motor v] off
+wait (3) seconds
+set light color to (0)
+set [motor v] direction to [that way v]
+turn [motor v] on for (1) seconds
+turn [motor v] off`
+  },
+  "sortuvalnyk-detalei": {
+    code: `when green flag clicked
+set light color to (52)
+set [motor v] power to (55)
+forever
+  if <(distance) < (4)> then
+    set light color to (33)
+    play note (74) for (0.15) beats
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.9) seconds
+    turn [motor v] off
+    wait (0.6) seconds
+    set light color to (52)
+  else
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.5) seconds
+    wait (0.3) seconds
+  end
+end`
+  },
+  "spinner": {
+    code: `when green flag clicked
+set [motor v] direction to [this way v]
+set [motor v] power to (100)
+turn [motor v] on
+forever
+  set light color to (0)
+  wait (0.25) seconds
+  set light color to (18)
+  wait (0.25) seconds
+  set light color to (33)
+  wait (0.25) seconds
+  set light color to (55)
+  wait (0.25) seconds
+  set light color to (85)
+  wait (0.25) seconds
+end`
+  },
+  "striliaiucha-harmata": {
+    code: `when green flag clicked
+set light color to (33)
+turn [motor v] off
+
+when [space v] key pressed
+set light color to (0)
+set [motor v] power to (100)
+set [motor v] direction to [this way v]
+play note (38) for (0.3) beats
+turn [motor v] on for (0.55) seconds
+turn [motor v] off
+wait (0.3) seconds
+set light color to (33)`
+  },
+  "striliaiuchyi-puskach": {
+    code: `when green flag clicked
+set light color to (15)
+set [motor v] direction to [this way v]
+set [motor v] power to (60)
+turn [motor v] on for (0.6) seconds
+turn [motor v] off
+
+when [space v] key pressed
+set light color to (0)
+set [motor v] power to (100)
+play note (84) for (0.15) beats
+turn [motor v] on for (1) seconds
+turn [motor v] off
+set light color to (33)`
+  },
+  "stiv": {
+    code: `when green flag clicked
+set light color to (52)
+set [motor v] power to (65)
+forever
+  if <(distance) < (5)> then
+    turn [motor v] off
+    set light color to (33)
+    play note (72) for (0.2) beats
+    wait (0.8) seconds
+    set light color to (52)
+  else
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.45) seconds
+    play note (55) for (0.1) beats
+    set [motor v] direction to [that way v]
+    turn [motor v] on for (0.45) seconds
+    wait (0.2) seconds
+  end
+end`
+  },
+  "telehraf": {
+    code: `when green flag clicked
+set light color to (18)
+set [motor v] power to (75)
+set [motor v] direction to [this way v]
+repeat (3)
+  set light color to (0)
+  turn [motor v] on for (0.15) seconds
+  play note (79) for (0.15) beats
+  set light color to (18)
+  wait (0.15) seconds
+end
+repeat (3)
+  set light color to (0)
+  turn [motor v] on for (0.45) seconds
+  play note (79) for (0.4) beats
+  set light color to (18)
+  wait (0.2) seconds
+end
+turn [motor v] off`
+  },
+  "terezy": {
+    code: `when green flag clicked
+set [motor v] power to (35)
+forever
+  if <tilted [left v]?> then
+    set light color to (12)
+    set [motor v] direction to [this way v]
+    turn [motor v] on for (0.3) seconds
+  else
+    if <tilted [right v]?> then
+      set light color to (12)
+      set [motor v] direction to [that way v]
+      turn [motor v] on for (0.3) seconds
+    else
+      turn [motor v] off
+      set light color to (33)
+      wait (0.2) seconds
+    end
+  end
+end`
+  },
+  "tokarnyi-verstat": {
+    code: `when green flag clicked
+set light color to (50)
+set [motor v] direction to [this way v]
+forever
+  if <(distance) < (4)> then
+    turn [motor v] off
+    set light color to (0)
+    play note (60) for (0.25) beats
+    wait (1) seconds
+  else
+    set light color to (50)
+    set [motor v] power to (75)
+    turn [motor v] on
+    wait (0.15) seconds
+  end
+end`
+  },
+  "turbo-ventyliator": {
+    code: `when green flag clicked
+set light color to (54)
+set [motor v] direction to [this way v]
+set [motor v] power to (40)
+turn [motor v] on for (1.2) seconds
+set light color to (33)
+set [motor v] power to (70)
+turn [motor v] on for (1.5) seconds
+set light color to (0)
+set [motor v] power to (100)
+turn [motor v] on
+
+when [space v] key pressed
+stop [other scripts in sprite v]
+turn [motor v] off
+set light color to (54)`
+  },
+  "funikuler": {
+    code: `when green flag clicked
+set light color to (56)
+set [motor v] power to (50)
+forever
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (2.8) seconds
+  turn [motor v] off
+  set light color to (18)
+  play note (76) for (0.25) beats
+  wait (1.5) seconds
+  set light color to (56)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (2.8) seconds
+  turn [motor v] off
+  set light color to (33)
+  play note (72) for (0.25) beats
+  wait (1.5) seconds
+end`
+  },
+  "shaleni-fanaty-na-trybuni": {
+    code: `when green flag clicked
+set [motor v] power to (85)
+forever
+  set light color to (0)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.45) seconds
+  play note (72) for (0.12) beats
+  set light color to (18)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.45) seconds
+  play note (79) for (0.15) beats
+  set light color to (50)
+  wait (0.2) seconds
+end`
+  },
+  "shveina-mashyna": {
+    code: `when green flag clicked
+set light color to (90)
+set [motor v] direction to [this way v]
+forever
+  set [motor v] power to (75)
+  repeat (5)
+    turn [motor v] on for (0.25) seconds
+    wait (0.15) seconds
+  end
+  turn [motor v] off
+  set light color to (33)
+  play note (82) for (0.15) beats
+  wait (0.8) seconds
+  set light color to (90)
+end`
+  },
+  "yashchyk-z-vazhelem": {
+    code: `when green flag clicked
+set light color to (14)
+turn [motor v] off
+forever
+  wait until <tilted [up v]?>
+  set light color to (90)
+  set [motor v] power to (60)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (0.8) seconds
+  turn [motor v] off
+  play note (76) for (0.2) beats
+  play note (81) for (0.25) beats
+  wait (1.5) seconds
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (0.8) seconds
+  turn [motor v] off
+  set light color to (14)
+end`
+  },
+  "ihrovyi-pistolet": {
+    code: `when green flag clicked
+set light color to (54)
+turn [motor v] off
+
+when [space v] key pressed
+set [motor v] power to (95)
+set [motor v] direction to [this way v]
+repeat (3)
+  set light color to (0)
+  play note (88) for (0.1) beats
+  turn [motor v] on for (0.2) seconds
+  set light color to (54)
+  wait (0.15) seconds
+end
+turn [motor v] off`
+  },
+  "avtomatychni-vorota-shlahbaum": {
+    code: `when green flag clicked
+set light color to (0)
+turn [motor v] off
+forever
+  wait until <(distance) < (6)>
+  set light color to (33)
+  set [motor v] power to (50)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.1) seconds
+  turn [motor v] off
+  wait (2.5) seconds
+  repeat (2)
+    set light color to (16)
+    play note (70) for (0.15) beats
+    wait (0.25) seconds
+    set light color to (0)
+    wait (0.25) seconds
+  end
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.1) seconds
+  turn [motor v] off
+end`
+  },
+  "vudka-z-mahnitom": {
+    code: `when green flag clicked
+set light color to (52)
+set [motor v] power to (45)
+set [motor v] direction to [this way v]
+turn [motor v] on for (1.4) seconds
+turn [motor v] off
+forever
+  wait until <(distance) < (4)>
+  set light color to (33)
+  play note (74) for (0.15) beats
+  play note (79) for (0.2) beats
+  set [motor v] power to (65)
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.4) seconds
+  turn [motor v] off
+  wait (1.5) seconds
+  set light color to (52)
+  set [motor v] power to (45)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.4) seconds
+  turn [motor v] off
+end`
+  },
+  "vysokyi-pidiomnyk": {
+    code: `when green flag clicked
+set light color to (18)
+turn [motor v] off
+
+when [up arrow v] key pressed
+stop [other scripts in sprite v]
+set light color to (33)
+set [motor v] power to (50)
+set [motor v] direction to [this way v]
+turn [motor v] on for (2) seconds
+turn [motor v] off
+play note (79) for (0.2) beats
+
+when [down arrow v] key pressed
+stop [other scripts in sprite v]
+set light color to (15)
+set [motor v] power to (45)
+set [motor v] direction to [that way v]
+turn [motor v] on for (2) seconds
+turn [motor v] off
+play note (67) for (0.2) beats
+
+when [space v] key pressed
+stop [other scripts in sprite v]
+turn [motor v] off
+set light color to (0)`
   }
 };
 
