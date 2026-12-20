@@ -129,18 +129,30 @@ document.addEventListener('DOMContentLoaded', () => {
   const filterToggleBtn = $('filterToggleBtn');
   const filterActiveBadge = $('filterActiveBadge');
   const filterMobileCount = $('filterMobileCount');
+  const filterTagsBtn = $('filterTagsBtn');
+  const filterTagsBadge = $('filterTagsBadge');
   const filterSensorSel = $('filterSensor');
   const filterMechSel = $('filterMech');
   const filterDiffSel = $('filterDiff');
+  const filterScratchBtn = $('filterScratch');
   const filterUnbuiltBtn = $('filterUnbuilt');
   const filterRatedBtn = $('filterRated');
   const filterInCatBtn = $('filterInCat');
   const filterResultCount = $('filterResultCount');
   const filterResetBtn = $('filterResetBtn');
+  const activeTagsRow = $('activeTagsRow');
+  const tagPickerPanel = $('tagPickerPanel');
+  const tagPickerGrid = $('tagPickerGrid');
+  const tagModeToggle = $('tagModeToggle');
+  const tagModeAndBtn = $('tagModeAnd');
+  const tagModeOrBtn = $('tagModeOr');
+  const tagPickerClearBtn = $('tagPickerClear');
+  const tagPickerCloseBtn = $('tagPickerClose');
 
   let activeCat = 'home';
   let query = '';
-  const activeFilters = { unbuilt: false, rated: false, inCat: false, sensor: '', mech: '', diff: '' };
+  let isBootstrappingUrl = false;
+  const activeFilters = { unbuilt: false, rated: false, inCat: false, scratch: false, sensor: '', mech: '', diff: '', tags: [], tagMode: 'and' };
 
   // --- SW Update Toast ---
   function showUpdateToast(reg) {
@@ -446,7 +458,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (activeCat === 'home') renderHome();
     else {
       const catEmoji = activeCat === CAT_KEY_NEW ? '🆕' : (activeCat === CAT_KEY_OFFICIAL ? '📋' : ((typeof CATEGORY_EMOJI !== 'undefined' && CATEGORY_EMOJI[activeCat]) || ''));
-      switchView(activeCat, activeCat, catEmoji); // refresh current view with localized title
+      switchView(activeCat, activeCat, catEmoji, { preserveQuery: true, keepTagPicker: true, skipScroll: true }); // refresh current view with localized title
     }
   }
 
@@ -664,12 +676,56 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 1200);
   }
 
-  // Build category counts
+  const UK_TRANSLIT = {
+    а: 'a', б: 'b', в: 'v', г: 'h', ґ: 'g', д: 'd', е: 'e', є: ['ye', 'ie'], ж: 'zh', з: 'z', и: 'y',
+    і: 'i', ї: ['yi', 'i'], й: ['y', 'i'], к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
+    с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ь: '', ю: ['yu', 'iu'],
+    я: ['ya', 'ia'], ы: 'y', э: 'e', ё: 'yo', ъ: '', "'": '', '’': '', 'ʼ': ''
+  };
+
+  function slugifyUk(text) {
+    const s = String(text || '').toLowerCase();
+    let out = '';
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+      const m = UK_TRANSLIT[ch];
+      if (m === undefined) { out += ch; continue; }
+      if (Array.isArray(m)) {
+        const wordStart = i === 0 || !/[a-zа-яіїєґ'’ʼ]/.test(s[i - 1]);
+        out += wordStart ? m[0] : m[1];
+      } else if (ch === 'г' && s[i - 1] === 'з') {
+        out += 'gh';
+      } else {
+        out += m;
+      }
+    }
+    return out.normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  // Build category counts and slug maps
   const catCounts = {};
+  const hasScratchSet = new Set();
   LEGO_DATA.forEach(item => {
     item.ac.forEach(c => { catCounts[c] = (catCounts[c] || 0) + 1; });
+    const slug = slugifyUk(item.t && item.t.uk);
+    if (typeof WEDO_PROGRAMS !== 'undefined' && WEDO_PROGRAMS[slug]) {
+      hasScratchSet.add(item.p);
+    }
   });
   const sortedCats = Object.keys(catCounts).sort((a, b) => a.localeCompare(b, 'uk'));
+  const orderedTagCats = [
+    ...(catCounts[CAT_KEY_NEW] ? [CAT_KEY_NEW] : []),
+    ...(catCounts[CAT_KEY_OFFICIAL] ? [CAT_KEY_OFFICIAL] : []),
+    ...sortedCats.filter(c => c !== CAT_KEY_NEW && c !== CAT_KEY_OFFICIAL)
+  ];
+  const catToSlug = {};
+  const slugToCat = {};
+  orderedTagCats.forEach(cat => {
+    const s = slugifyUk(cat);
+    catToSlug[cat] = s;
+    slugToCat[s] = cat;
+  });
+  const isSpecificCat = (cat) => Boolean(cat && cat !== 'home' && cat !== 'all' && cat !== 'favorites' && cat !== 'built');
 
   totalEl.textContent = LEGO_DATA.length;
 
@@ -739,10 +795,21 @@ document.addEventListener('DOMContentLoaded', () => {
     return li;
   }
 
-  function switchView(key, label, emoji) {
+  function switchView(key, label, emoji, opts) {
+    const options = opts || {};
     activeCat = key;
-    query = ''; searchInput.value = ''; clearBtn.classList.add('hidden');
-    if (filterBar) {
+    if (!options.preserveQuery) {
+      query = '';
+      if (searchInput) searchInput.value = '';
+      if (clearBtn) clearBtn.classList.add('hidden');
+    }
+    if (isSpecificCat(key) && activeFilters.tags.includes(key)) {
+      activeFilters.tags = activeFilters.tags.filter(tag => tag !== key);
+    }
+    if (!options.keepTagPicker) {
+      closeTagPicker();
+    }
+    if (filterBar && !options.keepTagPicker) {
       filterBar.classList.remove('is-open');
       if (filterToggleBtn) filterToggleBtn.setAttribute('aria-expanded', 'false');
     }
@@ -758,6 +825,7 @@ document.addEventListener('DOMContentLoaded', () => {
       homeView.classList.remove('hidden');
       gridView.classList.add('hidden');
       renderHome();
+      syncFiltersToURL();
     } else {
       homeView.classList.add('hidden');
       gridView.classList.remove('hidden');
@@ -771,8 +839,10 @@ document.addEventListener('DOMContentLoaded', () => {
       titleEl.textContent = viewTitle;
       renderGrid();
     }
-    if (window.innerWidth <= 900) contentEl.scrollTo({ top: 0, behavior: 'smooth' });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (!options.skipScroll) {
+      if (window.innerWidth <= 900) contentEl.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }
 
   // Header Fav click
@@ -998,22 +1068,237 @@ document.addEventListener('DOMContentLoaded', () => {
     return div;
   }
 
-  function syncFilterBarUI(count) {
+  function getTagEmoji(cat) {
+    if (cat === CAT_KEY_NEW) return '🆕';
+    if (cat === CAT_KEY_OFFICIAL) return '📋';
+    return (typeof CATEGORY_EMOJI !== 'undefined' && CATEGORY_EMOJI[cat]) || '🏷️';
+  }
+
+  function closeTagPicker(restoreFocus) {
+    if (!tagPickerPanel || tagPickerPanel.hidden) return;
+    tagPickerPanel.hidden = true;
+    if (filterTagsBtn) {
+      filterTagsBtn.setAttribute('aria-expanded', 'false');
+      filterTagsBtn.classList.remove('is-open');
+      if (restoreFocus) filterTagsBtn.focus();
+    }
+  }
+
+  function openTagPicker() {
+    if (!tagPickerPanel) return;
+    tagPickerPanel.hidden = false;
+    if (filterTagsBtn) {
+      filterTagsBtn.setAttribute('aria-expanded', 'true');
+      filterTagsBtn.classList.add('is-open');
+    }
+    const baseItems = getFiltered({ ignoreTags: true });
+    const filteredItems = applyTagFilter(baseItems);
+    renderTagPicker(baseItems, filteredItems);
+  }
+
+  function resetAllFilters() {
+    activeFilters.unbuilt = false;
+    activeFilters.rated = false;
+    activeFilters.inCat = false;
+    activeFilters.scratch = false;
+    activeFilters.sensor = '';
+    activeFilters.mech = '';
+    activeFilters.diff = '';
+    activeFilters.tags = [];
+    activeFilters.tagMode = 'and';
+    closeTagPicker();
+  }
+
+  function syncFiltersToURL() {
+    if (isBootstrappingUrl || !window.history || !window.history.replaceState) return;
+    const url = new URL(window.location.href);
+    const params = url.searchParams;
+    const filterKeys = ['cat', 'tags', 'mode', 'scratch', 'sensor', 'mech', 'diff', 'unbuilt', 'rated', 'incat', 'q'];
+    filterKeys.forEach(k => params.delete(k));
+
+    const hasSpecific = isSpecificCat(activeCat);
+    const anyFilter = activeFilters.tags.length > 0 || activeFilters.scratch || activeFilters.unbuilt ||
+      activeFilters.rated || Boolean(activeFilters.sensor) || Boolean(activeFilters.mech) ||
+      Boolean(activeFilters.diff) || Boolean(query);
+
+    if (activeCat !== 'home' || anyFilter) {
+      if (activeCat === 'all' || activeCat === 'favorites' || activeCat === 'built') {
+        params.set('cat', activeCat);
+      } else if (hasSpecific && catToSlug[activeCat]) {
+        params.set('cat', catToSlug[activeCat]);
+      }
+      if (activeFilters.tags.length > 0) {
+        const tagSlugs = activeFilters.tags.map(c => catToSlug[c]).filter(Boolean);
+        if (tagSlugs.length > 0) params.set('tags', tagSlugs.join(','));
+        if (activeFilters.tagMode === 'or' && tagSlugs.length >= 2) params.set('mode', 'or');
+      }
+      if (activeFilters.scratch) params.set('scratch', '1');
+      if (activeFilters.sensor) params.set('sensor', activeFilters.sensor);
+      if (activeFilters.mech) params.set('mech', activeFilters.mech);
+      if (activeFilters.diff) params.set('diff', activeFilters.diff);
+      if (activeFilters.unbuilt) params.set('unbuilt', '1');
+      if (activeFilters.rated) params.set('rated', '1');
+      if (activeFilters.inCat && query && hasSpecific) params.set('incat', '1');
+      if (query) params.set('q', query);
+    }
+
+    const nextUrl = url.pathname + (params.toString() ? '?' + params.toString() : '') + url.hash;
+    const currUrl = window.location.pathname + window.location.search + window.location.hash;
+    if (nextUrl !== currUrl) {
+      window.history.replaceState(null, '', nextUrl);
+    }
+  }
+
+  function renderActiveTagPills() {
+    if (!activeTagsRow) return;
+    const tags = activeFilters.tags;
+    if (tags.length === 0) {
+      activeTagsRow.innerHTML = '';
+      activeTagsRow.classList.add('hidden');
+      return;
+    }
+    activeTagsRow.classList.remove('hidden');
+    activeTagsRow.innerHTML = '';
+    const frag = document.createDocumentFragment();
+
+    if (tags.length >= 2) {
+      const modePill = document.createElement('button');
+      modePill.type = 'button';
+      modePill.className = 'active-tag-mode-pill';
+      modePill.textContent = activeFilters.tagMode === 'or' ? t('filter_tag_mode_or') : t('filter_tag_mode_and');
+      modePill.setAttribute('aria-label', t('aria_tag_mode'));
+      modePill.addEventListener('click', () => {
+        activeFilters.tagMode = activeFilters.tagMode === 'or' ? 'and' : 'or';
+        renderGrid();
+      });
+      frag.appendChild(modePill);
+    }
+
+    tags.forEach(tag => {
+      const pill = document.createElement('button');
+      pill.type = 'button';
+      pill.className = 'active-tag-pill';
+      const label = getLocalizedCat(tag);
+      pill.setAttribute('aria-label', `${t('aria_remove_tag')}: ${label}`);
+      pill.innerHTML = `<span aria-hidden="true">${getTagEmoji(tag)}</span><span>${escapeHTML(label)}</span><span class="active-tag-x" aria-hidden="true">&times;</span>`;
+      pill.addEventListener('click', () => {
+        activeFilters.tags = activeFilters.tags.filter(x => x !== tag);
+        renderGrid();
+      });
+      frag.appendChild(pill);
+    });
+
+    activeTagsRow.appendChild(frag);
+  }
+
+  function renderTagPicker(baseItems, filteredItems) {
+    if (!tagPickerGrid) return;
+    const base = baseItems || getFiltered({ ignoreTags: true });
+    const curr = filteredItems || applyTagFilter(base);
+    const hasMulti = activeFilters.tags.length >= 2;
+
+    if (tagModeToggle) tagModeToggle.classList.toggle('hidden', !hasMulti);
+    if (tagModeAndBtn) {
+      const isAnd = activeFilters.tagMode !== 'or';
+      tagModeAndBtn.classList.toggle('active', isAnd);
+      tagModeAndBtn.setAttribute('aria-pressed', isAnd ? 'true' : 'false');
+    }
+    if (tagModeOrBtn) {
+      const isOr = activeFilters.tagMode === 'or';
+      tagModeOrBtn.classList.toggle('active', isOr);
+      tagModeOrBtn.setAttribute('aria-pressed', isOr ? 'true' : 'false');
+    }
+    if (tagPickerClearBtn) {
+      tagPickerClearBtn.classList.toggle('hidden', activeFilters.tags.length === 0);
+    }
+
+    const baseCounts = {};
+    base.forEach(item => {
+      item.ac.forEach(c => { baseCounts[c] = (baseCounts[c] || 0) + 1; });
+    });
+    const currCounts = {};
+    curr.forEach(item => {
+      item.ac.forEach(c => { currCounts[c] = (currCounts[c] || 0) + 1; });
+    });
+
+    const isBaseScopeCat = isSpecificCat(activeCat) && (!query || activeFilters.inCat);
+
+    tagPickerGrid.innerHTML = '';
+    const frag = document.createDocumentFragment();
+    orderedTagCats.forEach(cat => {
+      const isBase = isBaseScopeCat && cat === activeCat;
+      const isSelected = activeFilters.tags.includes(cat);
+      let cnt = 0;
+      if (isBase) {
+        cnt = curr.length;
+      } else if (activeFilters.tags.length === 0 || activeFilters.tagMode === 'or') {
+        cnt = baseCounts[cat] || 0;
+      } else {
+        cnt = currCounts[cat] || 0;
+      }
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tag-option-btn' +
+        (isSelected ? ' active' : '') +
+        (isBase ? ' is-base-cat' : '') +
+        (!isSelected && !isBase && cnt === 0 ? ' is-empty' : '');
+      btn.setAttribute('aria-pressed', (isSelected || isBase) ? 'true' : 'false');
+      if (isBase) btn.disabled = true;
+
+      const label = getLocalizedCat(cat);
+      const badgeText = isBase ? t('filter_tag_base_hint') : String(cnt);
+      btn.innerHTML = `<span class="tag-option-label"><span aria-hidden="true">${getTagEmoji(cat)}</span><span>${escapeHTML(label)}</span></span><span class="tag-option-cnt">${escapeHTML(badgeText)}</span>`;
+
+      if (!isBase) {
+        btn.addEventListener('click', () => {
+          if (activeFilters.tags.includes(cat)) {
+            activeFilters.tags = activeFilters.tags.filter(x => x !== cat);
+          } else {
+            activeFilters.tags = [...activeFilters.tags, cat];
+          }
+          renderGrid();
+        });
+      }
+      frag.appendChild(btn);
+    });
+    tagPickerGrid.appendChild(frag);
+  }
+
+  function syncFilterBarUI(count, baseItems, filteredItems) {
     if (!filterBar) return;
     const isBuiltTab = activeCat === 'built' && !query;
     filterBar.classList.toggle('hidden', isBuiltTab);
     if (isBuiltTab) return;
 
-    const hasSpecificCat = Boolean(query && activeCat !== 'home' && activeCat !== 'all' && activeCat !== 'favorites' && activeCat !== 'built');
+    const hasSpecificCat = Boolean(query && isSpecificCat(activeCat));
     if (filterInCatBtn) {
       filterInCatBtn.classList.toggle('hidden', !hasSpecificCat);
       if (hasSpecificCat) {
         filterInCatBtn.textContent = t('filter_in_cat') + ': ' + getLocalizedCat(activeCat);
       }
       filterInCatBtn.classList.toggle('active', activeFilters.inCat);
+      filterInCatBtn.setAttribute('aria-pressed', activeFilters.inCat ? 'true' : 'false');
     }
-    if (filterUnbuiltBtn) filterUnbuiltBtn.classList.toggle('active', activeFilters.unbuilt);
-    if (filterRatedBtn) filterRatedBtn.classList.toggle('active', activeFilters.rated);
+    if (filterScratchBtn) {
+      filterScratchBtn.classList.toggle('active', activeFilters.scratch);
+      filterScratchBtn.setAttribute('aria-pressed', activeFilters.scratch ? 'true' : 'false');
+    }
+    if (filterUnbuiltBtn) {
+      filterUnbuiltBtn.classList.toggle('active', activeFilters.unbuilt);
+      filterUnbuiltBtn.setAttribute('aria-pressed', activeFilters.unbuilt ? 'true' : 'false');
+    }
+    if (filterRatedBtn) {
+      filterRatedBtn.classList.toggle('active', activeFilters.rated);
+      filterRatedBtn.setAttribute('aria-pressed', activeFilters.rated ? 'true' : 'false');
+    }
+    if (filterTagsBtn) {
+      filterTagsBtn.classList.toggle('active', activeFilters.tags.length > 0);
+    }
+    if (filterTagsBadge) {
+      filterTagsBadge.textContent = String(activeFilters.tags.length);
+      filterTagsBadge.classList.toggle('hidden', activeFilters.tags.length === 0);
+    }
     if (filterSensorSel) {
       filterSensorSel.value = activeFilters.sensor;
       filterSensorSel.classList.toggle('active', Boolean(activeFilters.sensor));
@@ -1027,7 +1312,12 @@ document.addEventListener('DOMContentLoaded', () => {
       filterDiffSel.classList.toggle('active', Boolean(activeFilters.diff));
     }
 
-    const activeCount = (activeFilters.unbuilt ? 1 : 0) + (activeFilters.rated ? 1 : 0) + (activeFilters.sensor ? 1 : 0) + (activeFilters.mech ? 1 : 0) + (activeFilters.diff ? 1 : 0) + ((hasSpecificCat && activeFilters.inCat) ? 1 : 0);
+    renderActiveTagPills();
+    if (tagPickerPanel && !tagPickerPanel.hidden) {
+      renderTagPicker(baseItems, filteredItems);
+    }
+
+    const activeCount = activeFilters.tags.length + (activeFilters.scratch ? 1 : 0) + (activeFilters.unbuilt ? 1 : 0) + (activeFilters.rated ? 1 : 0) + (activeFilters.sensor ? 1 : 0) + (activeFilters.mech ? 1 : 0) + (activeFilters.diff ? 1 : 0) + ((hasSpecificCat && activeFilters.inCat) ? 1 : 0);
     const anyActive = activeCount > 0;
     if (filterResetBtn) filterResetBtn.classList.toggle('hidden', !anyActive);
     const countText = count + ' ' + t('models_count');
@@ -1038,22 +1328,69 @@ document.addEventListener('DOMContentLoaded', () => {
       filterActiveBadge.classList.toggle('hidden', !anyActive);
     }
     if (filterToggleBtn) filterToggleBtn.classList.toggle('has-active', anyActive);
+    if (btnCatRandom) {
+      const showCatRandom = activeCat !== 'home' && activeCat !== 'built' &&
+        (activeCat !== 'all' || anyActive || Boolean(query)) && count > 0;
+      btnCatRandom.classList.toggle('hidden', !showCatRandom);
+    }
   }
 
   if (filterToggleBtn && filterBar) {
     filterToggleBtn.addEventListener('click', () => {
       const isOpen = filterBar.classList.toggle('is-open');
       filterToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) closeTagPicker();
     });
   }
 
-  [filterUnbuiltBtn, filterRatedBtn, filterInCatBtn].forEach(btn => {
+  if (filterTagsBtn && tagPickerPanel) {
+    filterTagsBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (tagPickerPanel.hidden) openTagPicker();
+      else closeTagPicker();
+    });
+    if (tagPickerCloseBtn) {
+      tagPickerCloseBtn.addEventListener('click', () => closeTagPicker(true));
+    }
+    if (tagPickerClearBtn) {
+      tagPickerClearBtn.addEventListener('click', () => {
+        activeFilters.tags = [];
+        activeFilters.tagMode = 'and';
+        renderGrid();
+      });
+    }
+    [tagModeAndBtn, tagModeOrBtn].forEach(btn => {
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        activeFilters.tagMode = btn.dataset.mode === 'or' ? 'or' : 'and';
+        renderGrid();
+      });
+    });
+    document.addEventListener('click', (e) => {
+      if (!tagPickerPanel.hidden && !e.target.closest('#tagPickerPanel') && !e.target.closest('#filterTagsBtn')) {
+        closeTagPicker();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !tagPickerPanel.hidden) {
+        closeTagPicker(true);
+      }
+    });
+  }
+
+  [filterScratchBtn, filterUnbuiltBtn, filterRatedBtn, filterInCatBtn].forEach(btn => {
     if (!btn) return;
     btn.addEventListener('click', () => {
       const key = btn.dataset.filter;
-      if (key === 'unbuilt') activeFilters.unbuilt = !activeFilters.unbuilt;
+      if (key === 'scratch') activeFilters.scratch = !activeFilters.scratch;
+      else if (key === 'unbuilt') activeFilters.unbuilt = !activeFilters.unbuilt;
       else if (key === 'rated') activeFilters.rated = !activeFilters.rated;
-      else if (key === 'incat') activeFilters.inCat = !activeFilters.inCat;
+      else if (key === 'incat') {
+        activeFilters.inCat = !activeFilters.inCat;
+        if (activeFilters.inCat && isSpecificCat(activeCat) && activeFilters.tags.includes(activeCat)) {
+          activeFilters.tags = activeFilters.tags.filter(tag => tag !== activeCat);
+        }
+      }
       renderGrid();
     });
   });
@@ -1079,40 +1416,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (filterResetBtn) {
     filterResetBtn.addEventListener('click', () => {
-      activeFilters.unbuilt = false;
-      activeFilters.rated = false;
-      activeFilters.inCat = false;
-      activeFilters.sensor = '';
-      activeFilters.mech = '';
-      activeFilters.diff = '';
+      resetAllFilters();
       renderGrid();
     });
-  }
-
-  const UK_TRANSLIT = {
-    а: 'a', б: 'b', в: 'v', г: 'h', ґ: 'g', д: 'd', е: 'e', є: ['ye', 'ie'], ж: 'zh', з: 'z', и: 'y',
-    і: 'i', ї: ['yi', 'i'], й: ['y', 'i'], к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r',
-    с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ь: '', ю: ['yu', 'iu'],
-    я: ['ya', 'ia'], ы: 'y', э: 'e', ё: 'yo', ъ: '', "'": '', '’': '', 'ʼ': ''
-  };
-
-  function slugifyUk(text) {
-    const s = String(text || '').toLowerCase();
-    let out = '';
-    for (let i = 0; i < s.length; i++) {
-      const ch = s[i];
-      const m = UK_TRANSLIT[ch];
-      if (m === undefined) { out += ch; continue; }
-      if (Array.isArray(m)) {
-        const wordStart = i === 0 || !/[a-zа-яіїєґ'’ʼ]/.test(s[i - 1]);
-        out += wordStart ? m[0] : m[1];
-      } else if (ch === 'г' && s[i - 1] === 'з') {
-        out += 'gh';
-      } else {
-        out += m;
-      }
-    }
-    return out.normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   }
 
   function getModelPageUrl(item) {
@@ -1160,38 +1466,54 @@ document.addEventListener('DOMContentLoaded', () => {
     return { sensor, mech, diff };
   }
 
+  const modelFacets = LEGO_DATA.map(item => getModelFacets(item));
+
+  function applyTagFilter(list) {
+    const tags = activeFilters.tags;
+    if (!tags || tags.length === 0) return list;
+    if (activeFilters.tagMode === 'or') {
+      return list.filter(item => tags.some(tag => item.ac.includes(tag)));
+    }
+    return list.filter(item => tags.every(tag => item.ac.includes(tag)));
+  }
+
   // Filter
-  function getFiltered() {
-    return LEGO_DATA.filter((item, idx) => {
+  function getFiltered(opts) {
+    const ignoreTags = Boolean(opts && opts.ignoreTags);
+    const base = LEGO_DATA.filter((item, idx) => {
       if (query) {
         if (!searchIndex[idx].includes(query)) return false;
         if (activeCat === 'favorites' && !LegoStore.isFavorite(item.p)) return false;
         if (activeCat === 'built' && !LegoStore.isBuilt(item.p)) return false;
-        if (activeFilters.inCat && activeCat !== 'home' && activeCat !== 'all' && activeCat !== 'favorites' && activeCat !== 'built') {
+        if (activeFilters.inCat && isSpecificCat(activeCat)) {
           if (!item.ac.includes(activeCat)) return false;
         }
       } else {
         if (activeCat === 'favorites' && !LegoStore.isFavorite(item.p)) return false;
         else if (activeCat === 'built' && !LegoStore.isBuilt(item.p)) return false;
-        else if (activeCat !== 'all' && activeCat !== 'home' && !item.ac.includes(activeCat)) return false;
+        else if (isSpecificCat(activeCat) && !item.ac.includes(activeCat)) return false;
       }
 
+      if (activeFilters.scratch && !hasScratchSet.has(item.p)) return false;
       if (activeFilters.unbuilt && LegoStore.isBuilt(item.p)) return false;
       if (activeFilters.rated && LegoStore.getRating(item.p) <= 0) return false;
       if (activeFilters.sensor || activeFilters.mech || activeFilters.diff) {
-        const f = getModelFacets(item);
+        const f = modelFacets[idx];
         if (activeFilters.sensor && f.sensor !== activeFilters.sensor) return false;
         if (activeFilters.mech && f.mech !== activeFilters.mech) return false;
         if (activeFilters.diff && f.diff !== activeFilters.diff) return false;
       }
       return true;
     });
+    return ignoreTags ? base : applyTagFilter(base);
   }
 
   // Render grid for specific category or search
   function renderGrid() {
-    const items = getFiltered();
-    syncFilterBarUI(items.length);
+    const baseItems = getFiltered({ ignoreTags: true });
+    const items = applyTagFilter(baseItems);
+    syncFilterBarUI(items.length, baseItems, items);
+    syncFiltersToURL();
     grid.innerHTML = '';
 
     if (activeCat === 'built') {
@@ -1222,7 +1544,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    if (activeCat === 'favorites' && items.length === 0) {
+    if (activeCat === 'favorites' && items.length === 0 && !query && !hasActiveNonQueryFilters()) {
       emptyEl.classList.remove('hidden');
       const emptyMascotImg = $('emptyMascotImg');
       if (emptyMascotImg) emptyMascotImg.src = 'icons/wedy-wave.webp';
@@ -1253,14 +1575,8 @@ document.addEventListener('DOMContentLoaded', () => {
         emptyResetBtn.onclick = () => {
           if (searchInput) searchInput.value = '';
           if (clearBtn) clearBtn.classList.add('hidden');
-          activeFilters.unbuilt = false;
-          activeFilters.rated = false;
-          activeFilters.inCat = false;
-          activeFilters.sensor = '';
-          activeFilters.mech = '';
-          activeFilters.diff = '';
+          resetAllFilters();
           switchView('all', t('view_all'), '🎯');
-          renderGrid();
         };
       }
       if (emptyRandomBtn) {
@@ -1512,6 +1828,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  function hasActiveNonQueryFilters() {
+    return activeFilters.tags.length > 0 || activeFilters.scratch || activeFilters.unbuilt ||
+      activeFilters.rated || Boolean(activeFilters.sensor) || Boolean(activeFilters.mech) ||
+      Boolean(activeFilters.diff);
+  }
+
   // Search
   // Search with Debounce
   searchInput.addEventListener('input', debounce(e => {
@@ -1528,23 +1850,27 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } else {
       clearBtn.classList.add('hidden');
-      if (activeCat === 'home') {
+      if (activeCat === 'home' && !hasActiveNonQueryFilters()) {
         homeView.classList.remove('hidden');
         gridView.classList.add('hidden');
         renderHome();
+        syncFiltersToURL();
       } else {
-        renderGrid();
+        if (activeCat === 'home') switchView('all', t('view_all'), '🎯', { skipScroll: true });
+        else renderGrid();
       }
     }
   }, 300));
   clearBtn.addEventListener('click', () => {
     query = ''; searchInput.value = ''; clearBtn.classList.add('hidden');
-    if (activeCat === 'home') {
+    if (activeCat === 'home' && !hasActiveNonQueryFilters()) {
       homeView.classList.remove('hidden');
       gridView.classList.add('hidden');
       renderHome();
+      syncFiltersToURL();
     } else {
-      renderGrid();
+      if (activeCat === 'home') switchView('all', t('view_all'), '🎯', { skipScroll: true });
+      else renderGrid();
     }
   });
 
@@ -1718,6 +2044,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // === ROULETTE LOGIC ===
   let rouletteCategory = null;
   let rouletteScope = 'all';
+  let rouletteUseFiltered = false;
 
   function updateRouletteSoundBtn() {
     if (!rouletteSoundBtn || !window.LegoRoulette) return;
@@ -1742,7 +2069,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function getRoulettePool() {
     if (rouletteScope !== 'cat' || !rouletteCategory) return LEGO_DATA;
     let pool;
-    if (rouletteCategory === 'favorites') {
+    if (rouletteUseFiltered) {
+      pool = getFiltered();
+    } else if (rouletteCategory === 'favorites') {
       pool = LEGO_DATA.filter(x => LegoStore.isFavorite(x.p));
     } else {
       pool = LEGO_DATA.filter(x => x.ac && x.ac.includes(rouletteCategory));
@@ -1806,13 +2135,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  function startRoulette(scopeCat) {
+  function startRoulette(scopeCat, opts) {
+    const useFiltered = Boolean(opts && opts.useFiltered);
     if (typeof scopeCat === 'string' && scopeCat) {
       rouletteCategory = scopeCat;
       rouletteScope = 'cat';
+      rouletteUseFiltered = useFiltered;
     } else {
       rouletteCategory = null;
       rouletteScope = 'all';
+      rouletteUseFiltered = false;
     }
     runRouletteSpin();
   }
@@ -1822,7 +2154,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (btnCatRandom) {
-    btnCatRandom.addEventListener('click', () => startRoulette(activeCat));
+    btnCatRandom.addEventListener('click', () => startRoulette(activeCat, { useFiltered: true }));
   }
 
   if (rouletteScopeCat) {
@@ -2029,6 +2361,71 @@ document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => toast.remove(), 3000);
     }
   }
+
+  // Restore filters & category from URL params
+  function readFiltersFromURL() {
+    const params = new URLSearchParams(window.location.search);
+    const validSensors = ['motion', 'tilt', 'motor', 'none'];
+    const validMechs = ['wheels', 'walking', 'gears', 'wings'];
+    const validDiffs = ['1', '2', '3'];
+
+    const catParam = (params.get('cat') || '').trim();
+    const tagsParam = (params.get('tags') || '').trim();
+    const modeParam = (params.get('mode') || '').trim().toLowerCase();
+    const sensorParam = (params.get('sensor') || '').trim();
+    const mechParam = (params.get('mech') || '').trim();
+    const diffParam = (params.get('diff') || '').trim();
+    const qParam = (params.get('q') || '').trim();
+
+    const parsedTags = [];
+    if (tagsParam) {
+      tagsParam.split(',').forEach(raw => {
+        const s = raw.trim().toLowerCase();
+        const resolved = slugToCat[s];
+        if (resolved && !parsedTags.includes(resolved)) parsedTags.push(resolved);
+      });
+    }
+
+    const hasScratch = params.get('scratch') === '1';
+    const hasUnbuilt = params.get('unbuilt') === '1';
+    const hasRated = params.get('rated') === '1';
+    const hasInCat = params.get('incat') === '1';
+    const validSensor = validSensors.includes(sensorParam) ? sensorParam : '';
+    const validMech = validMechs.includes(mechParam) ? mechParam : '';
+    const validDiff = validDiffs.includes(diffParam) ? diffParam : '';
+
+    let targetCat = '';
+    if (catParam === 'all' || catParam === 'favorites' || catParam === 'built') {
+      targetCat = catParam;
+    } else if (catParam && slugToCat[catParam.toLowerCase()]) {
+      targetCat = slugToCat[catParam.toLowerCase()];
+    }
+
+    const anyState = Boolean(targetCat) || parsedTags.length > 0 || hasScratch || hasUnbuilt || hasRated || Boolean(validSensor) || Boolean(validMech) || Boolean(validDiff) || Boolean(qParam);
+    if (!anyState) return;
+
+    isBootstrappingUrl = true;
+    activeFilters.tags = parsedTags;
+    activeFilters.tagMode = modeParam === 'or' ? 'or' : 'and';
+    activeFilters.scratch = hasScratch;
+    activeFilters.unbuilt = hasUnbuilt;
+    activeFilters.rated = hasRated;
+    activeFilters.inCat = hasInCat;
+    activeFilters.sensor = validSensor;
+    activeFilters.mech = validMech;
+    activeFilters.diff = validDiff;
+    if (qParam) {
+      query = qParam.toLowerCase();
+      if (searchInput) searchInput.value = qParam;
+      if (clearBtn) clearBtn.classList.remove('hidden');
+    }
+
+    const finalCat = targetCat || 'all';
+    const emoji = finalCat === 'all' ? '🎯' : (finalCat === 'favorites' ? '❤️' : (finalCat === 'built' ? '✅' : getTagEmoji(finalCat)));
+    switchView(finalCat, finalCat, emoji, { preserveQuery: true, skipScroll: true });
+    isBootstrappingUrl = false;
+  }
+  readFiltersFromURL();
 
   // Deep Link Auto-Open
   // Older share links were encoded twice, so decode once more when possible (a stray '%' would throw)

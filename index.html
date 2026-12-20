@@ -39,7 +39,7 @@
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="vendor/friendly-arcade/tokens.css?v=20261220a">
-    <link rel="stylesheet" href="app.css?v=20261220a">
+    <link rel="stylesheet" href="app.css?v=20261220b">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#1a1a2e">
     <meta name="color-scheme" content="dark light">
@@ -332,6 +332,12 @@
                         <span class="filter-count" id="filterMobileCount"></span>
                     </div>
                     <div class="filter-chips" id="filterChipsWrap">
+                        <button type="button" class="chip tag-picker-btn" id="filterTagsBtn" aria-expanded="false" aria-controls="tagPickerPanel">
+                            <span aria-hidden="true">🏷️</span>
+                            <span data-i18n="filter_tags_btn">Теги</span>
+                            <span class="filter-active-badge hidden" id="filterTagsBadge">0</span>
+                            <span class="tag-picker-caret" aria-hidden="true">▾</span>
+                        </button>
                         <select class="chip filter-select" id="filterSensor" aria-label="Sensors">
                             <option value="" data-i18n="filter_sensor_all">📡 Датчики: усі</option>
                             <option value="motion" data-i18n="filter_sensor_motion">📡 Датчик руху</option>
@@ -352,6 +358,7 @@
                             <option value="2" data-i18n="filter_diff_2">🟡 Середній</option>
                             <option value="3" data-i18n="filter_diff_3">🔴 Просунутий</option>
                         </select>
+                        <button type="button" class="chip" id="filterScratch" data-filter="scratch" data-i18n="filter_scratch">🧩 Зі Scratch</button>
                         <button type="button" class="chip" id="filterUnbuilt" data-filter="unbuilt" data-i18n="filter_unbuilt">⏳ Ще не зібрані</button>
                         <button type="button" class="chip" id="filterRated" data-filter="rated" data-i18n="filter_rated">⭐ Мої оцінені</button>
                         <button type="button" class="chip hidden" id="filterInCat" data-filter="incat" data-i18n="filter_in_cat">📂 Лише в категорії</button>
@@ -359,6 +366,21 @@
                     <div class="filter-meta">
                         <span class="filter-count" id="filterResultCount"></span>
                         <button type="button" class="filter-reset-chip hidden" id="filterResetBtn" data-i18n="filter_reset">Скинути фільтри</button>
+                    </div>
+                    <div class="active-tags-row hidden" id="activeTagsRow" aria-live="polite"></div>
+                    <div class="tag-picker-panel" id="tagPickerPanel" hidden>
+                        <div class="tag-picker-header">
+                            <span class="tag-picker-title" data-i18n="filter_tags_title">Виберіть теги</span>
+                            <div class="tag-mode-toggle hidden" id="tagModeToggle" role="group" aria-label="Режим поєднання тегів" data-i18n-aria="aria_tag_mode">
+                                <button type="button" class="tag-mode-btn active" id="tagModeAnd" data-mode="and" aria-pressed="true" data-i18n="filter_tag_mode_and">Усі (І)</button>
+                                <button type="button" class="tag-mode-btn" id="tagModeOr" data-mode="or" aria-pressed="false" data-i18n="filter_tag_mode_or">Будь-який (АБО)</button>
+                            </div>
+                            <div class="tag-picker-actions">
+                                <button type="button" class="tag-picker-clear hidden" id="tagPickerClear" data-i18n="filter_tags_clear">Очистити теги</button>
+                                <button type="button" class="tag-picker-close" id="tagPickerClose" aria-label="Закрити" data-i18n-aria="aria_close">&times;</button>
+                            </div>
+                        </div>
+                        <div class="tag-picker-grid" id="tagPickerGrid"></div>
                     </div>
                 </div>
                 <div id="grid" class="grid"></div>
@@ -733,10 +755,10 @@
     <script src="data_localized.js?v=20261220a"></script>
     <script src="wedo-programs.js?v=20261220a"></script>
     <script src="store.js?v=20261220a"></script>
-    <script src="translations.js?v=20261220a"></script>
+    <script src="translations.js?v=20261220b"></script>
     <script src="roulette.js?v=20261220a"></script>
     <script src="wedy-bot.js?v=20261220a"></script>
-    <script src="app.js?v=20261220a"></script>
+    <script src="app.js?v=20261220b"></script>
     <script src="snow.js" defer></script>
 </body>
 </html>
