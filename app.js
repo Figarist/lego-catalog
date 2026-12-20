@@ -807,6 +807,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (searchInput) searchInput.value = '';
       if (clearBtn) clearBtn.classList.add('hidden');
     }
+    if (key === 'built' && !query) {
+      resetAllFilters();
+    }
     if (isSpecificCat(key) && activeFilters.tags.includes(key)) {
       activeFilters.tags = activeFilters.tags.filter(tag => tag !== key);
     }
@@ -1334,8 +1337,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (filterToggleBtn) filterToggleBtn.classList.toggle('has-active', anyActive);
     if (btnCatRandom) {
-      const showCatRandom = activeCat !== 'home' && activeCat !== 'built' &&
-        (activeCat !== 'all' || anyActive || Boolean(query)) && count > 0;
+      const showCatRandom = activeCat !== 'built' &&
+        ((activeCat !== 'home' && activeCat !== 'all') || anyActive || Boolean(query)) && count > 0;
       btnCatRandom.classList.toggle('hidden', !showCatRandom);
     }
   }
@@ -1486,6 +1489,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Filter
   function getFiltered(opts) {
     const ignoreTags = Boolean(opts && opts.ignoreTags);
+    const isBuiltTab = activeCat === 'built' && !query;
     const base = LEGO_DATA.filter((item, idx) => {
       if (query) {
         if (!searchIndex[idx].includes(query)) return false;
@@ -1500,6 +1504,8 @@ document.addEventListener('DOMContentLoaded', () => {
         else if (isSpecificCat(activeCat) && !item.ac.includes(activeCat)) return false;
       }
 
+      if (isBuiltTab) return true;
+
       if (activeFilters.scratch && !hasScratchSet.has(item.p)) return false;
       if (activeFilters.unbuilt && LegoStore.isBuilt(item.p)) return false;
       if (activeFilters.rated && LegoStore.getRating(item.p) <= 0) return false;
@@ -1511,7 +1517,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       return true;
     });
-    return ignoreTags ? base : applyTagFilter(base);
+    return (ignoreTags || isBuiltTab) ? base : applyTagFilter(base);
   }
 
   // Render grid for specific category or search
@@ -1589,8 +1595,10 @@ document.addEventListener('DOMContentLoaded', () => {
         emptyRandomBtn.classList.remove('hidden');
         emptyRandomBtn.textContent = t('empty_random_btn');
         emptyRandomBtn.onclick = () => {
+          query = '';
           if (searchInput) searchInput.value = '';
           if (clearBtn) clearBtn.classList.add('hidden');
+          renderGrid();
           startRoulette();
         };
       }
@@ -1707,31 +1715,56 @@ document.addEventListener('DOMContentLoaded', () => {
       };
     });
 
+    if (!modalOverlay.classList.contains('active')) {
+      lastFocusedBeforeModal = document.activeElement;
+    }
     modalOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
     // Focus trap: focus the close button when modal opens
     setTimeout(() => modalClose.focus(), 100);
   }
 
-  function closeModal() {
-    modalOverlay.classList.remove('active');
-    document.body.style.overflow = '';
+  let lastFocusedBeforeModal = null;
+  let lastFocusedBeforeAbout = null;
+  let lastFocusedBeforeRoulette = null;
+  let lastFocusedBeforeTimer = null;
+
+  function restoreFocus(el) {
+    if (el && el.isConnected && typeof el.focus === 'function') {
+      try { el.focus(); } catch (_) { /* ignore */ }
+    }
   }
 
-  // Focus trap for modal
-  const modal = $('modal');
-  modal.addEventListener('keydown', e => {
-    if (e.key !== 'Tab') return;
-    const focusable = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+  function trapModalTab(root, e) {
+    if (e.key !== 'Tab' || !root) return;
+    const focusable = Array.from(root.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+      .filter(el => !el.disabled && el.offsetParent !== null);
     if (focusable.length === 0) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
     if (e.shiftKey) {
-      if (document.activeElement === first) { e.preventDefault(); last.focus(); }
+      if (document.activeElement === first || !root.contains(document.activeElement)) { e.preventDefault(); last.focus(); }
     } else {
-      if (document.activeElement === last) { e.preventDefault(); first.focus(); }
+      if (document.activeElement === last || !root.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
     }
-  });
+  }
+
+  function closeModal() {
+    const wasOpen = modalOverlay.classList.contains('active');
+    modalOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+    if (wasOpen) {
+      const prev = lastFocusedBeforeModal;
+      lastFocusedBeforeModal = null;
+      restoreFocus(prev);
+    }
+  }
+
+  // Focus traps for modals
+  const modal = $('modal');
+  modal.addEventListener('keydown', e => trapModalTab(modal, e));
+  if (rouletteModal) rouletteModal.addEventListener('keydown', e => trapModalTab(rouletteModal, e));
+  if (buildTimerOverlay) buildTimerOverlay.addEventListener('keydown', e => trapModalTab(buildTimerOverlay, e));
 
   modalClose.addEventListener('click', closeModal);
   modalOverlay.addEventListener('click', e => {
@@ -1740,9 +1773,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- About Modal (#about) Logic ---
   function openAboutModal() {
+    if (!aboutOverlay) return;
+    if (!aboutOverlay.classList.contains('active')) {
+      lastFocusedBeforeAbout = document.activeElement;
+    }
     closeModal();
     closeRoulette();
-    if (!aboutOverlay) return;
     aboutOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
     if (window.location.hash !== '#about') {
@@ -1757,9 +1793,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function closeAboutModal() {
     if (!aboutOverlay) return;
+    const wasOpen = aboutOverlay.classList.contains('active');
     aboutOverlay.classList.remove('active');
     if (!modalOverlay.classList.contains('active') && !rouletteOverlay.classList.contains('active')) {
       document.body.style.overflow = '';
+    }
+    if (wasOpen) {
+      const prev = lastFocusedBeforeAbout;
+      lastFocusedBeforeAbout = null;
+      restoreFocus(prev);
     }
     if (window.location.hash === '#about') {
       try {
@@ -1795,18 +1837,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (aboutModal) {
-    aboutModal.addEventListener('keydown', e => {
-      if (e.key !== 'Tab') return;
-      const focusable = aboutModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
-      if (focusable.length === 0) return;
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (e.shiftKey) {
-        if (document.activeElement === first) { e.preventDefault(); last.focus(); }
-      } else {
-        if (document.activeElement === last) { e.preventDefault(); first.focus(); }
-      }
-    });
+    aboutModal.addEventListener('keydown', e => trapModalTab(aboutModal, e));
   }
 
   // Hash route listener for direct link (#about)
@@ -1848,6 +1879,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (activeCat === 'home') {
         homeView.classList.add('hidden');
         gridView.classList.remove('hidden');
+        if (titleEl) titleEl.textContent = '🎯 ' + t('view_all');
       }
       clearBtn.classList.remove('hidden');
       renderGrid();
@@ -1856,6 +1888,9 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } else {
       clearBtn.classList.add('hidden');
+      if (isSpecificCat(activeCat) && activeFilters.tags.includes(activeCat)) {
+        activeFilters.tags = activeFilters.tags.filter(tag => tag !== activeCat);
+      }
       if (activeCat === 'home' && !hasActiveNonQueryFilters()) {
         homeView.classList.remove('hidden');
         gridView.classList.add('hidden');
@@ -1869,6 +1904,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 300));
   clearBtn.addEventListener('click', () => {
     query = ''; searchInput.value = ''; clearBtn.classList.add('hidden');
+    if (isSpecificCat(activeCat) && activeFilters.tags.includes(activeCat)) {
+      activeFilters.tags = activeFilters.tags.filter(tag => tag !== activeCat);
+    }
     if (activeCat === 'home' && !hasActiveNonQueryFilters()) {
       homeView.classList.remove('hidden');
       gridView.classList.add('hidden');
@@ -1948,8 +1986,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function openBuildTimerModal(item) {
-    closeModal();
     if (!buildTimerOverlay) return;
+    if (!buildTimerOverlay.classList.contains('active')) {
+      lastFocusedBeforeTimer = document.activeElement;
+    }
+    closeModal();
     const titleText = getLocalized(item.t);
     if (buildTimerModel) buildTimerModel.textContent = titleText;
     if (buildFloatingTitle) buildFloatingTitle.textContent = titleText;
@@ -1957,12 +1998,19 @@ document.addEventListener('DOMContentLoaded', () => {
     buildTimerOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
     startBuildTimerInterval();
+    if (buildTimerDoneBtn) setTimeout(() => buildTimerDoneBtn.focus(), 100);
   }
 
   function minimizeBuildTimer() {
     if (!buildTimerOverlay) return;
+    const wasOpen = buildTimerOverlay.classList.contains('active');
     buildTimerOverlay.classList.remove('active');
     document.body.style.overflow = '';
+    if (wasOpen) {
+      const prev = lastFocusedBeforeTimer;
+      lastFocusedBeforeTimer = null;
+      restoreFocus(prev);
+    }
     const active = LegoStore.getActiveBuild ? LegoStore.getActiveBuild() : null;
     if (active && buildFloatingBar) {
       const item = LEGO_DATA.find(x => x.p === active.id);
@@ -2093,6 +2141,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function runRouletteSpin() {
+    if (rouletteOverlay && !rouletteOverlay.classList.contains('active')) {
+      lastFocusedBeforeRoulette = document.activeElement;
+    }
     document.body.style.overflow = 'hidden';
     if (window.LegoRoulette && window.LegoRoulette.unlockAudio) {
       window.LegoRoulette.unlockAudio();
@@ -2184,6 +2235,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeRoulette() {
+    const wasOpen = rouletteOverlay.classList.contains('active');
     rouletteOverlay.classList.remove('active');
     if (rouletteModal) {
       rouletteModal.classList.remove('is-spinning', 'is-won');
@@ -2193,6 +2245,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (!modalOverlay.classList.contains('active') && !(aboutOverlay && aboutOverlay.classList.contains('active'))) {
       document.body.style.overflow = '';
+    }
+    if (wasOpen) {
+      const prev = lastFocusedBeforeRoulette;
+      lastFocusedBeforeRoulette = null;
+      restoreFocus(prev);
     }
   }
 
@@ -2216,10 +2273,11 @@ document.addEventListener('DOMContentLoaded', () => {
     chip.addEventListener('click', () => {
       const searchVal = chip.getAttribute('data-search');
       if (searchVal && searchInput) {
-        switchView('all', t('view_all'), '🎯');
+        resetAllFilters();
+        query = searchVal.toLowerCase().trim();
         searchInput.value = searchVal;
         if (clearBtn) clearBtn.classList.remove('hidden');
-        renderGrid();
+        switchView('all', t('view_all'), '🎯', { preserveQuery: true });
       }
     });
   });
@@ -2324,6 +2382,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (activeCat === 'home') {
           homeView.classList.add('hidden');
           gridView.classList.remove('hidden');
+          if (titleEl) titleEl.textContent = '🎯 ' + t('view_all');
         }
         renderGrid();
       }
@@ -2369,7 +2428,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Restore filters & category from URL params
-  function readFiltersFromURL() {
+  function readFiltersFromURL(opts) {
+    const allowHomeReset = Boolean(opts && opts.allowHomeReset);
     const params = new URLSearchParams(window.location.search);
     const validSensors = ['motion', 'tilt', 'motor', 'none'];
     const validMechs = ['wheels', 'walking', 'gears', 'wings'];
@@ -2408,7 +2468,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const anyState = Boolean(targetCat) || parsedTags.length > 0 || hasScratch || hasUnbuilt || hasRated || Boolean(validSensor) || Boolean(validMech) || Boolean(validDiff) || Boolean(qParam);
-    if (!anyState) return;
+    if (!anyState) {
+      if (allowHomeReset && (activeCat !== 'home' || query || hasActiveNonQueryFilters())) {
+        isBootstrappingUrl = true;
+        resetAllFilters();
+        switchView('home', t('sidebar_home'), '🏠', { skipScroll: true });
+        isBootstrappingUrl = false;
+      }
+      return;
+    }
 
     isBootstrappingUrl = true;
     activeFilters.tags = parsedTags;
@@ -2424,6 +2492,10 @@ document.addEventListener('DOMContentLoaded', () => {
       query = qParam.toLowerCase();
       if (searchInput) searchInput.value = qParam;
       if (clearBtn) clearBtn.classList.remove('hidden');
+    } else {
+      query = '';
+      if (searchInput) searchInput.value = '';
+      if (clearBtn) clearBtn.classList.add('hidden');
     }
 
     const finalCat = targetCat || 'all';
@@ -2432,6 +2504,7 @@ document.addEventListener('DOMContentLoaded', () => {
     isBootstrappingUrl = false;
   }
   readFiltersFromURL();
+  window.addEventListener('popstate', () => readFiltersFromURL({ allowHomeReset: true }));
 
   // Deep Link Auto-Open
   // Older share links were encoded twice, so decode once more when possible (a stray '%' would throw)
@@ -2441,6 +2514,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const found = LEGO_DATA.find(x => x.p === targetModelParam || x.p.includes(targetModelParam));
     if (found) {
       setTimeout(() => openModal(found), 250);
+      if (window.history && window.history.replaceState) {
+        const cleanUrl = new URL(window.location.href);
+        cleanUrl.searchParams.delete('model');
+        const next = cleanUrl.pathname + (cleanUrl.searchParams.toString() ? '?' + cleanUrl.searchParams.toString() : '') + cleanUrl.hash;
+        try { window.history.replaceState(null, '', next); } catch (_) { /* ignore */ }
+      }
     }
   }
 });

@@ -2068,7 +2068,7 @@ body{
 
 /* === MOBILE TOUCH TARGETS (WCAG AAA >= 44px) === */
 @media (hover: none) and (pointer: coarse) {
-  .btn, .pill, .chip, .lang-toggle, .lang-option, .fav-btn, .vt, .scroll-btn, .clear-btn, .modal-close {
+  .btn, .pill, .chip, .lang-toggle, .lang-option, .fav-btn, .vt, .scroll-btn, .clear-btn, .modal-close, .wedy-chat-close, .wedy-peek-close {
     min-height: 44px;
     min-width: 44px;
   }
@@ -2806,7 +2806,7 @@ body{
   display:block;font-size:.76rem;font-weight:700;color:var(--green);margin-top:2px;
 }
 .wedy-chat-close{
-  width:38px;height:38px;min-width:38px;min-height:38px;
+  width:44px;height:44px;min-width:44px;min-height:44px;
   border-radius:50%;border:none;
   background:var(--surface2);color:var(--text);
   font-size:1.35rem;font-weight:900;cursor:pointer;
@@ -3064,9 +3064,9 @@ body{
   font-size:.9rem;font-weight:800;color:var(--text);line-height:1.35;margin-bottom:8px;
 }
 .wedy-page-peek-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.wedy-peek-open,.wedy-peek-next{min-height:40px;padding:6px 14px;font-size:.82rem}
+.wedy-peek-open,.wedy-peek-next{min-height:44px;padding:6px 14px;font-size:.82rem}
 .wedy-peek-close{
-  margin-left:auto;width:36px;height:36px;border-radius:50%;border:none;
+  margin-left:auto;width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;border:none;
   background:var(--surface2);color:var(--text);font-size:1.2rem;font-weight:900;
   cursor:pointer;display:flex;align-items:center;justify-content:center;
 }
@@ -3381,6 +3381,8 @@ body{
   /* Tight 2-col card grid */
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .card{border-width:2px}
+  .fav-btn{width:44px;height:44px;min-width:44px;min-height:44px}
+  .clear-btn{width:44px;height:44px;min-width:44px;min-height:44px;right:4px}
   .card-img{height:116px}
   .card-body{padding:8px 10px}
   .card-title{font-size:.86rem}
