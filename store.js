@@ -258,7 +258,7 @@ window.LegoStore = (function() {
 
         setTheme: (theme) => {
             currentTheme = theme === 'light' ? 'light' : 'dark';
-            try { localStorage.setItem('lego_theme', currentTheme); } catch (_) { /* ignore */ }
+            storageSet('lego_theme', currentTheme);
             if (currentTheme === 'light') {
                 document.documentElement.setAttribute('data-theme', 'light');
             } else {

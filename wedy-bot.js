@@ -1087,6 +1087,23 @@
       });
     }
 
+    const chatPanel = $('wedyChatPanel');
+    if (chatPanel) {
+      chatPanel.addEventListener('keydown', (e) => {
+        if (e.key !== 'Tab' || !isOpen) return;
+        const focusable = Array.from(chatPanel.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+          .filter(el => !el.disabled && el.offsetParent !== null);
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first || !chatPanel.contains(document.activeElement)) { e.preventDefault(); last.focus(); }
+        } else {
+          if (document.activeElement === last || !chatPanel.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+        }
+      });
+    }
+
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         if (isMenuOpen) {
