@@ -171,7 +171,39 @@
             </div>
         </section>
 
-        <section aria-labelledby="relatedModelsTitle">
+                <section class="wedo-program-box" data-wedo-blocks data-lang="uk" data-editor="https://sivochka.com/pyScratch/" data-slug="avtomatychni-vorota-shlahbaum" data-open-label="Відкрити в pyScratch" data-dl-label="Завантажити .sb3" aria-labelledby="wedoProgramTitle">
+            <div class="wedo-program-head">
+                <div>
+                    <span class="wedo-program-badge">🧩 LEGO WeDo 2.0 · Scratch 3.0</span>
+                    <h2 id="wedoProgramTitle" class="lp-section-title">Приклад програми (Scratch 3.0 / WeDo 2.0)</h2>
+                </div>
+                <div class="wedo-program-actions" hidden></div>
+            </div>
+            <pre class="wedo-blocks-raw">when green flag clicked
+set light color to (0)
+turn [motor v] off
+forever
+  wait until &lt;(distance) &lt; (6)&gt;
+  set light color to (33)
+  set [motor v] power to (50)
+  set [motor v] direction to [this way v]
+  turn [motor v] on for (1.1) seconds
+  turn [motor v] off
+  wait (2.5) seconds
+  repeat (2)
+    set light color to (16)
+    play note (70) for (0.15) beats
+    wait (0.25) seconds
+    set light color to (0)
+    wait (0.25) seconds
+  end
+  set [motor v] direction to [that way v]
+  turn [motor v] on for (1.1) seconds
+  turn [motor v] off
+end</pre>
+        </section>
+
+<section aria-labelledby="relatedModelsTitle">
             <h2 id="relatedModelsTitle" class="lp-section-title">⚙️ Схожі моделі з категорії «Механізми»</h2>
             <ul class="grid lp-grid">
         <li class="lp-item">
@@ -309,6 +341,7 @@
       document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();btn.focus();}});
     })();
     </script>
+    <script defer src="../../wedo-blocks.js?v=20261220k" data-vendor="../../vendor/scratchblocks/" data-ver="20261220k"></script>
     <script src="../../snow.js" defer></script>
 </body>
 </html>
