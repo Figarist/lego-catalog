@@ -1300,9 +1300,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalItemActions) modalItemActions.innerHTML = '';
     item.ac.forEach(cat => {
       const catEmoji = CATEGORY_EMOJI[cat] || '📁';
-      const tag = document.createElement('span');
+      const tag = document.createElement('button');
+      tag.type = 'button';
       tag.className = 'modal-cat-tag';
       tag.textContent = catEmoji + ' ' + getLocalizedCat(cat);
+      tag.addEventListener('click', () => {
+        closeModal();
+        switchView(cat, getLocalizedCat(cat), catEmoji);
+      });
       modalCats.appendChild(tag);
     });
 
@@ -1327,12 +1332,14 @@ document.addEventListener('DOMContentLoaded', () => {
     modalShareBtn.onclick = () => handleShare(item);
     if (modalItemActions) modalItemActions.appendChild(modalShareBtn);
 
-    // Link to static model page (+ Scratch)
+    // Link to static model page (+ Scratch only when a Scratch program exists)
     if (modalItemActions && hasOnlineInstruction(item)) {
       const modalPageLink = document.createElement('a');
       modalPageLink.className = 'modal-share-btn';
       modalPageLink.href = getModelPageUrl(item);
-      modalPageLink.innerHTML = `<span>📄</span> ${t('btn_model_page')}`;
+      const modelSlug = slugifyUk(item && item.t && item.t.uk);
+      const hasScratch = typeof WEDO_PROGRAMS !== 'undefined' && Boolean(WEDO_PROGRAMS[modelSlug]);
+      modalPageLink.innerHTML = `<span>📄</span> ${t(hasScratch ? 'btn_model_page' : 'btn_model_page_plain')}`;
       modalItemActions.appendChild(modalPageLink);
     }
 
