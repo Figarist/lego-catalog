@@ -32,5 +32,7 @@ jobs:
           node --check snow.js
       - name: Check i18n parity and completeness
         run: node scripts/check-i18n.mjs
+      - name: Check WeDo 2.0 Scratch programs integrity
+        run: node scripts/check-wedo-programs.mjs
       - name: Check generated SEO pages are up to date
         run: node scripts/generate-pages.mjs --check

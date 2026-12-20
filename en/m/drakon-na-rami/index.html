@@ -185,20 +185,19 @@
 set [motor v] power to (65)
 turn [motor v] on
 forever
-  set light color to (0)
-  wait (0.3) seconds
-  set light color to (10)
-  wait (0.3) seconds
-  set light color to (18)
-  wait (0.3) seconds
-end
-
-when distance [&lt; v] (20)
-set light color to (0)
-play note (46) for (0.4) beats
-set [motor v] power to (95)
-wait (1.5) seconds
-set [motor v] power to (65)</pre>
+  if &lt;(distance) &lt; (20)&gt; then
+    set light color to (0)
+    play note (46) for (0.4) beats
+    set [motor v] power to (95)
+    wait (1.5) seconds
+    set [motor v] power to (65)
+  else
+    set light color to (10)
+    wait (0.3) seconds
+    set light color to (18)
+    wait (0.3) seconds
+  end
+end</pre>
         </section>
 
 <section aria-labelledby="relatedModelsTitle">

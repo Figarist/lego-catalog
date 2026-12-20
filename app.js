@@ -1445,7 +1445,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let sensor = 'motor';
     if (cats.includes('Моделі без смартхаба') || /без смартхаба|без мотора/.test(lower)) {
       sensor = 'none';
-    } else if (/when tilted/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
+    } else if (/\btilted\b/.test(progCode) || /нахил|tilt|джойстик|joystick|керм|літак|аероплан|планер|конвертоплан|вертоліт|рука|маніпулятор|tiltrotor|airplane|aeroplane|helicopter|arm/.test(lower)) {
       sensor = 'tilt';
     } else if (/distance/.test(progCode) || /переміщ|руху|радар|датчик|sensor|motion|radar|distance|сортувальник|по лінії|line follow|сумо|sumo|охоронець|шпигун|пошук|guard|spy|seeker|alarm|сигнал|воротар|goalkeeper|автоматичні ворота|automatic gate|шлагбаум|barrier|каса|cash register/.test(lower)) {
       sensor = 'motion';

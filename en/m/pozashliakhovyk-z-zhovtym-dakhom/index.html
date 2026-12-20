@@ -185,7 +185,7 @@ set light color to (18)
 set [motor v] power to (80)
 turn [motor v] on
 forever
-  if &lt;tilted [up v]&gt; then
+  if &lt;tilted [up v]?&gt; then
     set light color to (10)
     set [motor v] power to (100)
     wait (1.5) seconds
