@@ -7,7 +7,7 @@
 //   en/c/<category-slug>/index.html   the same page in English (same slug)
 //   ru/c/<category-slug>/index.html   the same page in Russian (same slug)
 //   en/index.html, ru/index.html, pl/index.html   static localized landing pages (links into the app at the root)
-//   sitemap.xml                       root, landing pages, legal.html and every generated page (with hreflang alternates)
+//   sitemap.xml                       root, landing pages, legal.html and every generated page (with hreflang alternates; model pages also list their photo)
 //   index.html                        static (Ukrainian) category link block between the GENERATED markers
 // The three language variants of a category link to each other with reciprocal hreflang
 // (uk, en, ru; x-default -> uk) and a small static language switcher.
@@ -1324,7 +1324,7 @@ function renderModelPage(item, ctx, lang) {
   const langDropdown = renderLangDropdown(L, lang, l => `${relRoot}${LOCALES[l].prefix}m/${item.slug}/`);
 
   const mediaHtml = item.i
-    ? `<img src="${esc(relRoot + encodeURI(item.i))}" alt="${esc(name)}" width="640" height="480" decoding="async">`
+    ? `<img src="${esc(relRoot + encodeURI(item.i))}" alt="${esc(`${name} ${ML.h1Suffix}`)}" width="640" height="480" decoding="async">`
     : `<div class="no-img"><span class="no-img-icon">📋</span>${esc(t.label_official)}</div>`;
   const prog = ctx.programs[item.slug];
   const facets = getModelFacets(item, prog);
@@ -1715,13 +1715,16 @@ ${popular}
 function renderSitemap(entries) {
   const body = entries.map(e => `  <url>
     <loc>${e.loc}</loc>${(e.alternates || []).map(a => `
-    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${a.href}"/>`).join('')}
+    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${a.href}"/>`).join('')}${e.image ? `
+    <image:image>
+      <image:loc>${esc(e.image)}</image:loc>
+    </image:image>` : ''}
     <lastmod>${e.lastmod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${e.priority}</priority>
   </url>`).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${body}
 </urlset>
 `;
@@ -1767,7 +1770,7 @@ for (const lang of LANGS) {
     sitemapEntries.push({ loc: pageUrl(lang, c.slug), lastmod: pagesLastmod, priority: lang === 'uk' ? '0.8' : '0.7', alternates: withAlt(l => pageUrl(l, c.slug)) });
   }
   for (const item of ctx.items) {
-    sitemapEntries.push({ loc: modelUrl(lang, item.slug), lastmod: pagesLastmod, priority: lang === 'uk' ? '0.7' : '0.6', alternates: withAlt(l => modelUrl(l, item.slug)) });
+    sitemapEntries.push({ loc: modelUrl(lang, item.slug), lastmod: pagesLastmod, priority: lang === 'uk' ? '0.7' : '0.6', alternates: withAlt(l => modelUrl(l, item.slug)), image: item.i ? absImg(item.i) : '' });
   }
 }
 outputs.set('sitemap.xml', renderSitemap(sitemapEntries));
